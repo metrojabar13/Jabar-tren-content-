@@ -1,0 +1,218 @@
+"""Generator konten @jabar_tren.
+
+Membaca satu file konten (JSON) lalu membuat:
+  - carousel: slide JPEG 1080x1350 (4:5)
+  - reel:     slide 1080x1920 (9:16) lalu digabung jadi MP4 dengan ffmpeg
+
+Pemakaian:
+  python3 generator/render.py posts/2026-11-28/post.json
+
+Hasil disimpan di folder yang sama dengan post.json.
+"""
+import json
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+FONT_DIR = Path("/usr/share/fonts/opentype/inter")
+F_BLACK = FONT_DIR / "InterDisplay-Black.otf"
+F_BOLD = FONT_DIR / "InterDisplay-Bold.otf"
+F_MED = FONT_DIR / "Inter-Medium.otf"
+F_SEMI = FONT_DIR / "Inter-SemiBold.otf"
+
+# Identitas visual: navy + putih, aksen kuning tipis untuk penanda.
+NAVY = (11, 31, 58)
+NAVY_2 = (20, 46, 84)
+WHITE = (255, 255, 255)
+MUTED = (178, 193, 214)
+ACCENT = (255, 199, 44)
+
+HANDLE = "@jabar_tren"
+TAGLINE = "#lebihtahujabar"
+
+
+def font(path, size):
+    return ImageFont.truetype(str(path), size)
+
+
+def wrap(draw, text, fnt, max_w, max_words=6):
+    """Pecah teks per baris: muat di lebar max_w dan maks. max_words kata."""
+    lines = []
+    for para in text.split("\n"):
+        words, cur = para.split(), []
+        for w in words:
+            trial = " ".join(cur + [w])
+            if cur and (draw.textlength(trial, font=fnt) > max_w or len(cur) >= max_words):
+                lines.append(" ".join(cur))
+                cur = [w]
+            else:
+                cur.append(w)
+        lines.append(" ".join(cur))
+    return lines
+
+
+def fit_text(draw, text, path, start, min_size, max_w, max_h, spacing=1.12, max_words=6):
+    """Cari ukuran font terbesar yang muat di kotak."""
+    size = start
+    while size >= min_size:
+        fnt = font(path, size)
+        lines = wrap(draw, text, fnt, max_w, max_words)
+        h = int(len(lines) * size * spacing)
+        if h <= max_h and all(draw.textlength(l, font=fnt) <= max_w for l in lines):
+            return fnt, lines, size
+        size -= 4
+    fnt = font(path, min_size)
+    return fnt, wrap(draw, text, fnt, max_w, max_words), min_size
+
+
+def draw_lines(draw, lines, fnt, size, x, y, fill, spacing=1.12, highlight=None):
+    for line in lines:
+        if highlight and any(h.lower() in line.lower() for h in highlight):
+            draw.text((x, y), line, font=fnt, fill=ACCENT)
+        else:
+            draw.text((x, y), line, font=fnt, fill=fill)
+        y += int(size * spacing)
+    return y
+
+
+def base(w, h):
+    img = Image.new("RGB", (w, h), NAVY)
+    d = ImageDraw.Draw(img)
+    # pita dekoratif bawah
+    d.rectangle([0, h - 14, w, h], fill=NAVY_2)
+    return img, d
+
+
+def header(d, w, pad, label):
+    d.rectangle([pad, pad, pad + 64, pad + 10], fill=ACCENT)
+    if label:
+        d.text((pad, pad + 30), label.upper(), font=font(F_SEMI, 30), fill=MUTED)
+    hf = font(F_SEMI, 32)
+    d.text((w - pad - d.textlength(HANDLE, font=hf), pad + 26), HANDLE, font=hf, fill=WHITE)
+
+
+def footer(d, w, h, pad, idx=None, total=None, swipe=False):
+    ff = font(F_MED, 30)
+    d.text((pad, h - pad - 40), TAGLINE, font=ff, fill=MUTED)
+    if swipe:
+        t = "Geser →"
+        d.text((w - pad - d.textlength(t, font=font(F_SEMI, 34)), h - pad - 44), t,
+               font=font(F_SEMI, 34), fill=ACCENT)
+    elif idx is not None and total:
+        t = f"{idx}/{total}"
+        d.text((w - pad - d.textlength(t, font=ff), h - pad - 40), t, font=ff, fill=MUTED)
+
+
+def render_slide(slide, w, h, label, idx, total, is_reel):
+    img, d = base(w, h)
+    pad = 90 if is_reel else 80
+    # Zona aman Reels: hindari 250px atas & 420px bawah (UI Instagram).
+    top = 260 if is_reel else pad + 120
+    bottom = h - (440 if is_reel else pad + 110)
+    header(d, w, pad if not is_reel else 160, label if idx == 1 else "")
+    max_w = w - 2 * pad
+    kind = slide.get("kind", "body")
+
+    if kind == "hook":
+        fnt, lines, size = fit_text(d, slide["title"], F_BLACK, 132 if is_reel else 112, 64,
+                                    max_w, bottom - top - 160)
+        block_h = int(len(lines) * size * 1.12)
+        y = top + (bottom - top - block_h) // 2 - 40
+        y = draw_lines(d, lines, fnt, size, pad, y, WHITE, highlight=slide.get("highlight"))
+        if slide.get("sub"):
+            sf = font(F_SEMI, 44)
+            for l in wrap(d, slide["sub"], sf, max_w, 9):
+                d.text((pad, y + 30), l, font=sf, fill=ACCENT)
+                y += 58
+    elif kind == "cta":
+        fnt, lines, size = fit_text(d, slide["title"], F_BLACK, 104, 56, max_w, 420)
+        y = top + 120
+        y = draw_lines(d, lines, fnt, size, pad, y, WHITE)
+        if slide.get("body"):
+            bf = font(F_MED, 48)
+            y += 40
+            for l in wrap(d, slide["body"], bf, max_w, 12):
+                d.text((pad, y), l, font=bf, fill=MUTED)
+                y += 66
+        # tombol follow
+        bw, bh = 520, 110
+        by = min(y + 80, bottom - bh)
+        d.rounded_rectangle([pad, by, pad + bw, by + bh], radius=55, fill=ACCENT)
+        t = "Follow " + HANDLE
+        tf = font(F_BOLD, 44)
+        d.text((pad + (bw - d.textlength(t, font=tf)) / 2, by + 28), t, font=tf, fill=NAVY)
+    else:
+        y = top + 40
+        if slide.get("num"):
+            nf = font(F_BLACK, 150)
+            d.text((pad, y - 30), str(slide["num"]), font=nf, fill=ACCENT)
+            y += 170
+        fnt, lines, size = fit_text(d, slide["title"], F_BOLD, 88 if is_reel else 76, 48,
+                                    max_w, 420)
+        y = draw_lines(d, lines, fnt, size, pad, y, WHITE)
+        if slide.get("body"):
+            y += 36
+            bfnt, blines, bsize = fit_text(d, slide["body"], F_MED, 52 if is_reel else 44, 32,
+                                           max_w, bottom - y, spacing=1.38, max_words=14)
+            draw_lines(d, blines, bfnt, bsize, pad, y, MUTED, spacing=1.38)
+        if slide.get("source"):
+            sf = font(F_MED, 28)
+            d.text((pad, bottom - 10), "Sumber: " + slide["source"], font=sf, fill=MUTED)
+
+    footer(d, w, h, pad if not is_reel else 160,
+           idx, total, swipe=(not is_reel and idx == 1))
+    return img
+
+
+def make_reel(frames, out_mp4, durations):
+    """Gabungkan frame jadi MP4 9:16 dengan transisi fade + zoom pelan."""
+    fps = 30
+    tmp = out_mp4.parent / "_clips"
+    tmp.mkdir(exist_ok=True)
+    clips = []
+    for i, (f, dur) in enumerate(zip(frames, durations)):
+        c = tmp / f"c{i}.mp4"
+        frames_n = int(dur * fps)
+        vf = (f"scale=1188:2112,zoompan=z='min(1+0.0006*on,1.06)':d={frames_n}"
+              f":x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':s=1080x1920:fps={fps},"
+              f"fade=t=in:st=0:d=0.25,fade=t=out:st={dur - 0.25}:d=0.25,format=yuv420p")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-i", str(f),
+                        "-t", str(dur), "-vf", vf, "-c:v", "libx264", "-preset", "medium",
+                        "-crf", "20", "-r", str(fps), str(c)], check=True)
+        clips.append(c)
+    lst = tmp / "list.txt"
+    lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
+    total = sum(durations)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
+                    "-i", str(lst), "-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo",
+                    "-t", str(total), "-c:v", "copy", "-c:a", "aac", "-b:a", "128k",
+                    "-shortest", "-movflags", "+faststart", str(out_mp4)], check=True)
+    shutil.rmtree(tmp)
+
+
+def main(path):
+    post_file = Path(path)
+    post = json.loads(post_file.read_text())
+    out = post_file.parent
+    is_reel = post["format"] == "reel"
+    w, h = (1080, 1920) if is_reel else (1080, 1350)
+    slides = post["slides"]
+    files = []
+    for i, s in enumerate(slides, 1):
+        img = render_slide(s, w, h, post.get("label", ""), i, len(slides), is_reel)
+        f = out / f"slide-{i:02d}.jpg"
+        img.save(f, "JPEG", quality=90)
+        files.append(f)
+    if is_reel:
+        durs = [s.get("seconds", 3.5) for s in slides]
+        make_reel(files, out / "reel.mp4", durs)
+        # cover = slide hook
+        shutil.copy(files[0], out / "cover.jpg")
+    print("OK:", ", ".join(p.name for p in sorted(out.iterdir())))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
