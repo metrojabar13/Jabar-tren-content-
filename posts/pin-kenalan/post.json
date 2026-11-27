@@ -1,0 +1,41 @@
+{
+  "date": "pinned",
+  "pillar": "Profil akun (pinned post)",
+  "format": "carousel",
+  "label": "Kenalan",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Kenalan dulu sama Jabar Tren",
+      "highlight": ["Jabar Tren"],
+      "sub": "Geser buat tahu kenapa harus follow"
+    },
+    {
+      "num": 1,
+      "title": "Fakta unik Jabar yang jarang kamu tahu",
+      "body": "Sejarah, tempat, rekor, sampai asal-usul nama daerah. Hal yang tiap hari kamu lewati, ternyata ada ceritanya."
+    },
+    {
+      "num": 2,
+      "title": "Kabar Jabar, dijelasin singkat",
+      "body": "Bukan cuma beritanya, tapi apa artinya buat kamu. Termasuk kebijakan KDM yang ngaruh ke warga."
+    },
+    {
+      "num": 3,
+      "title": "Kuliner & wisata buat Barudak",
+      "body": "Rekomendasi tempat makan, jalan-jalan, dan hal relatable khas warga Jawa Barat."
+    },
+    {
+      "num": 4,
+      "title": "Punya info atau video viral?",
+      "body": "Kirim lewat DM. Info dari daerahmu bisa tayang di sini. Mau kerjasama atau pasang iklan? DM juga ya."
+    },
+    {
+      "kind": "cta",
+      "title": "Satu fakta Jabar tiap hari",
+      "body": "Follow, nyalakan notifikasi, dan komen kamu dari daerah mana!"
+    }
+  ],
+  "caption": "Halo Barudak! 👋 Kenalan dulu sama Jabar Tren.\n\nDi sini kamu dapat:\n📍 Fakta unik Jawa Barat yang jarang kamu tahu\n📰 Kabar Jabar yang dijelasin singkat, apa artinya buat kamu\n🍜 Kuliner & wisata khas Jabar\n\nPunya info atau video viral dari daerahmu? Kirim lewat DM 📩\nMau kerjasama atau pasang iklan? DM juga ya.\n\nKomen kamu dari daerah mana 👇\n\n#jabartren #lebihtahujabar #jawabarat #bandung",
+  "status": "draft"
+}
