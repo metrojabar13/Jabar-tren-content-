@@ -50,6 +50,15 @@ const S={
      <path d="M-74 40 C-40 70 -20 30 0 60 C20 90 40 40 74 60" fill="none" stroke="${C.choc}" stroke-width="12" stroke-linecap="round"/>
      <path d="M-60 120 C-20 150 20 110 60 140" fill="none" stroke="${C.choc}" stroke-width="10" stroke-linecap="round"/>
      <rect x="20" y="-90" width="14" height="190" rx="7" fill="${C.red}" transform="rotate(14 27 0)"/></g>`,
+ wisata:`<g transform="translate(450 0)">${shadow(0,515,300,18)}
+   <rect x="-230" y="230" width="300" height="280" rx="34" fill="${C.y}"/><rect x="-230" y="230" width="300" height="60" rx="30" fill="${C.y2}"/>
+   <rect x="-130" y="170" width="100" height="70" rx="20" fill="none" stroke="${C.white}" stroke-width="18"/>
+   <rect x="-170" y="300" width="26" height="200" rx="8" fill="${C.y2}"/><rect x="-4" y="300" width="26" height="200" rx="8" fill="${C.y2}"/>
+   <circle cx="-120" cy="400" r="34" fill="${C.white}"/><text x="-120" y="414" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="38" fill="#0B1F3A">BDG</text>
+   <g transform="translate(150 300)"><rect x="-80" y="-60" width="200" height="140" rx="24" fill="${C.white}"/><rect x="-20" y="-90" width="70" height="40" rx="10" fill="${C.white}"/>
+     <circle cx="20" cy="10" r="48" fill="#0B1F3A"/><circle cx="20" cy="10" r="30" fill="#33557F"/><circle cx="8" cy="-2" r="9" fill="${C.white}" opacity=".7"/><circle cx="90" cy="-36" r="10" fill="${C.red}"/></g>
+   <g transform="translate(220 90)"><path d="M0 120 C-30 70 -70 40 -70 0 A70 70 0 1 1 70 0 C70 40 30 70 0 120Z" fill="${C.red}"/><circle r="28" fill="${C.white}"/></g>
+   <path d="M-260 140 q120 -90 240 -20 t220 -40" fill="none" stroke="${C.white}" stroke-width="8" stroke-dasharray="4 22" stroke-linecap="round" opacity=".6"/></g>`,
  kantor:`<g transform="translate(450 0)">${shadow(0,520,330,18)}
    <rect x="-260" y="180" width="200" height="330" rx="10" fill="${C.navy2}" stroke="${C.line}" stroke-width="6"/>
    <rect x="-40" y="80" width="230" height="430" rx="10" fill="${C.white}"/>
