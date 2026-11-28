@@ -134,7 +134,7 @@ def footer(d, w, h, pad, idx=None, total=None, swipe=False):
         t = "Geser →"
         d.text((w - pad - d.textlength(t, font=font(F_SEMI, 34)), h - pad - 44), t,
                font=font(F_SEMI, 34), fill=ACCENT)
-    elif idx is not None and total:
+    elif idx is not None and total and total > 1:
         t = f"{idx}/{total}"
         d.text((w - pad - d.textlength(t, font=ff), h - pad - 40), t, font=ff, fill=MUTED)
 
@@ -238,7 +238,7 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
         d = ImageDraw.Draw(img)
 
     footer(d, w, h, pad if not is_reel else 160,
-           idx, total, swipe=(not is_reel and idx == 1))
+           idx, total, swipe=(not is_reel and idx == 1 and (total or 0) > 1))
     return img
 
 
