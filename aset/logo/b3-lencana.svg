@@ -1,0 +1,5 @@
+<svg id="s" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080"><rect width="1080" height="1080" fill="#0B1F3A"></rect><g id="m" transform="translate(263.73595505617976 540) scale(0.9831460674157303)"><rect x="-80" y="-340" width="0" height="0"></rect>
+   <rect id="box" x="-75" y="-345" width="712" height="690" rx="96" fill="none" stroke="#FFC72C" stroke-width="22"></rect>
+   <text x="0" y="0" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="230" letter-spacing="-5" fill="#fff">ȷabar</text>
+   <path d="M32 -142.3 C 9.45 -175.1, -9 -197.65, -9 -212 A 41 41 0 1 1 73 -212 C 73 -197.65, 54.55 -175.1, 32 -142.3 Z" fill="#FFC72C"></path><circle cx="32" cy="-212" r="15.58" fill="#0B1F3A"></circle>
+   <text x="0" y="210" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="230" letter-spacing="-5" fill="#FFC72C">tren<tspan fill="#fff">.</tspan></text></g></svg>
