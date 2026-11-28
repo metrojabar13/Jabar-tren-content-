@@ -1,0 +1,68 @@
+# Panduan konten harian @jabar_tren
+
+Strategi lengkap: dokumen "Strategi Konten Instagram @jabar_tren"
+(https://claude.ai/artifact/SLNSXvfiz6evUnXAY2sYbt). File ini adalah aturan kerja
+harian yang dipakai tugas terjadwal. Semua jam dalam WIB.
+
+## Jadwal 5 konten per hari
+
+| Jam   | Slot              | Isi                                                         | Format                           | Persetujuan |
+|-------|-------------------|-------------------------------------------------------------|----------------------------------|-------------|
+| 06.00 | `pagi`            | Prakiraan cuaca 27 kab/kota Jabar dari BMKG                 | Carousel/Reel bergantian (lihat bawah) | **Otomatis, tanpa persetujuan** |
+| 11.30 | `siang`           | Rekomendasi makan siang untuk karyawan kantoran            | Carousel (atau Reel)            | Draf dulu   |
+| 15.30 | `sore`            | Rekomendasi tempat ngopi di Bandung ATAU peristiwa yang lagi hype di Jabar | Carousel/Reel | Draf dulu |
+| 18.30 | `malam`           | Kalender mingguan (lihat bawah)                             | sesuai kalender                  | Draf dulu   |
+| 20.00 | `kabkota`         | Fakta unik kabupaten/kota Jabar, seri 27 daerah             | Reel                             | Draf dulu   |
+
+Cuaca: tanggal genap = carousel, tanggal ganjil = reel.
+
+### Kalender mingguan slot 18.30
+
+| Hari   | Topik                                                         | Format   |
+|--------|---------------------------------------------------------------|----------|
+| Senin  | Asal-usul nama daerah (seri "Ci-": Cimahi, Cianjur, Ciwidey, …) | Reel     |
+| Selasa | Kabar Jabar versi penjelas: "apa artinya buat kamu" (BUKAN harga cabai/harga pangan) | Carousel |
+| Rabu   | Jalan/daerah rawan saat musim hujan (longsor, banjir)          | Reel     |
+| Kamis  | KDM & kebijakan Jabar yang ngaruh ke warga                     | Reel     |
+| Jumat  | Kuliner malam Bandung                                         | Carousel |
+| Sabtu  | Fakta unik / tempat bersejarah Jabar                           | Reel     |
+| Minggu | "Barudak, daerah mana yang paling…?" + rangkuman minggu ini   | Reel     |
+
+## Alur kerja
+
+1. Folder per konten: `posts/YYYY-MM-DD-<slot>/` berisi `post.json` + hasil render.
+   `status`: `draft` → `approved` (setelah pengguna bilang setuju) → `posted`.
+2. Draf dikirim ke pengguna ±2 jam sebelum tayang. Tanpa persetujuan: JANGAN posting,
+   kirim pengingat saja. Pengecualian: slot `pagi` (cuaca) langsung diposting.
+3. Render: `python3 generator/render.py posts/<folder>/post.json`.
+   Cuaca: `python3 generator/bmkg.py > posts/<folder>/bmkg.json`, lalu
+   `python3 generator/cuaca.py posts/<folder>/bmkg.json carousel|reel`, lalu render.
+4. Commit & push ke `main`, lalu posting lewat Windsor.ai (connector `instagram`,
+   akun `17841471676361224`) memakai URL dengan commit SHA:
+   - Reel: `create_video_post`, `video_url` =
+     `https://cdn.jsdelivr.net/gh/metrojabar13/Jabar-tren-content-@<sha>/posts/<folder>/reel.mp4`,
+     `cover_url` = raw.githubusercontent `.../<sha>/posts/<folder>/cover.jpg`, `share_to_feed: true`.
+   - Carousel: `create_carousel_post`, `image_urls` = raw.githubusercontent `.../<sha>/posts/<folder>/slide-XX.jpg`.
+5. **Kalau posting timeout, JANGAN langsung ulangi.** Cek dulu daftar media lewat
+   `get_data` (field `media_id`, `timestamp`, `media_permalink`, `media_caption`,
+   `force_refresh: true`). Ulangi hanya kalau postingannya memang belum ada.
+6. Setelah tayang: isi `status: posted`, `media_id`, `permalink`, `posted_at`, push, lapor ke pengguna.
+
+## Aturan isi
+
+- **Jangan mengarang.** Nama tempat, alamat, harga, jam buka, dan berita wajib dicek
+  lewat web search terbaru, dan sumbernya dicatat di `post.json` (`sources`).
+  Kalau tidak bisa dipastikan, jangan dicantumkan (misal tulis "harga mulai ±Rp…"
+  hanya kalau ada sumbernya).
+- Makan siang: fokus area kantor (Bandung pusat kota, Dago, Buah Batu, Gedung Sate,
+  Asia Afrika, dll.), budget karyawan, buka di jam makan siang. Variasikan area & jenis.
+- Ngopi/hype: tempat ngopi Bandung yang benar-benar ada; atau peristiwa/tren Jabar yang
+  sedang ramai (cek berita hari itu). Jangan ulang tempat yang sudah pernah dibahas
+  (cek `posts/`).
+- Seri kab/kota: ikuti `series/kabkota.json` (urutan & yang sudah tayang). Satu daerah
+  per hari; tandai `done` setelah tayang.
+- Hook di slide/frame pertama, teks besar, maks 6 kata per baris, template navy + putih.
+- Sapaan "Barudak". Hashtag: `#jabartren #lebihtahujabar` + 2–3 hashtag topik.
+  **Jangan pakai #infojabar.**
+- Jangan pakai foto/musik tanpa izin. Pakai aset di `aset/foto` & `aset/musik` kalau cocok.
+- Emoji hanya di caption (font slide tidak mendukung emoji).
