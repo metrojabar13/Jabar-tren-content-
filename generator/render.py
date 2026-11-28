@@ -30,6 +30,13 @@ WHITE = (255, 255, 255)
 MUTED = (178, 193, 214)
 ACCENT = (255, 199, 44)
 
+COND_COLORS = {
+    "Cerah": (255, 214, 102), "Cerah Berawan": (255, 226, 150), "Berawan": (178, 193, 214),
+    "Berawan Tebal": (150, 165, 190), "Kabut": (178, 193, 214), "Udara Kabur": (178, 193, 214),
+    "Hujan Ringan": (120, 190, 255), "Hujan Sedang": (60, 150, 255),
+    "Hujan Lebat": (255, 120, 90), "Hujan Petir": (255, 95, 95), "Petir": (255, 95, 95),
+}
+
 HANDLE = "@jabar_tren"
 TAGLINE = "#lebihtahujabar"
 
@@ -160,6 +167,29 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
         t = "Follow " + HANDLE
         tf = font(F_BOLD, 44)
         d.text((pad + (bw - d.textlength(t, font=tf)) / 2, by + 28), t, font=tf, fill=NAVY)
+    elif kind == "table":
+        # Tabel cuaca: nama daerah | suhu | kondisi (warna sesuai tingkat hujan)
+        y = top + 10
+        fnt, lines, size = fit_text(d, slide["title"], F_BOLD, 64, 40, max_w, 160)
+        y = draw_lines(d, lines, fnt, size, pad, y, WHITE) + 10
+        if slide.get("subtitle"):
+            d.text((pad, y), slide["subtitle"], font=font(F_MED, 30), fill=MUTED)
+            y += 56
+        rows = slide["rows"]
+        avail = bottom - y
+        rh = min(96, avail // max(len(rows), 1))
+        nf, tf, cf = font(F_SEMI, 38), font(F_BOLD, 38), font(F_SEMI, 34)
+        for i, r in enumerate(rows):
+            if i % 2 == 0:
+                d.rounded_rectangle([pad - 16, y, w - pad + 16, y + rh - 8], radius=14, fill=NAVY_2)
+            cy = y + (rh - 8) / 2
+            d.text((pad, cy - 22), r["name"], font=nf, fill=WHITE)
+            t = r["temp"]
+            d.text((pad + 430, cy - 22), t, font=tf, fill=WHITE)
+            col = COND_COLORS.get(r["cond"], MUTED)
+            d.ellipse([pad + 600, cy - 11, pad + 622, cy + 11], fill=col)
+            d.text((pad + 636, cy - 20), r["cond"], font=cf, fill=col)
+            y += rh
     else:
         y = top + 40
         if slide.get("num"):
