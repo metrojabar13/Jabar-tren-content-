@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#0B1F3A"/>
+  <circle cx="540" cy="540" r="440" fill="none" stroke="#FFC72C" stroke-width="26"/>
+  <rect x="455" y="275" width="170" height="30" rx="4" fill="#FFC72C"/>
+  <text x="540" y="725" text-anchor="middle" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="440" letter-spacing="-22" fill="#FFFFFF">JT</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080">
+  <rect width="1080" height="1080" fill="#0B1F3A"/>
+  <g transform="translate(540 0)">
+    <rect x="-300" y="300" width="140" height="28" rx="4" fill="#FFC72C"/>
+    <text x="-306" y="535" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="230" letter-spacing="-10" fill="#FFFFFF">jabar</text>
+    <text x="-306" y="755" font-family="Inter Display, Inter, sans-serif" font-weight="900" font-size="230" letter-spacing="-10" fill="#FFC72C">tren<tspan fill="#FFFFFF">.</tspan></text>
+  </g>
+</svg>
