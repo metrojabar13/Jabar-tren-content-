@@ -66,3 +66,9 @@ Cuaca: tanggal genap = carousel, tanggal ganjil = reel.
   **Jangan pakai #infojabar.**
 - Jangan pakai foto/musik tanpa izin. Pakai aset di `aset/foto` & `aset/musik` kalau cocok.
 - Emoji hanya di caption (font slide tidak mendukung emoji).
+- **Pakai ilustrasi yang relevan di setiap slide** (field `"illustration"` di tiap slide,
+  path ke PNG transparan). Ilustrasi flat dibuat sendiri lewat `aset/ilustrasi/build.js`
+  (gaya: bentuk sederhana, warna brand navy/putih/kuning + warna makanan). Pakai yang sudah ada
+  kalau cocok (hook, sunda, prasmanan, ayam, mie, kantor); kalau tidak ada yang cocok,
+  tambahkan ilustrasi baru di build.js, jalankan `node aset/ilustrasi/build.js`, dan cek visual.
+  Jangan pakai foto/gambar dari internet.

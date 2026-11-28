@@ -1,0 +1,66 @@
+// Ilustrasi flat untuk konten @jabar_tren. Kanvas 900x560, latar transparan.
+const {chromium}=require('playwright');const fs=require('fs');
+const C={navy2:'#142E54',line:'#23406B',white:'#F4F6FA',shade:'#D9DFEA',y:'#FFC72C',y2:'#F2A81D',
+ red:'#E2483A',red2:'#B8352A',leaf:'#3FA34D',leaf2:'#2D7A39',brown:'#C9762B',brown2:'#9E5419',
+ noodle:'#F3C66B',broth:'#D98B3A',green:'#9CCB5A',choc:'#5B3A29',rice:'#FFFFFF'};
+const shadow=(cx,cy,rx,ry=18)=>`<ellipse cx="${cx}" cy="${cy}" rx="${rx}" ry="${ry}" fill="#000" opacity=".22"/>`;
+const steam=(x,y)=>[0,40,80].map(d=>`<path d="M${x+d} ${y} q-18 -30 0 -60 q18 -30 0 -60" fill="none" stroke="${C.white}" stroke-width="10" stroke-linecap="round" opacity=".55"/>`).join('');
+const plate=(cx,cy,r)=>`${shadow(cx,cy+r*0.34,r*1.02,r*0.16)}<ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r*0.34}" fill="${C.shade}"/><ellipse cx="${cx}" cy="${cy-6}" rx="${r*0.92}" ry="${r*0.3}" fill="${C.white}"/><ellipse cx="${cx}" cy="${cy-6}" rx="${r*0.62}" ry="${r*0.19}" fill="none" stroke="${C.shade}" stroke-width="4"/>`;
+const rice=(cx,cy,w)=>`<path d="M${cx-w/2} ${cy} q${w/2} ${-w*0.95} ${w} 0 z" fill="${C.rice}" stroke="${C.shade}" stroke-width="4"/>`+
+  [[-.2,-.25],[.05,-.45],[.22,-.2],[-.05,-.12]].map(([a,b])=>`<ellipse cx="${cx+a*w}" cy="${cy+b*w}" rx="7" ry="4" fill="${C.shade}"/>`).join('');
+const drum=(x,y,s,rot)=>`<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})">
+  <rect x="58" y="-9" width="70" height="18" rx="9" fill="${C.white}"/><circle cx="132" cy="-11" r="13" fill="${C.white}"/><circle cx="132" cy="11" r="13" fill="${C.white}"/>
+  <path d="M-70 0 C-70 -58 30 -62 66 -14 L66 14 C30 62 -70 58 -70 0 Z" fill="${C.brown}"/>
+  <path d="M-52 -8 C-40 -40 10 -44 40 -18" fill="none" stroke="${C.y2}" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  ${[[-30,10],[0,22],[20,-4],[-45,-20]].map(([a,b])=>`<circle cx="${a}" cy="${b}" r="6" fill="${C.brown2}"/>`).join('')}</g>`;
+const cobek=(cx,cy)=>`${shadow(cx,cy+46,120,16)}<path d="M${cx-120} ${cy} h240 q-10 52 -120 52 q-110 0 -120 -52z" fill="#6B6F7A"/><ellipse cx="${cx}" cy="${cy}" rx="120" ry="26" fill="#858A96"/><ellipse cx="${cx}" cy="${cy}" rx="98" ry="18" fill="${C.red}"/>
+  ${[[-40,-4],[10,4],[50,-3],[-10,-8]].map(([a,b])=>`<circle cx="${cx+a}" cy="${cy+b}" r="7" fill="${C.red2}"/>`).join('')}<circle cx="${cx+30}" cy="${cy-2}" r="5" fill="${C.y}"/>
+  <rect x="${cx+40}" y="${cy-110}" width="34" height="120" rx="17" transform="rotate(30 ${cx+57} ${cy-50})" fill="#9CA1AC"/>`;
+const pepes=(cx,cy)=>`${shadow(cx,cy+40,170,18)}<path d="M${cx-180} ${cy+20} L${cx+180} ${cy+20} L${cx+150} ${cy-40} L${cx-150} ${cy-40}Z" fill="${C.leaf2}"/>
+  <path d="M${cx-150} ${cy-40} C${cx-60} ${cy-110} ${cx+60} ${cy-110} ${cx+150} ${cy-40}Z" fill="${C.leaf}"/>
+  <path d="M${cx-130} ${cy-40} C${cx-50} ${cy-92} ${cx+50} ${cy-92} ${cx+130} ${cy-40}" fill="none" stroke="#6CC377" stroke-width="5"/>
+  <rect x="${cx-8}" y="${cy-104}" width="16" height="130" fill="#B9874E"/><rect x="${cx-150}" y="${cy-14}" width="300" height="10" fill="#2A6B33" opacity=".5"/>`;
+const bowl=(cx,cy,r,fill,top)=>`${shadow(cx,cy+r*0.78,r*0.9,r*0.12)}<path d="M${cx-r} ${cy} A ${r} ${r*0.85} 0 0 0 ${cx+r} ${cy} Z" fill="${C.white}"/>
+  <path d="M${cx-r*0.86} ${cy+r*0.38} A ${r} ${r*0.8} 0 0 0 ${cx+r*0.86} ${cy+r*0.38}" fill="none" stroke="${C.y}" stroke-width="14"/>
+  <ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r*0.24}" fill="${C.shade}"/><ellipse cx="${cx}" cy="${cy+2}" rx="${r*0.9}" ry="${r*0.19}" fill="${fill}"/>${top||''}`;
+const S={
+ hook:`${plate(450,430,250)}${rice(380,420,170)}${drum(560,385,0.85,-12)}
+   <ellipse cx="470" cy="440" rx="40" ry="14" fill="${C.leaf}"/><circle cx="300" cy="438" r="22" fill="${C.red}"/>
+   ${steam(330,250)}
+   <g transform="translate(760 150)"><circle r="92" fill="${C.y}"/><circle r="74" fill="${C.white}"/><rect x="-5" y="-56" width="10" height="60" rx="5" fill="#0B1F3A"/><rect x="-4" y="-4" width="48" height="10" rx="5" fill="#0B1F3A" transform="rotate(30)"/><circle r="10" fill="${C.red}"/></g>
+   <g transform="translate(110 280)"><rect x="-10" y="-150" width="20" height="230" rx="10" fill="${C.white}"/><rect x="-26" y="-170" width="52" height="70" rx="20" fill="${C.white}"/></g>
+   <g transform="translate(160 280)"><rect x="-9" y="-160" width="18" height="240" rx="9" fill="${C.white}"/>${[-18,-6,6,18].map(d=>`<rect x="${d-3}" y="-200" width="6" height="60" rx="3" fill="${C.white}"/>`).join('')}</g>`,
+ sunda:`${pepes(330,380)}${cobek(680,400)}${steam(270,250)}
+   <g transform="translate(470 470)">${plate(0,0,110)}${rice(0,-10,90)}</g>`,
+ prasmanan:`<rect x="70" y="330" width="760" height="160" rx="22" fill="${C.navy2}" stroke="${C.line}" stroke-width="6"/>${shadow(450,500,390,18)}
+   ${bowl(180,350,95,C.leaf,'')}${bowl(390,340,95,C.brown,`${drum(390,322,0.42,-10)}`)}${bowl(600,350,95,'#E8D9A0',`<circle cx="575" cy="345" r="12" fill="${C.red}"/><circle cx="620" cy="350" r="10" fill="${C.leaf}"/>`)}
+   ${bowl(770,370,70,C.red,'')}${steam(360,250)}
+   <g transform="translate(130 150)"><rect x="-8" y="0" width="16" height="140" rx="8" fill="${C.white}" transform="rotate(-25)"/><ellipse cx="-30" cy="-20" rx="34" ry="44" fill="${C.white}" transform="rotate(-25)"/></g>
+`,
+ ayam:`${plate(450,430,270)}${drum(360,385,1.15,-18)}${drum(560,400,1.05,16)}
+   <ellipse cx="300" cy="455" rx="60" ry="16" fill="${C.leaf}"/><circle cx="640" cy="458" r="30" fill="${C.red}"/><circle cx="632" cy="452" r="8" fill="${C.red2}"/>${steam(400,230)}
+`,
+ mie:`${bowl(360,330,210,C.broth,`
+     ${[0,1,2,3,4,5].map(i=>`<path d="M${230+i*42} 330 q20 -26 40 0 t40 0" fill="none" stroke="${C.noodle}" stroke-width="12" stroke-linecap="round"/>`).join('')}
+     <circle cx="300" cy="318" r="30" fill="#A9886A"/><circle cx="420" cy="322" r="30" fill="#A9886A"/><circle cx="292" cy="310" r="8" fill="#C7A585"/>
+     <ellipse cx="360" cy="330" rx="34" ry="12" fill="${C.leaf}"/>`)}
+   <rect x="430" y="90" width="16" height="300" rx="8" fill="${C.y}" transform="rotate(28 438 240)"/><rect x="470" y="90" width="16" height="300" rx="8" fill="${C.y2}" transform="rotate(32 478 240)"/>
+   ${steam(320,160)}
+   <g transform="translate(720 210)">${shadow(0,250,90,14)}<path d="M-80 0 L80 0 L62 240 L-62 240Z" fill="${C.white}" opacity=".35"/><path d="M-74 40 L74 40 L62 236 L-62 236Z" fill="${C.green}"/>
+     <path d="M-74 40 C-40 70 -20 30 0 60 C20 90 40 40 74 60" fill="none" stroke="${C.choc}" stroke-width="12" stroke-linecap="round"/>
+     <path d="M-60 120 C-20 150 20 110 60 140" fill="none" stroke="${C.choc}" stroke-width="10" stroke-linecap="round"/>
+     <rect x="20" y="-90" width="14" height="190" rx="7" fill="${C.red}" transform="rotate(14 27 0)"/></g>`,
+ kantor:`<g transform="translate(450 0)">${shadow(0,520,330,18)}
+   <rect x="-260" y="180" width="200" height="330" rx="10" fill="${C.navy2}" stroke="${C.line}" stroke-width="6"/>
+   <rect x="-40" y="80" width="230" height="430" rx="10" fill="${C.white}"/>
+   <rect x="210" y="250" width="120" height="260" rx="10" fill="${C.navy2}" stroke="${C.line}" stroke-width="6"/>
+   ${[0,1,2,3,4,5].map(r=>[0,1,2].map(c=>`<rect x="${-18+c*72}" y="${110+r*62}" width="46" height="36" rx="6" fill="${(r+c)%3?'#9FB3CF':C.y}"/>`).join('')).join('')}
+   ${[0,1,2,3].map(r=>[0,1].map(c=>`<rect x="${-232+c*80}" y="${210+r*70}" width="50" height="40" rx="6" fill="#33557F"/>`).join('')).join('')}
+   <rect x="45" y="440" width="60" height="70" rx="6" fill="#0B1F3A"/>
+   <g transform="translate(300 120)"><path d="M0 120 C-30 70 -70 40 -70 0 A70 70 0 1 1 70 0 C70 40 30 70 0 120Z" fill="${C.y}"/><circle r="28" fill="#0B1F3A"/></g></g>`,
+};
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
+for(const [n,g] of Object.entries(S)){
+  await p.setContent(`<html><body style="margin:0;background:transparent"><svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">${g}</svg></body></html>`);
+  await p.waitForTimeout(150);await p.screenshot({path:n+'.png',omitBackground:true});}
+await b.close()})();

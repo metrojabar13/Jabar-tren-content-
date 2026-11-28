@@ -8,33 +8,41 @@
     {
       "kind": "hook",
       "title": "4 makan siang legendaris dekat kantor di pusat Bandung",
-      "highlight": ["legendaris"],
-      "sub": "Simpan buat jam istirahat kantor"
+      "highlight": [
+        "legendaris"
+      ],
+      "sub": "Simpan buat jam istirahat kantor",
+      "illustration": "aset/ilustrasi/hook.png"
     },
     {
       "num": 1,
       "title": "Warung Nasi Bu Eha",
-      "body": "Jl. Cihapit No. 32 (Pasar Cihapit). Masakan Sunda sejak zaman kemerdekaan: pepes, gepuk, sambal dadak. Menu favorit sering habis siang, datang sebelum jam 12."
+      "body": "Jl. Cihapit No. 32 (Pasar Cihapit). Masakan Sunda sejak zaman kemerdekaan: pepes, gepuk, sambal dadak. Menu favorit sering habis siang, datang sebelum jam 12.",
+      "illustration": "aset/ilustrasi/sunda.png"
     },
     {
       "num": 2,
       "title": "Nasi Bancakan",
-      "body": "Jl. Diponegoro No. 25, Dago bawah. Prasmanan Sunda, ambil sendiri: ayam goreng, pepes, karedok. Cocok buat yang ngantor di sekitar Gedung Sate."
+      "body": "Jl. Diponegoro No. 25, Dago bawah. Prasmanan Sunda, ambil sendiri: ayam goreng, pepes, karedok. Cocok buat yang ngantor di sekitar Gedung Sate.",
+      "illustration": "aset/ilustrasi/prasmanan.png"
     },
     {
       "num": 3,
       "title": "Tjap Ajam 38",
-      "body": "Jl. Naripan No. 38, dekat Braga. Spesialis ayam kampung goreng yang empuk. Sekitar Rp25–45 ribu per porsi. Buka mulai 09.00."
+      "body": "Jl. Naripan No. 38, dekat Braga. Spesialis ayam kampung goreng yang empuk. Sekitar Rp25–45 ribu per porsi. Buka mulai 09.00.",
+      "illustration": "aset/ilustrasi/ayam.png"
     },
     {
       "num": 4,
       "title": "RM Linggarjati",
-      "body": "Kawasan Tamblong. Mie yamin, bakso, dan es alpukat khas Bandung sejak 1950-an. Sekitar Rp25–50 ribu."
+      "body": "Kawasan Tamblong. Mie yamin, bakso, dan es alpukat khas Bandung sejak 1950-an. Sekitar Rp25–50 ribu.",
+      "illustration": "aset/ilustrasi/mie.png"
     },
     {
       "kind": "cta",
       "title": "Kantor kamu di daerah mana?",
-      "body": "Komen lokasimu, nanti kita bikin rekomendasi makan siang buat area kamu."
+      "body": "Komen lokasimu, nanti kita bikin rekomendasi makan siang buat area kamu.",
+      "illustration": "aset/ilustrasi/kantor.png"
     }
   ],
   "caption": "Jam istirahat cuma sejam? Ini 4 makan siang legendaris dekat kantor di pusat Kota Bandung 🍛\n\n1️⃣ Warung Nasi Bu Eha (Jl. Cihapit 32, Pasar Cihapit): masakan Sunda, pepes, gepuk, sambal dadak. Datang sebelum jam 12, menu favorit cepat habis.\n2️⃣ Nasi Bancakan (Jl. Diponegoro 25): prasmanan Sunda, ambil sendiri.\n3️⃣ Tjap Ajam 38 (Jl. Naripan 38): ayam kampung goreng, ±Rp25–45 ribu.\n4️⃣ RM Linggarjati (kawasan Tamblong): mie yamin, bakso & es alpukat sejak 1950-an, ±Rp25–50 ribu.\n\nHarga & jam buka bisa berubah, cek Google Maps dulu sebelum berangkat ya.\n\nBarudak, kantor kamu di mana? Komen, nanti kita bahas area kamu 👇\nSave & share ke temen sekantor!\n\n#jabartren #lebihtahujabar #kulinerbandung #makansiang #bandung",

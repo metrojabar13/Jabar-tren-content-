@@ -149,12 +149,15 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
     header(img, d, w, pad if not is_reel else 160, label if idx == 1 else "")
     max_w = w - 2 * pad
     kind = slide.get("kind", "body")
+    ill = root / slide["illustration"] if slide.get("illustration") else None
+    y = top
 
     if kind == "hook":
+        max_h = (bottom - top) // 2 - 20 if ill else bottom - top - 160
         fnt, lines, size = fit_text(d, slide["title"], F_BLACK, 132 if is_reel else 112, 64,
-                                    max_w, bottom - top - 160)
+                                    max_w, max_h)
         block_h = int(len(lines) * size * 1.12)
-        y = top + (bottom - top - block_h) // 2 - 40
+        y = top + 10 if ill else top + (bottom - top - block_h) // 2 - 40
         y = draw_lines(d, lines, fnt, size, pad, y, WHITE, highlight=slide.get("highlight"))
         if slide.get("sub"):
             sf = font(F_SEMI, 44)
@@ -163,7 +166,7 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
                 y += 58
     elif kind == "cta":
         fnt, lines, size = fit_text(d, slide["title"], F_BLACK, 104, 56, max_w, 420)
-        y = top + 120
+        y = top + (20 if ill else 120)
         y = draw_lines(d, lines, fnt, size, pad, y, WHITE)
         if slide.get("body"):
             bf = font(F_MED, 48)
@@ -178,6 +181,7 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
         t = "Follow " + HANDLE
         tf = font(F_BOLD, 44)
         d.text((pad + (bw - d.textlength(t, font=tf)) / 2, by + 28), t, font=tf, fill=NAVY)
+        y = by + bh
     elif kind == "table":
         # Tabel cuaca: nama daerah | suhu | kondisi (warna sesuai tingkat hujan)
         y = top + 10
@@ -213,11 +217,25 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
         if slide.get("body"):
             y += 36
             bfnt, blines, bsize = fit_text(d, slide["body"], F_MED, 52 if is_reel else 44, 32,
-                                           max_w, bottom - y, spacing=1.38, max_words=14)
-            draw_lines(d, blines, bfnt, bsize, pad, y, MUTED, spacing=1.38)
+                                           max_w, (bottom - y) // (2 if ill else 1),
+                                           spacing=1.38, max_words=14)
+            y = draw_lines(d, blines, bfnt, bsize, pad, y, MUTED, spacing=1.38)
         if slide.get("source"):
             sf = font(F_MED, 28)
             d.text((pad, bottom - 10), "Sumber: " + slide["source"], font=sf, fill=MUTED)
+
+    if ill:
+        # Ilustrasi mengisi ruang di bawah teks, di tengah, tanpa melewati batas aman bawah.
+        im = Image.open(ill).convert("RGBA")
+        bb = im.getchannel("A").getbbox()
+        if bb:
+            im = im.crop((max(bb[0] - 10, 0), max(bb[1] - 10, 0),
+                          min(bb[2] + 10, im.width), min(bb[3] + 10, im.height)))
+        area_top, area_bot = y + 30, bottom + (40 if not is_reel else 0)
+        scale = min((w - 2 * pad) * 0.92 / im.width, max(area_bot - area_top, 1) / im.height)
+        im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS)
+        img.paste(im, ((w - im.width) // 2, area_top + (area_bot - area_top - im.height) // 2), im)
+        d = ImageDraw.Draw(img)
 
     footer(d, w, h, pad if not is_reel else 160,
            idx, total, swipe=(not is_reel and idx == 1))
