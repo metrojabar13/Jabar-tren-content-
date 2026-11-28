@@ -23,6 +23,13 @@ const pepes=(cx,cy)=>`${shadow(cx,cy+40,170,18)}<path d="M${cx-180} ${cy+20} L${
 const bowl=(cx,cy,r,fill,top)=>`${shadow(cx,cy+r*0.78,r*0.9,r*0.12)}<path d="M${cx-r} ${cy} A ${r} ${r*0.85} 0 0 0 ${cx+r} ${cy} Z" fill="${C.white}"/>
   <path d="M${cx-r*0.86} ${cy+r*0.38} A ${r} ${r*0.8} 0 0 0 ${cx+r*0.86} ${cy+r*0.38}" fill="none" stroke="${C.y}" stroke-width="14"/>
   <ellipse cx="${cx}" cy="${cy}" rx="${r}" ry="${r*0.24}" fill="${C.shade}"/><ellipse cx="${cx}" cy="${cy+2}" rx="${r*0.9}" ry="${r*0.19}" fill="${fill}"/>${top||''}`;
+const cup=(cx,cy,s,fill)=>`<g transform="translate(${cx} ${cy}) scale(${s})">${shadow(0,118,150,16)}
+  <ellipse cx="0" cy="112" rx="150" ry="22" fill="${C.shade}"/>
+  <path d="M-110 -10 L110 -10 L92 100 Q0 128 -92 100 Z" fill="${C.white}"/>
+  <path d="M104 10 C170 10 170 80 92 80" fill="none" stroke="${C.white}" stroke-width="20"/>
+  <ellipse cx="0" cy="-10" rx="110" ry="24" fill="${fill||'#7B4A2C'}"/>
+  <path d="M-30 -14 q30 -18 60 0 q-30 14 -60 0z" fill="#E9D3B5" opacity=".9"/>
+  <rect x="-110" y="40" width="210" height="16" fill="${C.y}"/></g>`;
 const S={
  hook:`${plate(450,430,250)}${rice(380,420,170)}${drum(560,385,0.85,-12)}
    <ellipse cx="470" cy="440" rx="40" ry="14" fill="${C.leaf}"/><circle cx="300" cy="438" r="22" fill="${C.red}"/>
@@ -50,6 +57,18 @@ const S={
      <path d="M-74 40 C-40 70 -20 30 0 60 C20 90 40 40 74 60" fill="none" stroke="${C.choc}" stroke-width="12" stroke-linecap="round"/>
      <path d="M-60 120 C-20 150 20 110 60 140" fill="none" stroke="${C.choc}" stroke-width="10" stroke-linecap="round"/>
      <rect x="20" y="-90" width="14" height="190" rx="7" fill="${C.red}" transform="rotate(14 27 0)"/></g>`,
+ kopi:`<circle cx="690" cy="170" r="90" fill="${C.y}" opacity=".9"/>
+   <path d="M0 470 Q180 300 380 420 T760 360 L900 400 L900 560 L0 560Z" fill="${C.navy2}"/>
+   <path d="M0 520 Q220 400 460 480 T900 460 L900 560 L0 560Z" fill="#1C3A66"/>
+   ${cup(380,330,1.25)}${steam(330,150)}`,
+ 'kopi-gunung':`<path d="M0 430 L170 250 L280 360 L430 180 L620 400 L740 290 L900 430 L900 560 L0 560Z" fill="#1C3A66"/>
+   ${[[90,470],[200,500],[760,480],[840,500]].map(([x,y])=>`<path d="M${x} ${y} l-34 60 h68z" fill="${C.leaf2}"/><path d="M${x} ${y-36} l-28 50 h56z" fill="${C.leaf}"/>`).join('')}
+   ${cup(470,380,1.0)}${steam(430,220)}`,
+ 'kopi-hujan':`<rect x="120" y="40" width="660" height="400" rx="24" fill="#1C3A66" stroke="${C.white}" stroke-width="16"/>
+   <rect x="442" y="40" width="16" height="400" fill="${C.white}"/><rect x="120" y="232" width="660" height="16" fill="${C.white}"/>
+   ${Array.from({length:22},(_,i)=>`<line x1="${150+(i*61)%600}" y1="${70+(i*47)%320}" x2="${140+(i*61)%600}" y2="${100+(i*47)%320}" stroke="#78BEFF" stroke-width="6" stroke-linecap="round"/>`).join('')}
+   <rect x="60" y="430" width="780" height="30" rx="12" fill="${C.brown2}"/>
+   ${cup(450,330,0.95)}${steam(410,170)}`,
  wisata:`<g transform="translate(450 0)">${shadow(0,515,300,18)}
    <rect x="-230" y="230" width="300" height="280" rx="34" fill="${C.y}"/><rect x="-230" y="230" width="300" height="60" rx="30" fill="${C.y2}"/>
    <rect x="-130" y="170" width="100" height="70" rx="20" fill="none" stroke="${C.white}" stroke-width="18"/>

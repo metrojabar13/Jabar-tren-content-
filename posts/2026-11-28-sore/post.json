@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-28",
+  "slot": "15.30",
+  "pillar": "Kuliner, wisata & Barudak",
+  "format": "carousel",
+  "label": "Ngopi Sore",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "3 tempat ngopi sore weekend di Bandung",
+      "highlight": ["ngopi sore"],
+      "sub": "2 view bukit + 1 aman kalau hujan",
+      "illustration": "aset/ilustrasi/kopi.png"
+    },
+    {
+      "num": 1,
+      "title": "Cafe D'Pakar",
+      "body": "Jl. Dago Pakar Utara, Ciburial. Semi-outdoor di bawah pohon rindang dengan view bukit. Tiket masuk Rp25 ribu bisa dipakai buat potongan harga makanan.",
+      "illustration": "aset/ilustrasi/kopi-gunung.png"
+    },
+    {
+      "num": 2,
+      "title": "Tafso Barn, Punclut",
+      "body": "Jl. Baru Laksana No. 75, kawasan Punclut. View kota dari ketinggian, plus area kecil buat ketemu kelinci dan kambing. Jalannya menanjak dan suka macet pas weekend.",
+      "illustration": "aset/ilustrasi/kopi-gunung.png"
+    },
+    {
+      "num": 3,
+      "title": "Wheels Coffee Roasters",
+      "body": "Jl. Ir. H. Juanda No. 256. Kedai kopi lokal Bandung yang sekarang punya beberapa cabang. Indoor, jadi aman kalau sore ini hujan.",
+      "illustration": "aset/ilustrasi/kopi-hujan.png"
+    },
+    {
+      "kind": "cta",
+      "title": "Sore ini kamu ngopi di mana?",
+      "body": "Komen tempat ngopi andalanmu, siapa tahu masuk rekomendasi berikutnya.",
+      "illustration": "aset/ilustrasi/kopi.png"
+    }
+  ],
+  "caption": "Sabtu sore enaknya ngopi ☕ Ini 3 pilihan di Bandung buat weekend:\n\n1️⃣ Cafe D'Pakar (Jl. Dago Pakar Utara, Ciburial): semi-outdoor, view bukit & pohon rindang. Masuk Rp25 ribu, jadi voucher makanan.\n2️⃣ Tafso Barn (Jl. Baru Laksana 75, Punclut): view kota dari ketinggian + ada kelinci & kambing. Jalan menanjak, berangkat lebih awal biar nggak kena macet.\n3️⃣ Wheels Coffee Roasters (Jl. Ir. H. Juanda 256): kedai kopi lokal Bandung, indoor, aman kalau hujan 🌧️\n\nBMKG memprakirakan Kota Bandung hujan ringan sore ini, jadi bawa payung kalau mau ke yang outdoor ya.\nJam buka bisa berubah, cek Google Maps dulu sebelum berangkat.\n\nBarudak, sore ini ngopi di mana? Komen tempat andalanmu 👇\n\n#jabartren #lebihtahujabar #ngopibandung #kafebandung #weekendbandung",
+  "sources": [
+    "https://www.tripadvisor.co.nz/Restaurant_Review-g7187358-d12968964-Reviews-Tafso_Barn-Lembang_West_Java_Java.html",
+    "https://www.merahputih.com/post/read/nongkrong-di-punclut-ini-rekomendasi-asyiknya",
+    "https://www.idntimes.com/food/dining-guide/cafe-di-dago-c1c2-1-01-ph157-54pkrt",
+    "https://www.popbela.com/lifestyle/food/coffee-shop-view-gunung-di-bandung-00-rhrd4-5vqrg7",
+    "https://whatsnewindonesia.com/bandung/ultimate-guide/best-cafes-cozy-open-spaces-bandung",
+    "https://whatsnewindonesia.com/bandung/10-best-coffee-shops-in-bandung",
+    "https://www.jawapos.com/kuliner/2605280026/9-tempat-ngopi-di-bandung-yang-cocok-untuk-meeting-nongkrong-hingga-menikmati-me-time",
+    "posts/2026-11-28-pagi/bmkg.json (Kota Bandung: hujan ringan siang–malam)"
+  ],
+  "status": "draft"
+}
