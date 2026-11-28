@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jabar Tren</title>
-<meta name="description" content="Info Jawa Barat yang jarang kamu tahu. Kirim info dari daerahmu atau ajak Jabar Tren kerjasama.">
+<meta name="description" content="Rate card kerjasama dan iklan @jabar_tren, media info Jawa Barat.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,7 +39,6 @@
   .btn:active { transform: scale(.98); }
   .btn-primary { background: var(--accent); color: var(--navy); }
   .btn-ghost { border: 2px solid var(--line); color: var(--white); }
-  .btn[aria-disabled="true"] { opacity: .45; pointer-events: none; }
   section { margin-top: 40px; }
   h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
   h3 { font-size: 22px; font-weight: 800; margin: 0 0 8px; }
@@ -60,8 +59,6 @@
   .stat { flex: 1; background: var(--navy-2); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
   .stat b { display: block; font-size: 22px; font-weight: 900; }
   .stat span { color: var(--muted); font-size: 13px; }
-  ul.steps { padding-left: 20px; color: var(--muted); margin: 0 0 18px; }
-  ul.steps li { margin-bottom: 4px; }
   footer { margin-top: 48px; color: var(--muted); font-size: 13px; text-align: center; }
   a.inline { color: var(--accent); }
 </style>
@@ -70,27 +67,10 @@
 <main>
   <img class="logo" src="logo.png" alt="Logo Jabar Tren" width="96" height="93">
   <p class="handle">@jabar_tren</p>
-  <h1>Info Jawa Barat yang jarang kamu tahu</h1>
-  <p class="lead">Fakta unik · Kabar hangat · Kuliner &amp; wisata Jabar</p>
+  <h1>Rate card kerjasama &amp; iklan</h1>
+  <p class="lead">Promosikan bisnismu ke warga Jawa Barat lewat @jabar_tren.</p>
 
-  <a class="btn btn-primary" id="btn-form" href="GOOGLE_FORM_URL" target="_blank" rel="noopener">📩 Kirim info / video daerahmu</a>
-  <a class="btn btn-ghost" href="#kerjasama">🤝 Kerjasama &amp; iklan</a>
-  <a class="btn btn-ghost" href="https://www.instagram.com/jabar_tren/" target="_blank" rel="noopener">📍 Follow @jabar_tren</a>
-
-  <section id="kirim">
-    <h2>Kirim info</h2>
-    <h3>Ada kejadian atau video viral di daerahmu?</h3>
-    <ul class="steps">
-      <li>Isi form: nama, daerah, ceritanya, dan link foto/video.</li>
-      <li>Tim kami cek dulu kebenarannya sebelum tayang.</li>
-      <li>Nama pengirim dicantumkan sebagai kredit (kecuali minta dirahasiakan).</li>
-    </ul>
-    <a class="btn btn-primary" id="btn-form-2" href="GOOGLE_FORM_URL" target="_blank" rel="noopener">Isi form kirim info</a>
-  </section>
-
-  <section id="kerjasama">
-    <h2>Rate card</h2>
-    <h3>Promosikan bisnismu ke warga Jabar</h3>
+  <section id="kerjasama" style="margin-top:0">
     <div class="stats">
       <div class="stat"><b>9,7rb</b><span>followers</span></div>
       <div class="stat"><b>Jabar</b><span>fokus Bandung Raya</span></div>
@@ -118,13 +98,9 @@
     <p class="note" style="text-align:center"><span id="email-text">jabartren13@gmail.com</span></p>
   </section>
 
+  <a class="btn btn-ghost" href="https://www.instagram.com/jabar_tren/" target="_blank" rel="noopener">Lihat konten @jabar_tren</a>
+
   <footer>© Jabar Tren · #lebihtahujabar</footer>
 </main>
-<script>
-  // Tombol dimatikan sampai link/email asli diisi.
-  document.querySelectorAll('a[href*="GOOGLE_FORM_URL"]').forEach(function (a) {
-    a.setAttribute('aria-disabled', 'true');
-  });
-</script>
 </body>
 </html>
