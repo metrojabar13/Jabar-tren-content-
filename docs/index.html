@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jabar Tren</title>
 <meta name="description" content="Info Jawa Barat yang jarang kamu tahu. Kirim info dari daerahmu atau ajak Jabar Tren kerjasama.">
+<link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
@@ -26,7 +27,7 @@
     line-height: 1.5;
   }
   main { max-width: 520px; margin: 0 auto; padding: 40px 16px 56px; }
-  .bar { width: 48px; height: 8px; background: var(--accent); margin-bottom: 20px; }
+  .logo { display: block; width: 96px; height: auto; margin-bottom: 20px; }
   .handle { color: var(--muted); font-weight: 600; font-size: 15px; margin: 0 0 6px; }
   h1 { font-weight: 900; font-size: 34px; line-height: 1.1; margin: 0 0 12px; }
   .lead { color: var(--muted); margin: 0 0 28px; }
@@ -67,7 +68,7 @@
 </head>
 <body>
 <main>
-  <div class="bar"></div>
+  <img class="logo" src="logo.png" alt="Logo Jabar Tren" width="96" height="93">
   <p class="handle">@jabar_tren</p>
   <h1>Info Jawa Barat yang jarang kamu tahu</h1>
   <p class="lead">Fakta unik · Kabar hangat · Kuliner &amp; wisata Jabar</p>
@@ -113,15 +114,15 @@
       </div>
     </div>
     <p class="note" style="margin-top:14px">Harga final tergantung durasi, jumlah revisi, dan materi. Hubungi kami untuk penawaran.</p>
-    <a class="btn btn-primary" id="btn-email" href="mailto:EMAIL_KERJASAMA?subject=Kerjasama%20%40jabar_tren">✉️ Email untuk kerjasama</a>
-    <p class="note" style="text-align:center"><span id="email-text">EMAIL_KERJASAMA</span></p>
+    <a class="btn btn-primary" id="btn-email" href="mailto:jabartren13@gmail.com?subject=Kerjasama%20%40jabar_tren">✉️ Email untuk kerjasama</a>
+    <p class="note" style="text-align:center"><span id="email-text">jabartren13@gmail.com</span></p>
   </section>
 
   <footer>© Jabar Tren · #lebihtahujabar</footer>
 </main>
 <script>
   // Tombol dimatikan sampai link/email asli diisi.
-  document.querySelectorAll('a[href*="GOOGLE_FORM_URL"], a[href*="EMAIL_KERJASAMA"]').forEach(function (a) {
+  document.querySelectorAll('a[href*="GOOGLE_FORM_URL"]').forEach(function (a) {
     a.setAttribute('aria-disabled', 'true');
   });
 </script>
