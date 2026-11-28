@@ -8,7 +8,9 @@
     {
       "kind": "hook",
       "title": "3 tempat ngopi sore weekend di Bandung",
-      "highlight": ["ngopi sore"],
+      "highlight": [
+        "ngopi sore"
+      ],
       "sub": "2 view bukit + 1 aman kalau hujan",
       "illustration": "aset/ilustrasi/kopi.png"
     },
@@ -48,5 +50,5 @@
     "https://www.jawapos.com/kuliner/2605280026/9-tempat-ngopi-di-bandung-yang-cocok-untuk-meeting-nongkrong-hingga-menikmati-me-time",
     "posts/2026-11-28-pagi/bmkg.json (Kota Bandung: hujan ringan siang–malam)"
   ],
-  "status": "draft"
+  "status": "approved"
 }
