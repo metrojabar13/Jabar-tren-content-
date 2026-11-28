@@ -9,10 +9,40 @@ from datetime import date
 from pathlib import Path
 
 HARI = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
+BULAN_PANJANG = ["", "Januari", "Februari", "Maret", "April", "Mei", "Juni", "Juli",
+                 "Agustus", "September", "Oktober", "November", "Desember"]
 BULAN = ["", "Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
 RANK = {"Cerah": 0, "Cerah Berawan": 1, "Berawan": 2, "Berawan Tebal": 3, "Kabut": 2,
         "Udara Kabur": 2, "Hujan Ringan": 4, "Hujan Sedang": 5, "Hujan Lebat": 6,
         "Petir": 7, "Hujan Petir": 7}
+
+
+SATUAN = ["", "satu", "dua", "tiga", "empat", "lima", "enam", "tujuh", "delapan", "sembilan",
+          "sepuluh", "sebelas"]
+
+
+def terbilang(n):
+    """Angka ke kata (0-99) supaya dibaca natural oleh voice over."""
+    n = int(n)
+    if n < 12:
+        return SATUAN[n] or "nol"
+    if n < 20:
+        return SATUAN[n - 10] + " belas"
+    p, s = divmod(n, 10)
+    return SATUAN[p] + " puluh" + (" " + SATUAN[s] if s else "")
+
+
+def lisan(nama):
+    """Nama daerah untuk diucapkan: 'Kab.' dibaca 'Kabupaten'."""
+    return nama.replace("Kab. ", "Kabupaten ")
+
+
+def names_lisan(xs):
+    kota = {"Bogor", "Sukabumi", "Bandung", "Cirebon", "Bekasi", "Tasikmalaya"}
+    out = [lisan(x["nama"]) if x["nama"].replace("Kab. ", "") in kota else short(x["nama"]) for x in xs]
+    if len(out) == 1:
+        return out[0]
+    return ", ".join(out[:-1]) + (" dan " if len(out) == 2 else ", dan ") + out[-1]
 
 
 def short(name):
@@ -110,9 +140,29 @@ def main(src, fmt):
             "pantau update di aplikasi Info BMKG.", "",
             "#jabartren #lebihtahujabar #cuacajabar #bmkg #infocuaca"]
 
+    # Naskah voice over (dibacakan suara Mawar). Dibuat ringkas: hemat kredit ElevenLabs.
+    vo = [f"Halo Barudak! Ini prakiraan cuaca Jawa Barat hari ini, {HARI[tgl.weekday()]} "
+          f"{terbilang(tgl.day)} {BULAN_PANJANG[tgl.month]}, dari BMKG."]
+    if len(hujan) >= len(rows) / 2:
+        vo.append(f"{terbilang(len(hujan)).capitalize()} dari {terbilang(len(rows))} daerah diprakirakan hujan.")
+    else:
+        vo.append("Sebagian besar daerah diprakirakan berawan.")
+    if petir:
+        vo.append(f"Waspada hujan petir di {names_lisan(petir)}.")
+    elif sedang:
+        vo.append(f"Hujan sedang diprakirakan di {names_lisan(sedang[:3])}.")
+    vo.append(f"Suhu antara {terbilang(lo)} sampai {terbilang(hi)} derajat.")
+    if cerah:
+        vo.append(f"Yang paling cerah, {names_lisan(cerah[:2])}.")
+    vo.append("Cek daerahmu di video ini, dan follow Jabar Tren buat update cuaca tiap pagi!")
+    voiceover_text = " ".join(vo)
+
     post = {"date": data["tanggal"], "slot": "06.00", "pillar": "Cuaca harian",
             "format": fmt, "label": "Cuaca Jabar", "slides": slides,
-            "caption": "\n".join(cap), "source": "BMKG api.bmkg.go.id", "status": "draft"}
+            "caption": "\n".join(cap), "voiceover_text": voiceover_text,
+            "voice": {"provider": "ElevenLabs", "voice_id": "4Yq4ejKhkWeLHtZevhaz",
+                      "name": "Mawar - Warm Educator & Storyteller",
+                      "model_id": "eleven_multilingual_v2"}, "source": "BMKG api.bmkg.go.id", "status": "draft"}
     out = src.with_name("post.json")
     out.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n")
     print(out)

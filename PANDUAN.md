@@ -8,13 +8,23 @@ harian yang dipakai tugas terjadwal. Semua jam dalam WIB.
 
 | Jam   | Slot              | Isi                                                         | Format                           | Persetujuan |
 |-------|-------------------|-------------------------------------------------------------|----------------------------------|-------------|
-| 06.00 | `pagi`            | Prakiraan cuaca 27 kab/kota Jabar dari BMKG                 | Carousel/Reel bergantian (lihat bawah) | **Otomatis, tanpa persetujuan** |
+| 06.00 | `pagi`            | Prakiraan cuaca 27 kab/kota Jabar dari BMKG + voice over Mawar | **Reel** (selalu)              | **Otomatis, tanpa persetujuan** |
 | 11.30 | `siang`           | 5 rekomendasi belanja oleh-oleh di Bandung untuk wisatawan | Carousel                        | Draf dulu   |
 | 15.30 | `sore`            | Rekomendasi tempat ngopi di Bandung ATAU peristiwa yang lagi hype di Jabar | Carousel/Reel | Draf dulu |
 | 18.30 | `malam`           | Kalender mingguan (lihat bawah)                             | sesuai kalender                  | Draf dulu   |
 | 20.00 | `kabkota`         | Fakta unik kabupaten/kota Jabar, seri 27 daerah             | Reel                             | Draf dulu   |
 
-Cuaca: tanggal genap = carousel, tanggal ganjil = reel.
+Cuaca: **selalu Reel dengan voice over suara Mawar** (ElevenLabs).
+1. `python3 generator/bmkg.py > <folder>/bmkg.json` lalu `python3 generator/cuaca.py <folder>/bmkg.json reel`
+   (post.json berisi `voiceover_text` dan `voice`).
+2. ElevenLabs `creative_generate_speech`: prompt = `voiceover_text`, voice_id `4Yq4ejKhkWeLHtZevhaz`
+   (Mawar - Warm Educator & Storyteller), model `eleven_multilingual_v2`, **generations_count 1**,
+   jangan pernah panggil ulang untuk retry (tiap panggilan memotong kredit). Poll
+   `creative_get_flow_run_status` sampai selesai, unduh `content_url` ke `<folder>/voiceover.mp3`
+   (host elevenlabsusercontent.com sudah diizinkan), lalu isi `"voiceover": "voiceover.mp3"` di post.json.
+3. Render seperti biasa; durasi slide otomatis disesuaikan dengan panjang suara.
+4. Kredit paket gratis terbatas (±390 karakter/hari). Cek `account_get_usage` dulu: kalau sisa kredit
+   kurang dari panjang naskah atau generate gagal, tetap posting **tanpa voice over** dan beri tahu pengguna.
 
 ### Kalender mingguan slot 18.30
 

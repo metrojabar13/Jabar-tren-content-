@@ -242,7 +242,7 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
     return img
 
 
-def make_reel(frames, out_mp4, durations, music=None, music_start=0):
+def make_reel(frames, out_mp4, durations, music=None, music_start=0, voiceover=None):
     """Gabungkan frame jadi MP4 9:16 dengan transisi fade + zoom pelan."""
     fps = 30
     tmp = out_mp4.parent / "_clips"
@@ -261,7 +261,11 @@ def make_reel(frames, out_mp4, durations, music=None, music_start=0):
     lst = tmp / "list.txt"
     lst.write_text("".join(f"file '{c.name}'\n" for c in clips))
     total = sum(durations)
-    if music:
+    if voiceover:
+        # Voice over jadi audio utama; jeda 0,3 dtk di awal, dinormalkan untuk Reels.
+        audio_in = ["-i", str(voiceover)]
+        af = ["-af", "adelay=300|300,apad,loudnorm=I=-14:TP=-1.5"]
+    elif music:
         # Musik dipotong sesuai durasi video, fade-in 0,5 dtk dan fade-out 1,5 dtk.
         audio_in = ["-ss", str(music_start), "-i", str(music)]
         af = ["-af", f"afade=t=in:st=0:d=0.5,afade=t=out:st={total - 1.5}:d=1.5,"
@@ -294,7 +298,19 @@ def main(path):
     if is_reel:
         durs = [s.get("seconds", 3.5) for s in slides]
         music = root / post["music"] if post.get("music") else None
-        make_reel(files, out / "reel.mp4", durs, music, post.get("music_start", 0))
+        vo = out / post["voiceover"] if post.get("voiceover") else None
+        if vo and vo.exists():
+            # Rentangkan durasi slide supaya video = panjang suara + 1,5 dtk.
+            vo_len = float(subprocess.check_output(
+                ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                 str(vo)]).decode().strip())
+            # Jangan lebih pendek dari waktu baca slide; panjangkan kalau suaranya lebih lama.
+            target = max(sum(durs), vo_len + 1.8)
+            k = target / sum(durs)
+            durs = [round(d * k, 2) for d in durs]
+        else:
+            vo = None
+        make_reel(files, out / "reel.mp4", durs, music, post.get("music_start", 0), vo)
         # cover = slide hook
         shutil.copy(files[0], out / "cover.jpg")
     print("OK:", ", ".join(p.name for p in sorted(out.iterdir())))
