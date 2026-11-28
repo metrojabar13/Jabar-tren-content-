@@ -9,7 +9,7 @@ harian yang dipakai tugas terjadwal. Semua jam dalam WIB.
 | Jam   | Slot              | Isi                                                         | Format                           | Persetujuan |
 |-------|-------------------|-------------------------------------------------------------|----------------------------------|-------------|
 | 06.00 | `pagi`            | Prakiraan cuaca 27 kab/kota Jabar dari BMKG                 | Carousel/Reel bergantian (lihat bawah) | **Otomatis, tanpa persetujuan** |
-| 11.30 | `siang`           | Rekomendasi makan siang untuk karyawan kantoran            | Carousel (atau Reel)            | Draf dulu   |
+| 11.30 | `siang`           | 5 rekomendasi belanja oleh-oleh di Bandung untuk wisatawan | Carousel                        | Draf dulu   |
 | 15.30 | `sore`            | Rekomendasi tempat ngopi di Bandung ATAU peristiwa yang lagi hype di Jabar | Carousel/Reel | Draf dulu |
 | 18.30 | `malam`           | Kalender mingguan (lihat bawah)                             | sesuai kalender                  | Draf dulu   |
 | 20.00 | `kabkota`         | Fakta unik kabupaten/kota Jabar, seri 27 daerah             | Reel                             | Draf dulu   |
@@ -54,7 +54,14 @@ Cuaca: tanggal genap = carousel, tanggal ganjil = reel.
   lewat web search terbaru, dan sumbernya dicatat di `post.json` (`sources`).
   Kalau tidak bisa dipastikan, jangan dicantumkan (misal tulis "harga mulai ±Rp…"
   hanya kalau ada sumbernya).
-- Makan siang: fokus area kantor (Bandung pusat kota, Dago, Buah Batu, Gedung Sate,
+- Oleh-oleh (slot 11.30): tepat **5 rekomendasi** per posting, sudut pandang wisatawan
+  ("pas pulang dari Bandung, bawa ini"). Ganti tema tiap hari supaya tidak berulang, misalnya:
+  makanan khas (kue, keripik, peuyeum, batagor kering), sentra belanja (Cibaduyut, Cihampelas,
+  Pasar Baru, factory outlet), kerajinan/suvenir (angklung, wayang golek), oleh-oleh dekat
+  stasiun/tol, oleh-oleh di bawah Rp50 ribu, oleh-oleh tahan lama untuk dibawa jauh.
+  Tiap rekomendasi: nama toko/produk, lokasi, kenapa layak dibeli, kisaran harga **hanya kalau
+  ada sumbernya**. Jangan ulang toko yang pernah dibahas (cek `posts/*-siang/`).
+- Bukan konten berbayar: jangan menulis seolah-olah endorse/iklan.
   Asia Afrika, dll.), budget karyawan, buka di jam makan siang. Variasikan area & jenis.
 - Ngopi/hype: tempat ngopi Bandung yang benar-benar ada; atau peristiwa/tren Jabar yang
   sedang ramai (cek berita hari itu). Jangan ulang tempat yang sudah pernah dibahas
