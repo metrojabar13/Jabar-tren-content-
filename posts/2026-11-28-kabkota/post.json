@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-28",
+  "slot": "20.00",
+  "pillar": "Seri 27 kab/kota",
+  "series_no": 1,
+  "daerah": "Kota Bandung",
+  "format": "reel",
+  "label": "Seri Kab/Kota #1",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Kenapa Bandung dijuluki Paris van Java?",
+      "highlight": [
+        "Paris van Java"
+      ],
+      "sub": "Seri 27 kab/kota Jabar · #1 Kota Bandung",
+      "illustration": "aset/ilustrasi/parijs.png",
+      "seconds": 3.5
+    },
+    {
+      "num": 1,
+      "title": "Aslinya: Parijs van Java",
+      "body": "Dalam ejaan Belanda, tulisan yang tepat adalah Parijs van Java. Julukan ini sudah dipakai sejak zaman Hindia Belanda.",
+      "illustration": "aset/ilustrasi/parijs.png",
+      "seconds": 5
+    },
+    {
+      "num": 2,
+      "title": "Berawal dari promosi pedagang",
+      "body": "Menurut sejarawan Haryoto Kunto, julukan ini dipopulerkan pemilik toko mebel, Tuan Roth, di pasar malam tahunan Jaarbeurs.",
+      "illustration": "aset/ilustrasi/pasar.png",
+      "seconds": 5.5
+    },
+    {
+      "num": 3,
+      "title": "Mode dan gedung ala Eropa",
+      "body": "Kalangan berada di Bandung saat itu rajin mengikuti mode Paris, dan banyak gedungnya bergaya art deco.",
+      "illustration": "aset/ilustrasi/parijs.png",
+      "seconds": 5
+    },
+    {
+      "kind": "cta",
+      "title": "Bandung punya julukan apa lagi?",
+      "body": "Komen jawabanmu! Besok lanjut seri #2: Kabupaten Garut.",
+      "illustration": "aset/ilustrasi/pasar.png",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "Kenapa Bandung dijuluki Paris van Java? 🗼\n\nSeri 27 kab/kota Jabar #1: Kota Bandung\n\n📌 Ejaan aslinya Parijs van Java, sudah dipakai sejak zaman Hindia Belanda.\n📌 Menurut sejarawan Haryoto Kunto, julukan ini dipopulerkan pemilik toko mebel, Tuan Roth, di pasar malam tahunan Jaarbeurs.\n📌 Waktu itu kalangan berada di Bandung rajin mengikuti mode Paris, dan banyak gedungnya bergaya art deco.\n\nAsal-usul pastinya masih diperdebatkan, tapi versi promosi pedagang ini yang paling sering disebut sejarawan.\n\nBarudak, selain Paris van Java, Bandung juga dijuluki apa? Komen 👇\nBesok: seri #2 Kabupaten Garut. Follow biar nggak ketinggalan!\n\n#jabartren #lebihtahujabar #parisvanjava #kotabandung #faktaunik",
+  "sources": [
+    "https://www.merdeka.com/histori/asal-usul-julukan-paris-van-java-untuk-kota-bandung.html",
+    "https://www.goodnewsfromindonesia.id/indonesiana/sejarah/awal-mula-kota-bandung-dijuluki-paris-van-java",
+    "https://www.goodnewsfromindonesia.id/indonesiana/nasional/bukan-paris-van-java-tapi-parijs-van-java",
+    "https://www.merdeka.com/histori/parijs-van-java-julukan-pedagang-yahudi-untuk-bandung.html",
+    "https://tirto.id/puji-sanjung-masa-lalu-bagi-kota-bandung-gAs8"
+  ],
+  "status": "draft"
+}

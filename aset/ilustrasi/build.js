@@ -69,6 +69,34 @@ const S={
    ${Array.from({length:22},(_,i)=>`<line x1="${150+(i*61)%600}" y1="${70+(i*47)%320}" x2="${140+(i*61)%600}" y2="${100+(i*47)%320}" stroke="#78BEFF" stroke-width="6" stroke-linecap="round"/>`).join('')}
    <rect x="60" y="430" width="780" height="30" rx="12" fill="${C.brown2}"/>
    ${cup(450,330,0.95)}${steam(410,170)}`,
+ api:`<path d="M0 150 Q150 60 300 130 T600 110 T900 120 L900 0 L0 0Z" fill="#33557F" opacity=".45"/>
+   ${[[30,330,200],[260,300,180],[470,340,200],[690,310,180]].map(([x,y,w])=>`
+     <path d="M${x-20} ${y} L${x+w/2} ${y-110} L${x+w+20} ${y}Z" fill="#1C3A66"/>
+     <rect x="${x}" y="${y}" width="${w}" height="${520-y}" fill="${C.navy2}" stroke="${C.line}" stroke-width="5"/>
+     <rect x="${x+30}" y="${y+50}" width="50" height="60" fill="${C.y}"/><rect x="${x+w-80}" y="${y+50}" width="50" height="60" fill="${C.red}"/>`).join('')}
+   ${[[130,250,1.3],[350,210,1.1],[570,250,1.35],[780,220,1.0],[240,320,0.7],[660,330,0.75]].map(([x,y,k])=>`<g transform="translate(${x} ${y}) scale(${k})">
+     <path d="M0 -160 C-70 -90 -80 -20 -40 20 C-20 40 20 40 40 20 C80 -20 70 -90 0 -160Z" fill="${C.red}"/>
+     <path d="M0 -100 C-40 -60 -45 -10 -20 12 C-8 22 8 22 20 12 C45 -10 40 -60 0 -100Z" fill="${C.y}"/></g>`).join('')}
+   <rect x="0" y="520" width="900" height="40" fill="#1C3A66"/>`,
+ monumen:`${shadow(450,520,220,16)}<rect x="300" y="460" width="300" height="60" rx="8" fill="${C.shade}"/><rect x="340" y="420" width="220" height="50" rx="8" fill="${C.white}"/>
+   <path d="M450 40 C380 140 400 250 360 330 C340 380 380 420 450 420 C520 420 560 380 540 330 C500 250 520 140 450 40Z" fill="${C.white}"/>
+   <path d="M450 150 C415 220 430 280 410 330 C400 360 420 392 450 392 C480 392 500 360 490 330 C470 280 485 220 450 150Z" fill="${C.y}"/>
+   <path d="M450 260 C435 300 440 330 430 350 C425 365 435 380 450 380 C465 380 475 365 470 350 C460 330 465 300 450 260Z" fill="${C.red}"/>
+   ${[0,1,2].map(i=>`<path d="M${180+i*20} ${420-i*60} q-30 -40 0 -80" fill="none" stroke="${C.white}" stroke-width="8" stroke-linecap="round" opacity=".35"/><path d="M${700-i*20} ${420-i*60} q30 -40 0 -80" fill="none" stroke="${C.white}" stroke-width="8" stroke-linecap="round" opacity=".35"/>`).join('')}`,
+ parijs:`<g opacity=".55"><path d="M700 40 L740 40 L770 300 L820 520 L760 520 L735 380 L705 380 L680 520 L620 520 L670 300Z" fill="#33557F"/><rect x="650" y="290" width="140" height="18" fill="#33557F"/><rect x="630" y="370" width="180" height="16" fill="#33557F"/></g>
+   ${shadow(380,525,320,16)}
+   <rect x="80" y="210" width="600" height="310" fill="${C.white}"/>
+   <rect x="60" y="190" width="640" height="34" fill="${C.shade}"/>
+   <path d="M260 190 L260 110 L320 70 L440 70 L500 110 L500 190Z" fill="${C.white}"/><rect x="330" y="95" width="100" height="20" fill="${C.y}"/>
+   ${[0,1,2,3,4].map(i=>`<rect x="${110+i*112}" y="250" width="60" height="110" rx="30" fill="#33557F"/><rect x="${110+i*112}" y="390" width="60" height="130" fill="${i===2?C.y:'#33557F'}"/>`).join('')}
+   <rect x="80" y="232" width="600" height="8" fill="${C.y}"/>`,
+ pasar:`${shadow(450,525,380,16)}${[0,1,2].map(i=>`<g transform="translate(${90+i*250} 0)">
+     <rect x="0" y="260" width="220" height="260" fill="${C.navy2}" stroke="${C.line}" stroke-width="5"/>
+     ${[0,1,2,3,4].map(j=>`<rect x="${j*44}" y="200" width="44" height="70" fill="${j%2?C.white:[C.red,C.y,C.leaf][i]}"/>`).join('')}
+     <path d="M0 270 ${[0,1,2,3,4].map(j=>`q22 26 44 0`).join(' ')}" fill="${[C.red,C.y,C.leaf][i]}"/>
+     <rect x="30" y="330" width="160" height="60" rx="8" fill="${C.shade}"/><rect x="50" y="300" width="40" height="36" rx="6" fill="${C.brown}"/><rect x="110" y="306" width="50" height="30" rx="6" fill="${C.y2}"/></g>`).join('')}
+   <path d="M40 90 Q450 190 860 90" fill="none" stroke="${C.white}" stroke-width="4" opacity=".6"/>
+   ${Array.from({length:13},(_,i)=>{const x=60+i*65;const y=90+100*Math.sin(Math.PI*(x-40)/820)*0.98;return `<circle cx="${x}" cy="${y}" r="12" fill="${C.y}"/>`}).join('')}`,
  wisata:`<g transform="translate(450 0)">${shadow(0,515,300,18)}
    <rect x="-230" y="230" width="300" height="280" rx="34" fill="${C.y}"/><rect x="-230" y="230" width="300" height="60" rx="30" fill="${C.y2}"/>
    <rect x="-130" y="170" width="100" height="70" rx="20" fill="none" stroke="${C.white}" stroke-width="18"/>

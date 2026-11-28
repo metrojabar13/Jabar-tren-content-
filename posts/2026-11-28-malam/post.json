@@ -1,0 +1,64 @@
+{
+  "date": "2026-11-28",
+  "slot": "18.30",
+  "pillar": "Fakta unik & \"ternyata\" Jabar",
+  "format": "reel",
+  "label": "Sejarah Jabar",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Warga Bandung pernah membakar kotanya sendiri",
+      "highlight": [
+        "membakar"
+      ],
+      "sub": "Kenapa? Ini ceritanya",
+      "illustration": "aset/ilustrasi/api.png",
+      "seconds": 3.5
+    },
+    {
+      "num": 1,
+      "title": "23–24 Maret 1946",
+      "body": "Sekutu memberi ultimatum: pejuang Indonesia harus keluar dari Bandung selatan, radius 11 km dari pusat kota.",
+      "illustration": "aset/ilustrasi/api.png",
+      "seconds": 5
+    },
+    {
+      "num": 2,
+      "title": "Lebih baik dibakar daripada dikuasai",
+      "body": "Sebelum mundur, pejuang dan warga membakar bangunan supaya tidak bisa dipakai Belanda. Diperkirakan sekitar 200 ribu warga ikut mengungsi.",
+      "illustration": "aset/ilustrasi/api.png",
+      "seconds": 5.5
+    },
+    {
+      "num": 3,
+      "title": "Lahir lagu Halo-Halo Bandung",
+      "body": "Peristiwa ini dikenang lewat lagu perjuangan Halo-Halo Bandung yang sampai sekarang masih dinyanyikan.",
+      "illustration": "aset/ilustrasi/monumen.png",
+      "seconds": 4.5
+    },
+    {
+      "num": 4,
+      "title": "Monumennya ada di Tegallega",
+      "body": "Monumen Bandung Lautan Api berdiri di Lapangan Tegallega. Tiap 24 Maret, Kota Bandung memperingatinya.",
+      "illustration": "aset/ilustrasi/monumen.png",
+      "seconds": 4.5
+    },
+    {
+      "kind": "cta",
+      "title": "Udah pernah ke Monumen Tegallega?",
+      "body": "Follow buat fakta sejarah Jabar tiap Sabtu.",
+      "illustration": "aset/ilustrasi/monumen.png",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "Warga Bandung pernah membakar kotanya sendiri 🔥\n\n23–24 Maret 1946, Sekutu mengultimatum pejuang Indonesia untuk keluar dari Bandung selatan, radius 11 km dari pusat kota. Daripada kota dan asetnya dipakai Belanda, pejuang dan warga memilih membakarnya sebelum mundur. Diperkirakan sekitar 200 ribu warga ikut mengungsi.\n\nPeristiwa ini dikenal sebagai Bandung Lautan Api, dikenang lewat lagu Halo-Halo Bandung dan Monumen Bandung Lautan Api di Lapangan Tegallega. Setiap 24 Maret, Kota Bandung memperingatinya.\n\nBarudak, udah pernah ke Monumen Tegallega? Komen 👇\nShare biar makin banyak yang tahu sejarah kotanya!\n\n#jabartren #lebihtahujabar #bandunglautanapi #sejarahbandung #faktaunik",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bandung_Sea_of_Fire",
+    "https://www.bandung.go.id/news/read/6209/mengenang-10-titik-stilasi-dalam-peristiwa-bandung-lautan-api?lang=en",
+    "https://www.akurat.co/nasional/1306293222/sejarah-bandung-lautan-api-ketika-kota-dibakar-demi-kemerdekaan",
+    "https://www.detik.com/jabar/berita/d-6926673/sejarah-lirik-dan-chord-lagu-halo-halo-bandung",
+    "https://www.merdeka.com/peristiwa/mengenang-bandung-lautan-api-heroiknya-perjuangan-rakyat-bandung.html",
+    "https://www.gramedia.com/literasi/bandung-lautan-api"
+  ],
+  "status": "draft"
+}
