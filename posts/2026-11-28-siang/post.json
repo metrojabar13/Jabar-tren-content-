@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-28",
+  "slot": "11.30",
+  "pillar": "Kuliner, wisata & Barudak",
+  "format": "carousel",
+  "label": "Makan Siang",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "4 makan siang legendaris dekat kantor di pusat Bandung",
+      "highlight": ["legendaris"],
+      "sub": "Simpan buat jam istirahat kantor"
+    },
+    {
+      "num": 1,
+      "title": "Warung Nasi Bu Eha",
+      "body": "Jl. Cihapit No. 32 (Pasar Cihapit). Masakan Sunda sejak zaman kemerdekaan: pepes, gepuk, sambal dadak. Menu favorit sering habis siang, datang sebelum jam 12."
+    },
+    {
+      "num": 2,
+      "title": "Nasi Bancakan",
+      "body": "Jl. Diponegoro No. 25, Dago bawah. Prasmanan Sunda, ambil sendiri: ayam goreng, pepes, karedok. Cocok buat yang ngantor di sekitar Gedung Sate."
+    },
+    {
+      "num": 3,
+      "title": "Tjap Ajam 38",
+      "body": "Jl. Naripan No. 38, dekat Braga. Spesialis ayam kampung goreng yang empuk. Sekitar Rp25–45 ribu per porsi. Buka mulai 09.00."
+    },
+    {
+      "num": 4,
+      "title": "RM Linggarjati",
+      "body": "Kawasan Tamblong. Mie yamin, bakso, dan es alpukat khas Bandung sejak 1950-an. Sekitar Rp25–50 ribu."
+    },
+    {
+      "kind": "cta",
+      "title": "Kantor kamu di daerah mana?",
+      "body": "Komen lokasimu, nanti kita bikin rekomendasi makan siang buat area kamu."
+    }
+  ],
+  "caption": "Jam istirahat cuma sejam? Ini 4 makan siang legendaris dekat kantor di pusat Kota Bandung 🍛\n\n1️⃣ Warung Nasi Bu Eha (Jl. Cihapit 32, Pasar Cihapit): masakan Sunda, pepes, gepuk, sambal dadak. Datang sebelum jam 12, menu favorit cepat habis.\n2️⃣ Nasi Bancakan (Jl. Diponegoro 25): prasmanan Sunda, ambil sendiri.\n3️⃣ Tjap Ajam 38 (Jl. Naripan 38): ayam kampung goreng, ±Rp25–45 ribu.\n4️⃣ RM Linggarjati (kawasan Tamblong): mie yamin, bakso & es alpukat sejak 1950-an, ±Rp25–50 ribu.\n\nHarga & jam buka bisa berubah, cek Google Maps dulu sebelum berangkat ya.\n\nBarudak, kantor kamu di mana? Komen, nanti kita bahas area kamu 👇\nSave & share ke temen sekantor!\n\n#jabartren #lebihtahujabar #kulinerbandung #makansiang #bandung",
+  "sources": [
+    "https://whatsnewindonesia.com/bandung/ultimate-cihapit-bandung-dining-guide",
+    "https://merahputih.com/post/read/tiga-resto-sunda-legendaris-di-bandung",
+    "https://en.tempo.co/amp/478764/warung-bu-eha-tiwul-rice-for-soldiers-during-the-revolution",
+    "https://www.whatsnewindonesia.com/ultimate-guide/bandung/food-and-drink/best-indigenous-indonesian-restaurants-bandung",
+    "https://www.metrotvnews.com/read/KvJCJd5V-akhir-pekan-ke-bandung-ini-5-rekomendasi-tempat-kuliner-ayam-wajib-dikunjungi",
+    "https://www.indonesia.travel/gb/en/travel-ideas/gastronomy/legendary-restaurants-in-bandung-timeless-and-thriving/",
+    "https://mamikos.com/info/rekomendasi-tempat-makan-di-braga-bandung-gnr/"
+  ],
+  "status": "draft"
+}
