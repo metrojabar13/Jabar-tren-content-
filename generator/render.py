@@ -108,17 +108,28 @@ def base(w, h, photo=None):
     return img, d
 
 
-def header(d, w, pad, label):
+LOGO = Path(__file__).resolve().parent.parent / "aset" / "logo" / "b3-lencana-transparan.png"
+_logo_cache = {}
+
+
+def logo(height):
+    if height not in _logo_cache:
+        im = Image.open(LOGO).convert("RGBA")
+        _logo_cache[height] = im.resize((round(im.width * height / im.height), height), Image.LANCZOS)
+    return _logo_cache[height]
+
+
+def header(img, d, w, pad, label):
     d.rectangle([pad, pad, pad + 64, pad + 10], fill=ACCENT)
     if label:
         d.text((pad, pad + 30), label.upper(), font=font(F_SEMI, 30), fill=MUTED)
-    hf = font(F_SEMI, 32)
-    d.text((w - pad - d.textlength(HANDLE, font=hf), pad + 26), HANDLE, font=hf, fill=WHITE)
+    lg = logo(118)
+    img.paste(lg, (w - pad - lg.width + 8, pad - 14), lg)
 
 
 def footer(d, w, h, pad, idx=None, total=None, swipe=False):
     ff = font(F_MED, 30)
-    d.text((pad, h - pad - 40), TAGLINE, font=ff, fill=MUTED)
+    d.text((pad, h - pad - 40), HANDLE + "  ·  " + TAGLINE, font=ff, fill=MUTED)
     if swipe:
         t = "Geser →"
         d.text((w - pad - d.textlength(t, font=font(F_SEMI, 34)), h - pad - 44), t,
@@ -135,7 +146,7 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
     # Zona aman Reels: hindari 250px atas & 420px bawah (UI Instagram).
     top = 260 if is_reel else pad + 120
     bottom = h - (440 if is_reel else pad + 110)
-    header(d, w, pad if not is_reel else 160, label if idx == 1 else "")
+    header(img, d, w, pad if not is_reel else 160, label if idx == 1 else "")
     max_w = w - 2 * pad
     kind = slide.get("kind", "body")
 
