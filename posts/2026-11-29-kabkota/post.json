@@ -67,8 +67,8 @@
   "voiceover": "voiceover.mp3",
   "voice": {
     "provider": "ElevenLabs",
-    "voice_id": "4Yq4ejKhkWeLHtZevhaz",
-    "name": "Mawar - Warm Educator & Storyteller",
+    "voice_id": "fbWrPiTR3TJJxRSdqryZ",
+    "name": "Vidi - Energetic Indonesian",
     "model_id": "eleven_multilingual_v2"
   }
 }
