@@ -134,6 +134,20 @@ const S={
    <rect x="470" y="40" width="20" height="300" rx="10" fill="${C.y}" transform="rotate(12 480 190)"/>
    <rect x="320" y="128" width="260" height="22" rx="11" fill="${C.white}" opacity=".6"/>
    <g transform="translate(700 380)"><rect x="-70" y="-40" width="140" height="80" rx="16" fill="#9E5419"/><text y="12" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="30" fill="${C.white}">AREN</text></g>`,
+ nobar:`${shadow(450,520,360,16)}
+   <rect x="170" y="70" width="560" height="330" rx="24" fill="#1C3A66" stroke="${C.white}" stroke-width="14"/>
+   <rect x="200" y="100" width="500" height="270" rx="10" fill="#2E8B57"/>
+   <rect x="200" y="230" width="500" height="6" fill="${C.white}" opacity=".7"/><circle cx="450" cy="233" r="50" fill="none" stroke="${C.white}" stroke-width="6" opacity=".7"/>
+   <g transform="translate(560 180)"><circle r="34" fill="${C.white}"/><path d="M0 -14 L13 -4 L8 12 L-8 12 L-13 -4Z" fill="#0B1F3A"/></g>
+   <rect x="420" y="400" width="60" height="40" fill="${C.white}"/>
+   ${[0,1,2,3,4,5,6].map(i=>{const x=120+i*110;return `<circle cx="${x}" cy="455" r="34" fill="${i%2?'#2F6FDE':'#1F57C3'}"/><path d="M${x-55} 540 Q${x} 470 ${x+55} 540Z" fill="${i%2?'#2F6FDE':'#1F57C3'}"/>`}).join('')}
+   <path d="M60 470 L100 360" stroke="${C.white}" stroke-width="10" stroke-linecap="round"/><path d="M100 360 l60 -20 l-10 50 z" fill="#2F6FDE"/>
+   <path d="M840 470 L800 360" stroke="${C.white}" stroke-width="10" stroke-linecap="round"/><path d="M800 360 l-60 -20 l10 50 z" fill="#2F6FDE"/>`,
+ bioskop:`${shadow(450,520,360,16)}
+   <rect x="120" y="60" width="660" height="300" rx="14" fill="${C.white}"/><rect x="140" y="80" width="620" height="260" rx="8" fill="#2E8B57"/>
+   <rect x="140" y="205" width="620" height="6" fill="${C.white}" opacity=".7"/>
+   <g transform="translate(450 208)"><circle r="40" fill="${C.white}"/><path d="M0 -16 L15 -5 L9 14 L-9 14 L-15 -5Z" fill="#0B1F3A"/></g>
+   ${[0,1].map(r=>[0,1,2,3,4,5].map(c=>`<rect x="${150+c*105}" y="${400+r*70}" width="90" height="56" rx="14" fill="${C.red}"/><rect x="${160+c*105}" y="${380+r*70}" width="70" height="30" rx="10" fill="${C.red2}"/>`).join('')).join('')}`,
  wisata:`<g transform="translate(450 0)">${shadow(0,515,300,18)}
    <rect x="-230" y="230" width="300" height="280" rx="34" fill="${C.y}"/><rect x="-230" y="230" width="300" height="60" rx="30" fill="${C.y2}"/>
    <rect x="-130" y="170" width="100" height="70" rx="20" fill="none" stroke="${C.white}" stroke-width="18"/>

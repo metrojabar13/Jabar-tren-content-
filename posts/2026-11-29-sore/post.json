@@ -1,52 +1,65 @@
 {
   "date": "2026-11-29",
-  "slot": "15.30",
-  "pillar": "Kuliner, wisata & Barudak",
+  "slot": "15.30 (dimajukan, kick-off 15.30)",
+  "pillar": "Peristiwa yang lagi hype",
   "format": "carousel",
-  "label": "Ngopi Sore",
+  "label": "Nobar Persib",
   "slides": [
     {
       "kind": "hook",
-      "title": "3 kedai kopi di Dago buat Minggu sore",
+      "title": "5 lokasi nobar Persita vs Persib di Bandung",
       "highlight": [
-        "Minggu sore"
+        "nobar"
       ],
-      "sub": "Ada yang cangkirnya bisa dimakan",
-      "illustration": "aset/ilustrasi/kopi.png"
+      "sub": "Hari ini, kick-off 15.30 WIB",
+      "illustration": "aset/ilustrasi/nobar.png"
     },
     {
       "num": 1,
-      "title": "Kyomi Space",
-      "body": "Jl. Ir. H. Juanda No. 130, masuk lewat gang kecil. Kedai bernuansa Jepang yang hangat kayak rumah nenek. Uniknya, ada kopi yang disajikan di cangkir yang bisa dimakan.",
-      "illustration": "aset/ilustrasi/kopi.png"
+      "title": "Graha Persib",
+      "body": "Lantai 1 Graha Persib, Jl. Sulanjana, Kota Bandung. Salah satu titik nobar yang disediakan untuk Bobotoh.",
+      "illustration": "aset/ilustrasi/nobar.png"
     },
     {
       "num": 2,
-      "title": "Kopi Warga",
-      "body": "Jl. Ir. H. Juanda No. 48. Tagline-nya 'Dari Warga untuk Warga', biji kopinya dari kebun sendiri dan petani mitra. Suasananya santai, cocok buat ngobrol lama.",
-      "illustration": "aset/ilustrasi/biji-kopi.png"
+      "title": "Bioskop CGV",
+      "body": "Nobar di layar lebar: CGV Paris Van Java, CGV 23 Paskal, dan CGV Festive Walk. Cek ketersediaan kursinya dulu sebelum berangkat.",
+      "illustration": "aset/ilustrasi/bioskop.png"
     },
     {
       "num": 3,
-      "title": "Kopi Cantel",
-      "body": "Bagian dari Sama-Sama Collective di ujung Jl. Progo, nggak jauh dari Dago bawah. Andalannya kopi susu gula aren yang creamy.",
-      "illustration": "aset/ilustrasi/es-kopi.png"
+      "title": "The Hallway Space",
+      "body": "Jl. Jenderal Ahmad Yani No. 221-223. Salah satu lokasi program Balad Nobar Biru.",
+      "illustration": "aset/ilustrasi/nobar.png"
+    },
+    {
+      "num": 4,
+      "title": "Boven Coffee House",
+      "body": "Jl. Ir. H. Djuanda No. 86, kawasan Dago. Masuk daftar Balad Nobar Biru, cocok sambil ngopi.",
+      "illustration": "aset/ilustrasi/kopi.png"
+    },
+    {
+      "num": 5,
+      "title": "Spill & Bites",
+      "body": "Jl. Purnawarman No. 24-26. Satu lagi titik Balad Nobar Biru di pusat kota.",
+      "illustration": "aset/ilustrasi/nobar.png"
     },
     {
       "kind": "cta",
-      "title": "Minggu sore ini ngopi di mana?",
-      "body": "Komen kedai andalanmu, siapa tahu masuk rekomendasi berikutnya.",
-      "illustration": "aset/ilustrasi/kopi.png"
+      "title": "Prediksi skor kamu berapa?",
+      "body": "Bobotoh nggak bisa ke stadion hari ini, jadi nobar bareng aja! Komen prediksimu.",
+      "illustration": "aset/ilustrasi/nobar.png"
     }
   ],
-  "caption": "Minggu sore, saatnya ngopi santai ☕ Ini 3 kedai kopi di kawasan Dago:\n\n1️⃣ Kyomi Space (Jl. Ir. H. Juanda 130, masuk gang): nuansa Jepang yang hangat, dan ada kopi dengan cangkir yang bisa dimakan 🍪\n2️⃣ Kopi Warga (Jl. Ir. H. Juanda 48): 'Dari Warga untuk Warga', biji kopi dari kebun sendiri & petani mitra.\n3️⃣ Kopi Cantel (Sama-Sama Collective, ujung Jl. Progo): kopi susu gula aren yang creamy.\n\nMenu & jam buka bisa berubah, cek Instagram/Google Maps masing-masing dulu ya.\n\nBarudak, Minggu sore ini ngopi di mana? Komen 👇\n\n#jabartren #lebihtahujabar #ngopibandung #kafebandung #dago",
+  "caption": "Bobotoh merapat! ⚽💙 Persita vs Persib main HARI INI, Minggu 29 November 2026, kick-off 15.30 WIB di Banten International Stadium.\n\nBobotoh tidak bisa hadir langsung di stadion, jadi ini 5 lokasi nobar di Bandung:\n\n1️⃣ Graha Persib, Lt. 1, Jl. Sulanjana\n2️⃣ Bioskop CGV: Paris Van Java, 23 Paskal, Festive Walk\n3️⃣ The Hallway Space, Jl. Jend. Ahmad Yani 221-223\n4️⃣ Boven Coffee House, Jl. Ir. H. Djuanda 86\n5️⃣ Spill & Bites, Jl. Purnawarman 24-26\n\nDatang lebih awal biar kebagian tempat, dan cek info terbaru di akun resmi Persib/lokasi masing-masing ya. Yang nonton di rumah, pertandingan bisa disaksikan lewat Vidio.\n\nBarudak, prediksi skornya berapa? Komen 👇\n\n#jabartren #lebihtahujabar #persib #bobotoh #nobarpersib",
   "sources": [
-    "https://wanderlog.com/place/details/4367111/kyomi-space",
-    "https://whatsnewindonesia.com/ultimate-guide/bandung/food-and-drink/recommended-coffee-shops-dago",
-    "https://whatsnewindonesia.com/bandung/best-hidden-cafes-bandung",
-    "https://binus.ac.id/bandung/creativepreneurship/2024/05/08/kopi-sebagai-seni-menemukan-inspirasi-dari-gaya-hidup-cafe-kopi-warga/",
-    "https://wanderlog.com/place/details/1507260/kopi-cantel",
-    "https://www.detik.com/jabar/kuliner/d-8134301/9-es-kopi-susu-creamy-enak-di-bandung-wajib-dicoba"
+    "https://prfmnews.pikiran-rakyat.com/kabar-persib/pr-1310583534/bobotoh-tak-bisa-ke-stadion-ini-4-lokasi-nobar-persib-vs-persita-di-bandung",
+    "https://liputanbandung.com/olahraga/29/11/2026/balad-nobar-biru-persib-vs-persita-ini-10-lokasi-nonton-bareng/",
+    "https://galamedia.pikiran-rakyat.com/olahraga/pr-3510584163/mau-nobar-persib-vs-persita-ini-daftar-10-lokasi-balad-nobar-biru-di-bandung-raya",
+    "https://www.detik.com/jabar/sepakbola/d-8775024/19-lokasi-nobar-persita-vs-persib-di-bandung-catat-tempatnya",
+    "https://www.merahputih.com/post/read/13-titik-nobar-persita-vs-persib-di-bandung",
+    "https://bola.kompas.com/read/2026/11/29/10280068/jadwal-persita-vs-persib-carlos-pena-pede-bisa-tumbangkan-maung",
+    "https://www.detik.com/jabar/sepakbola/d-8774914/persita-vs-persib-bandung-tayang-di-tv-mana-cek-jam-kick-off"
   ],
   "status": "draft"
 }
