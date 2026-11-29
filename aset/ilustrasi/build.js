@@ -97,6 +97,29 @@ const S={
      <rect x="30" y="330" width="160" height="60" rx="8" fill="${C.shade}"/><rect x="50" y="300" width="40" height="36" rx="6" fill="${C.brown}"/><rect x="110" y="306" width="50" height="30" rx="6" fill="${C.y2}"/></g>`).join('')}
    <path d="M40 90 Q450 190 860 90" fill="none" stroke="${C.white}" stroke-width="4" opacity=".6"/>
    ${Array.from({length:13},(_,i)=>{const x=60+i*65;const y=90+100*Math.sin(Math.PI*(x-40)/820)*0.98;return `<circle cx="${x}" cy="${y}" r="12" fill="${C.y}"/>`}).join('')}`,
+ 'tas-oleh':`${shadow(450,520,260,16)}
+   <path d="M260 220 L640 220 L680 520 L220 520Z" fill="${C.y}"/><path d="M260 220 L640 220 L650 280 L250 280Z" fill="${C.y2}"/>
+   <path d="M340 220 C340 120 560 120 560 220" fill="none" stroke="${C.white}" stroke-width="22" stroke-linecap="round"/>
+   <rect x="330" y="330" width="240" height="120" rx="20" fill="${C.white}"/>
+   <text x="450" y="405" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="46" fill="#0B1F3A">BANDUNG</text>
+   <g transform="translate(720 160)"><path d="M0 120 C-30 70 -70 40 -70 0 A70 70 0 1 1 70 0 C70 40 30 70 0 120Z" fill="${C.red}"/><circle r="28" fill="${C.white}"/></g>`,
+ bolen:`${plate(450,440,300)}${[[300,380],[450,360],[600,380]].map(([x,y])=>`<g transform="translate(${x} ${y})">
+     <rect x="-90" y="-45" width="180" height="90" rx="45" fill="#E7B566"/>
+     ${[-50,-15,20,55].map(d=>`<path d="M${d} -42 q14 42 0 84" fill="none" stroke="#C98A3A" stroke-width="7"/>`).join('')}
+     <ellipse cx="0" cy="-28" rx="60" ry="10" fill="#F6D9A3" opacity=".7"/></g>`).join('')}`,
+ brownies:`${shadow(450,500,300,16)}<rect x="170" y="300" width="560" height="200" rx="16" fill="${C.white}"/>
+   <rect x="200" y="260" width="500" height="170" rx="12" fill="#5B3A29"/><rect x="200" y="260" width="500" height="34" rx="12" fill="#3E2619"/>
+   ${[0,1,2,3].map(i=>`<line x1="${325+i*125-125}" y1="270" x2="${325+i*125-125}" y2="430" stroke="#2E1B11" stroke-width="5"/>`).join('')}
+   ${[[260,330],[420,370],[560,320],[640,390]].map(([x,y])=>`<rect x="${x}" y="${y}" width="22" height="22" rx="4" fill="${C.y}" transform="rotate(20 ${x} ${y})"/>`).join('')}
+   <g transform="translate(740 210) rotate(12)"><rect x="-70" y="-50" width="140" height="100" rx="10" fill="#5B3A29"/><rect x="-70" y="-50" width="140" height="22" rx="8" fill="#3E2619"/></g>`,
+ bolu:`${plate(450,450,280)}<path d="M240 420 L240 280 Q450 200 660 280 L660 420 Q450 470 240 420Z" fill="#F3D08A"/>
+   <path d="M240 280 Q450 200 660 280 Q450 330 240 280Z" fill="#FBE7B8"/>
+   <path d="M240 340 Q450 400 660 340" fill="none" stroke="${C.white}" stroke-width="16"/>
+   <path d="M600 300 L660 280 L660 420 L600 430Z" fill="#E3B866" opacity=".6"/>${steam(380,170)}`,
+ peuyeum:`<rect x="120" y="60" width="660" height="18" rx="9" fill="#9E5419"/>
+   ${[0,1,2,3,4].map(i=>{const x=190+i*125;return `<line x1="${x}" y1="78" x2="${x}" y2="130" stroke="#C9A25A" stroke-width="6"/>
+     ${[0,1,2].map(j=>`<ellipse cx="${x+(j-1)*28}" cy="${210+j*10}" rx="26" ry="85" fill="#F2E3B3" stroke="#D9C38A" stroke-width="4" transform="rotate(${(j-1)*8} ${x} 130)"/>`).join('')}`}).join('')}
+   <rect x="80" y="440" width="740" height="70" rx="14" fill="${C.brown2}"/>${shadow(450,520,380,14)}`,
  wisata:`<g transform="translate(450 0)">${shadow(0,515,300,18)}
    <rect x="-230" y="230" width="300" height="280" rx="34" fill="${C.y}"/><rect x="-230" y="230" width="300" height="60" rx="30" fill="${C.y2}"/>
    <rect x="-130" y="170" width="100" height="70" rx="20" fill="none" stroke="${C.white}" stroke-width="18"/>

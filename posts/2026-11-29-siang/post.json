@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-29",
+  "slot": "11.30",
+  "pillar": "Oleh-oleh Bandung (wisatawan)",
+  "tema": "kue & camilan khas",
+  "format": "carousel",
+  "label": "Oleh-oleh Bandung",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "5 oleh-oleh khas yang wajib dibawa pulang dari Bandung",
+      "highlight": [
+        "wajib dibawa pulang"
+      ],
+      "sub": "Edisi kue & camilan",
+      "illustration": "aset/ilustrasi/tas-oleh.png"
+    },
+    {
+      "num": 1,
+      "title": "Pisang bolen Kartika Sari",
+      "body": "Ikon oleh-oleh Bandung sejak 1974. Toko pusatnya di Jl. H. Akbar No. 4, Pasir Kaliki, dan cabangnya tersebar di kota.",
+      "illustration": "aset/ilustrasi/bolen.png"
+    },
+    {
+      "num": 2,
+      "title": "Brownies panggang Prima Rasa",
+      "body": "Selain brownies panggang, picnic roll-nya juga jadi favorit. Toko pusatnya di Jl. Kemuning No. 20, Bandung Wetan.",
+      "illustration": "aset/ilustrasi/brownies.png"
+    },
+    {
+      "num": 3,
+      "title": "Brownies kukus Amanda",
+      "body": "Teksturnya lembut, varian rasanya banyak: original, choco marble, srikaya pandan, sampai tiramisu. Cabangnya ada di beberapa titik Bandung.",
+      "illustration": "aset/ilustrasi/brownies.png"
+    },
+    {
+      "num": 4,
+      "title": "Bolu Susu Lembang",
+      "body": "Bolu lembut berbahan susu khas Lembang. Gampang ditemui di outlet resminya dan toko oleh-oleh di Bandung.",
+      "illustration": "aset/ilustrasi/bolu.png"
+    },
+    {
+      "num": 5,
+      "title": "Peuyeum Bandung",
+      "body": "Tape singkong khas Sunda yang biasa digantung di kios. Bisa dicari di kawasan Cihampelas dan Terminal Leuwi Panjang.",
+      "illustration": "aset/ilustrasi/peuyeum.png"
+    },
+    {
+      "kind": "cta",
+      "title": "Oleh-oleh favoritmu dari Bandung apa?",
+      "body": "Komen di bawah, dan save buat daftar belanja sebelum pulang!",
+      "illustration": "aset/ilustrasi/tas-oleh.png"
+    }
+  ],
+  "caption": "Jangan pulang dari Bandung dengan tangan kosong! 🛍️ Ini 5 oleh-oleh kue & camilan khas yang paling dicari:\n\n1️⃣ Pisang bolen Kartika Sari: ikon oleh-oleh sejak 1974, pusatnya di Jl. H. Akbar No. 4.\n2️⃣ Brownies panggang & picnic roll Prima Rasa: pusatnya di Jl. Kemuning No. 20.\n3️⃣ Brownies kukus Amanda: lembut, banyak varian rasa.\n4️⃣ Bolu Susu Lembang: bolu susu yang lembut, banyak outletnya.\n5️⃣ Peuyeum Bandung: tape singkong khas Sunda, cari di kawasan Cihampelas atau Terminal Leuwi Panjang.\n\nTips: beli di toko resmi atau cabangnya biar dapat yang asli. Jam buka bisa berbeda tiap cabang, cek Google Maps dulu ya.\n\nBarudak, oleh-oleh favoritmu dari Bandung apa? Komen 👇\nSave buat daftar belanja sebelum pulang!\n\n#jabartren #lebihtahujabar #oleholehbandung #kulinerbandung #liburanbandung",
+  "sources": [
+    "https://www.bandung.go.id/index.php/news/read/6725/cari-oleh-oleh-kota-bandung-ini-dia-tiga-toko-recommended?lang=en",
+    "https://www.orami.co.id/magazine/pusat-oleh-oleh-bandung",
+    "https://www.fimela.com/lifestyle/read/2428854/tempat-ciamik-untuk-beli-oleh-oleh-di-bandung",
+    "https://whatsnewindonesia.com/bandung/best-places-get-souvenirs-bandung",
+    "https://www.detik.com/jabar/wisata/d-6821067/30-oleh-oleh-khas-bandung-mulai-dari-makanan-hingga-kerajinan-tangan",
+    "https://www.detik.com/jabar/kuliner/d-7701730/rekomendasi-tempat-beli-peuyeum-di-kota-bandung",
+    "https://www.haibunda.com/moms-life/20251127092732-76-381014/20-oleh-oleh-khas-bandung-yang-banyak-diburu-wisatawan",
+    "https://mojok.co/terminal/bolu-susu-lembang-oleh-oleh-bandung-yang-bikin-lidah-bahagia/"
+  ],
+  "status": "draft"
+}
