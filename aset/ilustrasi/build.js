@@ -120,6 +120,20 @@ const S={
    ${[0,1,2,3,4].map(i=>{const x=190+i*125;return `<line x1="${x}" y1="78" x2="${x}" y2="130" stroke="#C9A25A" stroke-width="6"/>
      ${[0,1,2].map(j=>`<ellipse cx="${x+(j-1)*28}" cy="${210+j*10}" rx="26" ry="85" fill="#F2E3B3" stroke="#D9C38A" stroke-width="4" transform="rotate(${(j-1)*8} ${x} 130)"/>`).join('')}`}).join('')}
    <rect x="80" y="440" width="740" height="70" rx="14" fill="${C.brown2}"/>${shadow(450,520,380,14)}`,
+ 'biji-kopi':`${shadow(450,520,300,16)}
+   <path d="M200 520 Q210 330 330 260" fill="none" stroke="${C.leaf2}" stroke-width="16"/>
+   ${[[300,300,-30],[230,400,20],[370,230,-60]].map(([x,y,r])=>`<ellipse cx="${x}" cy="${y}" rx="70" ry="34" fill="${C.leaf}" transform="rotate(${r} ${x} ${y})"/>`).join('')}
+   ${[[330,330],[360,360],[310,370]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="20" fill="${C.red}"/>`).join('')}
+   ${[[520,440,20],[610,470,-15],[700,430,35],[600,380,5],[690,500,60]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})"><ellipse rx="46" ry="34" fill="#6B3E22"/><path d="M-36 0 Q0 -18 36 0" fill="none" stroke="#3E2619" stroke-width="7"/></g>`).join('')}`,
+ 'es-kopi':`${shadow(450,520,200,14)}
+   <path d="M330 140 L570 140 L540 510 L360 510Z" fill="${C.white}" opacity=".3"/>
+   <path d="M342 240 L558 240 L540 506 L360 506Z" fill="#C89B6D"/>
+   <path d="M347 300 L553 300 L540 506 L360 506Z" fill="#8A5A36"/>
+   <path d="M352 380 L548 380 L540 506 L360 506Z" fill="#5B3A29"/>
+   ${[[400,270],[480,320],[430,350]].map(([x,y])=>`<rect x="${x}" y="${y}" width="44" height="44" rx="8" fill="${C.white}" opacity=".7" transform="rotate(15 ${x} ${y})"/>`).join('')}
+   <rect x="470" y="40" width="20" height="300" rx="10" fill="${C.y}" transform="rotate(12 480 190)"/>
+   <rect x="320" y="128" width="260" height="22" rx="11" fill="${C.white}" opacity=".6"/>
+   <g transform="translate(700 380)"><rect x="-70" y="-40" width="140" height="80" rx="16" fill="#9E5419"/><text y="12" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="30" fill="${C.white}">AREN</text></g>`,
  wisata:`<g transform="translate(450 0)">${shadow(0,515,300,18)}
    <rect x="-230" y="230" width="300" height="280" rx="34" fill="${C.y}"/><rect x="-230" y="230" width="300" height="60" rx="30" fill="${C.y2}"/>
    <rect x="-130" y="170" width="100" height="70" rx="20" fill="none" stroke="${C.white}" stroke-width="18"/>
