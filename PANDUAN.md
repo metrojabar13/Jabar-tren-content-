@@ -79,6 +79,13 @@ Cuaca: **selalu Reel dengan voice over suara Siti** (Speko, Cartesia sonic-3.5).
 - Ngopi/hype: tempat ngopi Bandung yang benar-benar ada; atau peristiwa/tren Jabar yang
   sedang ramai (cek berita hari itu). Jangan ulang tempat yang sudah pernah dibahas
   (cek `posts/`).
+- Seri kab/kota (Reel 20.00) **pakai voice over suara Vidi** (ElevenLabs "Vidi - Energetic Indonesian",
+  voice_id `fbWrPiTR3TJJxRSdqryZ`, model `eleven_multilingual_v2`, **generations_count 1**, sekali saja tanpa retry).
+  Naskah gaya bercerita & bersemangat (±550–650 karakter): buka dengan "Barudak!" + pertanyaan hook, pakai
+  "Ternyata…", "Tapi tunggu dulu!", "Dan bukan cuma itu!", tutup dengan ajakan komen & follow. Angka/tahun ditulis
+  dengan kata. Simpan naskah di `voiceover_text`, unduh audio ke `<folder>/voiceover.mp3`, isi `"voiceover"`.
+  Buat voice over hanya SETELAH isi draf final (supaya tidak bayar dua kali). Cek `account_get_usage` dulu; kalau
+  kredit kurang, pakai Speko Andi (voice `a053f6bc-7df4-40de-96d4-de026bc47ce8`, cartesia) atau tanpa suara, dan beri tahu pengguna.
 - Seri kab/kota: ikuti `series/kabkota.json` (urutan & yang sudah tayang). Satu daerah
   per hari; tandai `done` setelah tayang.
 - Hook di slide/frame pertama, teks besar, maks 6 kata per baris, template navy + putih.
