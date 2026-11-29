@@ -99,7 +99,7 @@ def base(w, h, photo=None):
         od = ImageDraw.Draw(overlay)
         for y in range(h):
             # atas agak terang (foto kelihatan), bawah gelap (area teks)
-            a = int(110 + 125 * (y / h))
+            a = int(190 + 45 * (y / h))
             od.line([(0, y), (w, y)], fill=NAVY + (a,))
         img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
     d = ImageDraw.Draw(img)
@@ -236,6 +236,12 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
         im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS)
         img.paste(im, ((w - im.width) // 2, area_top + (area_bot - area_top - im.height) // 2), im)
         d = ImageDraw.Draw(img)
+
+    if photo:
+        note = slide.get("photo_note", "Foto ilustrasi")
+        nf = font(F_MED, 24)
+        fp = pad if not is_reel else 160
+        d.text((w - fp - d.textlength(note, font=nf), h - fp - 90), note, font=nf, fill=MUTED)
 
     footer(d, w, h, pad if not is_reel else 160,
            idx, total, swipe=(not is_reel and idx == 1 and (total or 0) > 1))
