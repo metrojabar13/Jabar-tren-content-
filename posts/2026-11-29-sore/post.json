@@ -7,13 +7,14 @@
   "slides": [
     {
       "kind": "hook",
-      "title": "10 titik Balad Nobar Biru Persita vs Persib",
+      "title": "10 titik nobar Persita vs Persib",
       "highlight": [
-        "Balad Nobar Biru"
+        "nobar"
       ],
-      "sub": "Resmi dari PERSIB · Hari ini, kick-off 15.30 WIB",
+      "sub": "Hari ini, kick-off 15.30 WIB",
       "photo": "aset/foto/nobar/bobotoh-tribun.jpg",
-      "photo_note": "Foto: Istimewa (ilustrasi)"
+      "photo_note": "Foto: Istimewa (ilustrasi)",
+      "source": "Persib.co.id"
     },
     {
       "num": "1–5",

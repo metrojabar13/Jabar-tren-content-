@@ -237,6 +237,11 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root):
         img.paste(im, ((w - im.width) // 2, area_top + (area_bot - area_top - im.height) // 2), im)
         d = ImageDraw.Draw(img)
 
+    if slide.get("source") and kind in ("hook", "cta"):
+        sf = font(F_MED, 26)
+        fp = pad if not is_reel else 160
+        d.text((fp, h - fp - 90), "Sumber: " + slide["source"], font=sf, fill=MUTED)
+
     if photo:
         note = slide.get("photo_note", "Foto ilustrasi")
         nf = font(F_MED, 24)
