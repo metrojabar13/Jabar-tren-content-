@@ -160,9 +160,8 @@ def main(src, fmt):
     post = {"date": data["tanggal"], "slot": "06.00", "pillar": "Cuaca harian",
             "format": fmt, "label": "Cuaca Jabar", "slides": slides,
             "caption": "\n".join(cap), "voiceover_text": voiceover_text,
-            "voice": {"provider": "ElevenLabs", "voice_id": "4Yq4ejKhkWeLHtZevhaz",
-                      "name": "Mawar - Warm Educator & Storyteller",
-                      "model_id": "eleven_multilingual_v2"}, "source": "BMKG api.bmkg.go.id", "status": "draft"}
+            "voice": {"provider": "Speko/Cartesia", "voice_id": "b441c4fd-4910-4c55-ae56-f0291057e2cc",
+                      "name": "Siti - Ad Narrator", "model_id": "sonic-3.5"}, "source": "BMKG api.bmkg.go.id", "status": "draft"}
     out = src.with_name("post.json")
     out.write_text(json.dumps(post, ensure_ascii=False, indent=2) + "\n")
     print(out)

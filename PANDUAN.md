@@ -8,23 +8,26 @@ harian yang dipakai tugas terjadwal. Semua jam dalam WIB.
 
 | Jam   | Slot              | Isi                                                         | Format                           | Persetujuan |
 |-------|-------------------|-------------------------------------------------------------|----------------------------------|-------------|
-| 06.00 | `pagi`            | Prakiraan cuaca 27 kab/kota Jabar dari BMKG + voice over Mawar | **Reel** (selalu)              | **Otomatis, tanpa persetujuan** |
+| 06.00 | `pagi`            | Prakiraan cuaca 27 kab/kota Jabar dari BMKG + voice over Siti (Speko) | **Reel** (selalu)              | **Otomatis, tanpa persetujuan** |
 | 11.30 | `siang`           | 5 rekomendasi belanja oleh-oleh di Bandung untuk wisatawan | Carousel                        | Draf dulu   |
 | 15.30 | `sore`            | Rekomendasi tempat ngopi di Bandung ATAU peristiwa yang lagi hype di Jabar | Carousel/Reel | Draf dulu |
 | 18.30 | `malam`           | Kalender mingguan (lihat bawah)                             | sesuai kalender                  | Draf dulu   |
 | 20.00 | `kabkota`         | Fakta unik kabupaten/kota Jabar, seri 27 daerah             | Reel                             | Draf dulu   |
 
-Cuaca: **selalu Reel dengan voice over suara Mawar** (ElevenLabs).
+Cuaca: **selalu Reel dengan voice over suara Siti** (Speko, Cartesia sonic-3.5).
 1. `python3 generator/bmkg.py > <folder>/bmkg.json` lalu `python3 generator/cuaca.py <folder>/bmkg.json reel`
-   (post.json berisi `voiceover_text` dan `voice`).
-2. ElevenLabs `creative_generate_speech`: prompt = `voiceover_text`, voice_id `4Yq4ejKhkWeLHtZevhaz`
-   (Mawar - Warm Educator & Storyteller), model `eleven_multilingual_v2`, **generations_count 1**,
-   jangan pernah panggil ulang untuk retry (tiap panggilan memotong kredit). Poll
-   `creative_get_flow_run_status` sampai selesai, unduh `content_url` ke `<folder>/voiceover.mp3`
-   (host elevenlabsusercontent.com sudah diizinkan), lalu isi `"voiceover": "voiceover.mp3"` di post.json.
+   (post.json berisi `voiceover_text`).
+2. Speko `audio_synthesize` dengan body:
+   `{"text": <voiceover_text>, "intent": {"language": "id", "optimizeFor": "balanced"},
+     "voice": "b441c4fd-4910-4c55-ae56-f0291057e2cc", "constraints": {"allowedProviders": {"tts": ["cartesia"]}}}`
+   Panggil **sekali** saja. Hasilnya berisi `url` (berlaku 15 menit, host storage.googleapis.com) dan
+   `audio_base64`; kalau output terlalu besar dan disimpan ke file, ambil `url`/`audio_base64` dari file itu.
+   Simpan sebagai `<folder>/voiceover.wav`, lalu isi `"voiceover": "voiceover.wav"` dan
+   `"voice": {"provider": "Speko/Cartesia", "name": "Siti - Ad Narrator"}` di post.json.
 3. Render seperti biasa; durasi slide otomatis disesuaikan dengan panjang suara.
-4. Kredit paket gratis terbatas (±390 karakter/hari). Cek `account_get_usage` dulu: kalau sisa kredit
-   kurang dari panjang naskah atau generate gagal, tetap posting **tanpa voice over** dan beri tahu pengguna.
+4. Biaya ±$0,03 per video dari saldo Speko. Kalau saldo habis atau sintesis gagal, tetap posting
+   **tanpa voice over** dan beri tahu pengguna. (Cadangan: suara Mawar di ElevenLabs, voice_id
+   4Yq4ejKhkWeLHtZevhaz, kuota gratis terbatas.)
 
 ### Kalender mingguan slot 18.30
 
