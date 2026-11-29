@@ -148,6 +148,31 @@ const S={
    <rect x="140" y="205" width="620" height="6" fill="${C.white}" opacity=".7"/>
    <g transform="translate(450 208)"><circle r="40" fill="${C.white}"/><path d="M0 -16 L15 -5 L9 14 L-9 14 L-15 -5Z" fill="#0B1F3A"/></g>
    ${[0,1].map(r=>[0,1,2,3,4,5].map(c=>`<rect x="${150+c*105}" y="${400+r*70}" width="90" height="56" rx="14" fill="${C.red}"/><rect x="${160+c*105}" y="${380+r*70}" width="70" height="30" rx="10" fill="${C.red2}"/>`).join('')).join('')}`,
+ 'gunung-garut':`<path d="M0 420 L150 230 L260 330 L420 120 L600 360 L720 250 L900 420 L900 560 L0 560Z" fill="#33557F"/>
+   <path d="M420 120 L470 185 L445 180 L420 200 L395 180 L370 185Z" fill="${C.white}" opacity=".0"/>
+   <path d="M0 470 L200 360 L380 450 L560 330 L760 440 L900 380 L900 560 L0 560Z" fill="${C.leaf2}"/>
+   <ellipse cx="450" cy="520" rx="260" ry="34" fill="#78BEFF" opacity=".8"/>
+   ${[[120,470],[200,500],[700,480],[790,500],[640,520]].map(([x,y])=>`<path d="M${x} ${y} l-30 55 h60z" fill="${C.leaf}"/>`).join('')}
+   <circle cx="740" cy="110" r="60" fill="${C.y}" opacity=".9"/>
+   ${[0,1,2].map(i=>`<path d="M${150+i*80} ${120+i*14} q20 -16 40 0 q20 -16 40 0" fill="none" stroke="${C.white}" stroke-width="7" stroke-linecap="round" opacity=".7"/>`).join('')}`,
+ dodol:`${plate(450,450,300)}
+   ${[[300,380,-15],[400,360,8],[500,385,-5],[600,360,12],[350,420,5],[550,420,-10]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})">
+     <path d="M-60 -18 L-90 -34 L-90 34 L-60 18Z" fill="${C.red}"/><path d="M60 -18 L90 -34 L90 34 L60 18Z" fill="${C.red}"/>
+     <rect x="-62" y="-26" width="124" height="52" rx="14" fill="#E2483A"/><rect x="-40" y="-26" width="80" height="52" fill="${C.y}"/>
+     <rect x="-26" y="-10" width="52" height="20" rx="6" fill="#5B3A29"/></g>`).join('')}`,
+ 'jaket-kulit':`${shadow(450,525,240,16)}
+   <path d="M300 120 L380 90 L450 140 L520 90 L600 120 L700 260 L640 300 L610 250 L610 510 L290 510 L290 250 L260 300 L200 260Z" fill="#7A4A2A"/>
+   <path d="M380 90 L450 140 L520 90 L500 200 L450 240 L400 200Z" fill="#5B3420"/>
+   <rect x="444" y="240" width="12" height="270" fill="#C9A25A"/>
+   <rect x="320" y="320" width="80" height="12" rx="6" fill="#5B3420"/><rect x="500" y="320" width="80" height="12" rx="6" fill="#5B3420"/>
+   <g transform="translate(720 420)"><rect x="-60" y="-24" width="120" height="48" rx="10" fill="${C.y}"/><text y="10" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="26" fill="#0B1F3A">KULIT</text></g>`,
+ termometer:`${shadow(450,525,260,16)}
+   <rect x="400" y="60" width="100" height="380" rx="50" fill="${C.white}"/><circle cx="450" cy="450" r="80" fill="${C.white}"/>
+   <rect x="425" y="160" width="50" height="300" rx="25" fill="${C.red}"/><circle cx="450" cy="450" r="58" fill="${C.red}"/>
+   ${[0,1,2,3,4].map(i=>`<rect x="510" y="${110+i*60}" width="40" height="8" rx="4" fill="${C.white}" opacity=".7"/>`).join('')}
+   <g transform="translate(230 170)"><circle r="70" fill="${C.y}"/>${[0,45,90,135,180,225,270,315].map(a=>`<rect x="-6" y="-112" width="12" height="28" rx="6" fill="${C.y}" transform="rotate(${a})"/>`).join('')}</g>
+   <g transform="translate(680 220)"><ellipse rx="110" ry="55" fill="${C.shade}"/><ellipse cx="-60" cy="15" rx="60" ry="40" fill="${C.shade}"/><ellipse cx="55" cy="-25" rx="60" ry="45" fill="${C.white}"/>
+     ${[-50,0,50].map(x=>`<line x1="${x}" y1="70" x2="${x-14}" y2="110" stroke="#78BEFF" stroke-width="8" stroke-linecap="round"/>`).join('')}</g>`,
  wisata:`<g transform="translate(450 0)">${shadow(0,515,300,18)}
    <rect x="-230" y="230" width="300" height="280" rx="34" fill="${C.y}"/><rect x="-230" y="230" width="300" height="60" rx="30" fill="${C.y2}"/>
    <rect x="-130" y="170" width="100" height="70" rx="20" fill="none" stroke="${C.white}" stroke-width="18"/>

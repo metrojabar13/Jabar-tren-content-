@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-29",
+  "slot": "18.30",
+  "pillar": "Interaktif / UGC",
+  "format": "reel",
+  "label": "Barudak Nanya",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Barudak, daerah mana yang paling panas di Jabar?",
+      "highlight": [
+        "paling panas"
+      ],
+      "sub": "Tebak dulu, baru lihat data BMKG hari ini",
+      "illustration": "aset/ilustrasi/termometer.png",
+      "seconds": 4
+    },
+    {
+      "num": 1,
+      "title": "Paling panas hari ini: 30°C",
+      "body": "Kab. Cirebon, Indramayu, Purwakarta, dan Kab. Bekasi. Kawasan pantura dan dataran rendah memang lebih gerah.",
+      "illustration": "aset/ilustrasi/termometer.png",
+      "seconds": 5
+    },
+    {
+      "num": 2,
+      "title": "Paling sejuk hari ini: 20°C",
+      "body": "Kota & Kab. Bandung, Bandung Barat (Lembang), Garut, Subang (Sagalaherang), dan Kota Sukabumi.",
+      "illustration": "aset/ilustrasi/gunung-garut.png",
+      "seconds": 5
+    },
+    {
+      "num": 3,
+      "title": "Minggu ini di Jabar Tren",
+      "body": "Gedung Merdeka, Bandung Lautan Api, asal-usul Paris van Java, kuliner & oleh-oleh Bandung, sampai titik nobar Persib.",
+      "illustration": "aset/ilustrasi/tas-oleh.png",
+      "seconds": 5
+    },
+    {
+      "kind": "cta",
+      "title": "Daerahmu masuk tim panas atau tim sejuk?",
+      "body": "Komen nama daerahmu! Follow buat update Jabar tiap hari.",
+      "illustration": "aset/ilustrasi/termometer.png",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "Barudak, daerah mana yang paling panas di Jabar? 🌡️\n\nMenurut prakiraan BMKG hari ini (Minggu, 29 Nov 2026):\n🔥 Paling panas, sampai 30°C: Kab. Cirebon, Indramayu, Purwakarta, Kab. Bekasi\n❄️ Paling sejuk, sekitar 20°C: Kota & Kab. Bandung, Bandung Barat, Garut, Subang, Kota Sukabumi\n\nMinggu ini di Jabar Tren: Gedung Merdeka, Bandung Lautan Api, asal-usul Paris van Java, kuliner & oleh-oleh Bandung, sampai titik nobar Persib. Makasih udah ngikutin! 💙\n\nDaerahmu masuk tim panas atau tim sejuk? Komen 👇\n\nSumber suhu: BMKG (titik pantau per kab/kota).\n\n#jabartren #lebihtahujabar #cuacajabar #barudak #jawabarat",
+  "sources": [
+    "posts/2026-11-29-pagi/bmkg.json (BMKG api.bmkg.go.id, analisis 28 Nov 2026 12 UTC)"
+  ],
+  "status": "draft"
+}

@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-29",
+  "slot": "20.00",
+  "pillar": "Seri 27 kab/kota",
+  "series_no": 2,
+  "daerah": "Kab. Garut",
+  "format": "reel",
+  "label": "Seri Kab/Kota #2",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Kenapa Garut dijuluki Swiss van Java?",
+      "highlight": [
+        "Swiss van Java"
+      ],
+      "sub": "Seri 27 kab/kota Jabar · #2 Kabupaten Garut",
+      "illustration": "aset/ilustrasi/gunung-garut.png",
+      "seconds": 3.5
+    },
+    {
+      "num": 1,
+      "title": "Dijuluki sejak abad ke-19",
+      "body": "Pelancong Eropa zaman Hindia Belanda kagum: Garut dikelilingi gunung dan berhawa sejuk, mirip kota-kota di Swiss.",
+      "illustration": "aset/ilustrasi/gunung-garut.png",
+      "seconds": 5
+    },
+    {
+      "num": 2,
+      "title": "Bukan dari Charlie Chaplin?",
+      "body": "Chaplin memang pernah ke Garut sekitar 1930-an. Tapi menurut sejarawan, julukan Swiss van Java sudah ada sebelum dia datang.",
+      "illustration": "aset/ilustrasi/gunung-garut.png",
+      "seconds": 5.5
+    },
+    {
+      "num": 3,
+      "title": "Kota Dodol",
+      "body": "Garut juga dikenal sebagai pusat produksi dodol, oleh-oleh khas yang sudah tersohor sejak zaman kolonial.",
+      "illustration": "aset/ilustrasi/dodol.png",
+      "seconds": 4.5
+    },
+    {
+      "num": 4,
+      "title": "Sentra kulit Sukaregang",
+      "body": "Di Garut Kota ada Sukaregang, sentra kerajinan kulit yang akarnya sudah ada sejak awal abad ke-20.",
+      "illustration": "aset/ilustrasi/jaket-kulit.png",
+      "seconds": 4.5
+    },
+    {
+      "kind": "cta",
+      "title": "Garut punya julukan apa lagi?",
+      "body": "Komen jawabanmu! Besok seri #3: Kota Cirebon.",
+      "illustration": "aset/ilustrasi/gunung-garut.png",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "Kenapa Garut dijuluki Swiss van Java? 🏔️\n\nSeri 27 kab/kota Jabar #2: Kabupaten Garut\n\n📌 Julukan ini muncul sejak abad ke-19, dari pelancong Eropa yang kagum dengan Garut: dikelilingi gunung dan berhawa sejuk seperti Swiss.\n📌 Ada yang bilang julukan ini dari Charlie Chaplin, yang pernah ke Garut sekitar 1930-an. Tapi menurut sejarawan, julukan itu sudah ada sebelum Chaplin datang.\n📌 Garut juga dikenal sebagai Kota Dodol dan punya sentra kulit Sukaregang.\n\nSiapa yang pertama kali mencetuskan julukan ini masih belum diketahui pasti.\n\nBarudak, Garut punya julukan apa lagi? Komen 👇 (Petunjuk: Kota Intan 💎)\nBesok seri #3: Kota Cirebon. Follow biar nggak ketinggalan!\n\n#jabartren #lebihtahujabar #garut #swissvanjava #faktaunik",
+  "sources": [
+    "https://www.suara.com/garut/2023/10/08/175000/ternyata-ini-alasan-garut-dijuluki-swiss-van-java-oleh-wisatawan-eropa",
+    "https://www.merdeka.com/peristiwa/dari-ngamplang-julukan-swiss-van-java-untuk-garut-lahir.html",
+    "https://www.detik.com/jabar/berita/d-6296899/5-julukan-paling-populer-untuk-garut",
+    "https://www.detik.com/jabar/budaya/d-6048637/jejak-kenangan-charlie-chapline-di-kota-intan-garut",
+    "https://www.detik.com/jabar/berita/d-6519008/jejak-menak-eropa-di-garut-swiss-van-java",
+    "https://www.suara.com/garut/2023/09/13/210000/dikenal-dengan-julukan-kota-dodol-inilah-profil-kabupaten-garut?page=all",
+    "https://www.goodnewsfromindonesia.id/indonesiana/wisata/industri-kulit-garut"
+  ],
+  "status": "draft"
+}
