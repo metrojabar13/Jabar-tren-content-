@@ -63,12 +63,14 @@
     "https://www.suara.com/garut/2023/09/13/210000/dikenal-dengan-julukan-kota-dodol-inilah-profil-kabupaten-garut?page=all",
     "https://www.goodnewsfromindonesia.id/indonesiana/wisata/industri-kulit-garut"
   ],
-  "status": "approved",
+  "status": "posted",
   "voiceover": "voiceover.mp3",
   "voice": {
     "provider": "ElevenLabs",
     "voice_id": "fbWrPiTR3TJJxRSdqryZ",
     "name": "Vidi - Energetic Indonesian",
     "model_id": "eleven_multilingual_v2"
-  }
+  },
+  "media_id": "18140413360735015",
+  "posted_at": "2026-11-29T19:44+0700"
 }
