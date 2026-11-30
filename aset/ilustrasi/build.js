@@ -190,6 +190,50 @@ const S={
    ${[0,1,2,3].map(r=>[0,1].map(c=>`<rect x="${-232+c*80}" y="${210+r*70}" width="50" height="40" rx="6" fill="#33557F"/>`).join('')).join('')}
    <rect x="45" y="440" width="60" height="70" rx="6" fill="#0B1F3A"/>
    <g transform="translate(300 120)"><path d="M0 120 C-30 70 -70 40 -70 0 A70 70 0 1 1 70 0 C70 40 30 70 0 120Z" fill="${C.y}"/><circle r="28" fill="#0B1F3A"/></g></g>`,
+
+ angklung:`${shadow(450,525,260,16)}
+   <rect x="250" y="500" width="400" height="22" rx="8" fill="#9E5419"/>
+   <rect x="262" y="90" width="18" height="420" rx="6" fill="#C9762B"/><rect x="620" y="90" width="18" height="420" rx="6" fill="#C9762B"/>
+   <rect x="250" y="90" width="400" height="20" rx="8" fill="#9E5419"/><rect x="250" y="300" width="400" height="16" rx="6" fill="#9E5419"/>
+   ${[[330,130,370],[420,170,330],[510,210,290]].map(([x,t,h],i)=>`<rect x="${x-26}" y="${t}" width="52" height="${h}" rx="22" fill="${i%2?'#F3C66B':'#E7B656'}" stroke="#9E5419" stroke-width="5"/>
+     <rect x="${x-14}" y="${t+h-120}" width="28" height="70" rx="10" fill="#9E5419" opacity=".55"/><rect x="${x-26}" y="${t+40}" width="52" height="10" fill="#C9762B"/>`).join('')}
+   <g transform="translate(740 160)"><circle r="16" fill="${C.y}"/><rect x="12" y="-90" width="8" height="90" fill="${C.y}"/><path d="M20 -90 q40 10 30 50" fill="none" stroke="${C.y}" stroke-width="8"/></g>
+   <g transform="translate(150 240)"><circle r="12" fill="${C.white}"/><rect x="8" y="-70" width="7" height="70" fill="${C.white}"/></g>`,
+ wayang:`${shadow(450,525,200,16)}
+   <rect x="442" y="330" width="16" height="200" rx="6" fill="#9E5419"/>
+   <path d="M360 330 L540 330 L580 520 L320 520Z" fill="${C.red}"/><path d="M360 330 L540 330 L555 400 L345 400Z" fill="${C.y}"/>
+   ${[370,410,450,490,530].map(x=>`<circle cx="${x}" cy="365" r="8" fill="${C.red2}"/>`).join('')}
+   <rect x="425" y="270" width="50" height="70" rx="10" fill="#E8B07A"/>
+   <ellipse cx="450" cy="210" rx="70" ry="82" fill="#E8B07A"/>
+   <path d="M378 170 Q450 70 522 170 L522 140 Q450 40 378 140Z" fill="#0B1F3A"/>
+   <path d="M395 120 L450 60 L505 120Z" fill="${C.y}"/><circle cx="450" cy="92" r="10" fill="${C.red}"/>
+   <ellipse cx="425" cy="205" rx="10" ry="6" fill="#0B1F3A"/><ellipse cx="478" cy="205" rx="10" ry="6" fill="#0B1F3A"/>
+   <path d="M450 210 q12 30 26 34" fill="none" stroke="#B07A4A" stroke-width="6"/><path d="M425 255 q25 14 50 0" fill="none" stroke="${C.red2}" stroke-width="7" stroke-linecap="round"/>
+   <path d="M360 340 Q290 380 280 460" fill="none" stroke="#E8B07A" stroke-width="16" stroke-linecap="round"/><path d="M540 340 Q610 380 620 460" fill="none" stroke="#E8B07A" stroke-width="16" stroke-linecap="round"/>
+   <line x1="280" y1="460" x2="240" y2="140" stroke="#9E5419" stroke-width="6"/><line x1="620" y1="460" x2="660" y2="140" stroke="#9E5419" stroke-width="6"/>`,
+ sepatu:`${shadow(450,500,300,18)}
+   <path d="M170 470 L170 300 Q170 260 210 260 L330 260 Q360 340 450 360 L640 400 Q720 420 730 470 Z" fill="#7A4A2A"/>
+   <path d="M170 470 L730 470 L730 495 Q450 505 170 495Z" fill="#3A2416"/>
+   <path d="M210 260 L330 260 Q345 300 370 320 L240 320Z" fill="#5B3420"/>
+   ${[0,1,2,3].map(i=>`<line x1="${355+i*35}" y1="${320+i*12}" x2="${330+i*35}" y2="${360+i*12}" stroke="${C.white}" stroke-width="7" stroke-linecap="round"/>`).join('')}
+   <path d="M200 420 L700 420" stroke="#C9A25A" stroke-width="5" stroke-dasharray="14 10"/>
+   <g transform="translate(720 200)"><rect x="-80" y="-60" width="160" height="120" rx="16" fill="${C.y}"/><path d="M-40 -60 q40 -60 80 0" fill="none" stroke="${C.y2}" stroke-width="12"/><rect x="-20" y="-10" width="40" height="20" rx="6" fill="#0B1F3A"/></g>`,
+ rajut:`${shadow(450,525,250,16)}
+   <path d="M300 120 L380 95 Q450 140 520 95 L600 120 L720 290 L650 330 L600 260 L600 510 L300 510 L300 260 L250 330 L180 290Z" fill="${C.red}"/>
+   <path d="M380 95 Q450 160 520 95 Q450 120 380 95Z" fill="${C.red2}"/>
+   ${[0,1,2,3,4,5].map(r=>[0,1,2,3,4,5,6].map(c=>`<path d="M${318+c*40} ${280+r*36} l14 18 l14 -18" fill="none" stroke="${C.red2}" stroke-width="5"/>`).join('')).join('')}
+   <rect x="300" y="200" width="300" height="40" fill="${C.y}"/>${[0,1,2,3,4,5,6].map(c=>`<rect x="${318+c*40}" y="212" width="16" height="16" fill="${C.white}" transform="rotate(45 ${326+c*40} 220)"/>`).join('')}
+   <rect x="300" y="480" width="300" height="30" fill="${C.red2}"/>
+   <g transform="translate(760 430)"><circle r="60" fill="${C.y}"/>${[-30,0,30].map(d=>`<path d="M-55 ${d} Q0 ${d-30} 55 ${d}" fill="none" stroke="${C.y2}" stroke-width="5"/>`).join('')}
+     <line x1="-40" y1="-90" x2="10" y2="10" stroke="${C.white}" stroke-width="8" stroke-linecap="round"/><line x1="40" y1="-90" x2="-10" y2="10" stroke="${C.white}" stroke-width="8" stroke-linecap="round"/></g>`,
+ jeans:`${shadow(450,530,230,16)}
+   <path d="M310 90 L590 90 L620 520 L475 520 L450 250 L425 520 L280 520Z" fill="#3B6FB6"/>
+   <rect x="305" y="90" width="290" height="40" fill="#2E5A96"/>
+   ${[330,400,500,570].map(x=>`<rect x="${x-6}" y="84" width="12" height="52" rx="4" fill="#24497C"/>`).join('')}
+   <circle cx="450" cy="110" r="10" fill="${C.y}"/><line x1="450" y1="130" x2="450" y2="240" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/>
+   <path d="M330 140 q40 60 90 10" fill="none" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/><path d="M570 140 q-40 60 -90 10" fill="none" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/>
+   <path d="M290 480 L440 480" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/><path d="M460 480 L612 480" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/>
+   <g transform="translate(720 210)"><path d="M-70 -40 L40 -40 L80 0 L40 40 L-70 40Z" fill="${C.y}"/><circle cx="40" cy="0" r="10" fill="#0B1F3A"/><text x="-20" y="12" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="32" fill="#0B1F3A">BDG</text></g>`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
 for(const [n,g] of Object.entries(S)){
