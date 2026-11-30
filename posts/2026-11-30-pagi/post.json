@@ -201,6 +201,8 @@
     "model_id": "sonic-3.5"
   },
   "source": "BMKG api.bmkg.go.id",
-  "status": "draft",
-  "voiceover": "voiceover.wav"
+  "status": "posted",
+  "voiceover": "voiceover.wav",
+  "media_id": "17961721908276691",
+  "posted_at": "2026-11-30T07:40+0700"
 }
