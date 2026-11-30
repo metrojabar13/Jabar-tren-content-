@@ -86,6 +86,12 @@ Cuaca: **selalu Reel dengan voice over suara Siti** (Speko, Cartesia sonic-3.5).
   dengan kata. Simpan naskah di `voiceover_text`, unduh audio ke `<folder>/voiceover.mp3`, isi `"voiceover"`.
   Buat voice over hanya SETELAH isi draf final (supaya tidak bayar dua kali). Cek `account_get_usage` dulu; kalau
   kredit kurang, pakai Speko Andi (voice `a053f6bc-7df4-40de-96d4-de026bc47ce8`, cartesia) atau tanpa suara, dan beri tahu pengguna.
+- Slot malam 18.30 (yang formatnya Reel) **pakai voice over suara Arirang** (ElevenLabs "Arirang - Playful and Energetic",
+  voice_id `GUayVlRERCW3lAyesWtW`, model `eleven_multilingual_v2`, **generations_count 1**, sekali saja tanpa retry).
+  Naskah gaya bercerita & energik (±500–600 karakter), pola sama dengan seri kab/kota ("Barudak!", "Ternyata…",
+  "Tapi tunggu dulu!", "Dan bukan cuma itu!", ajakan komen & follow). Simpan di `voiceover_text`, unduh ke
+  `<folder>/voiceover.mp3`. Buat suaranya hanya setelah isi draf final. Kalau kredit kurang, pakai Speko Siti/Andi atau
+  tanpa suara, dan beri tahu pengguna.
 - Seri kab/kota: ikuti `series/kabkota.json` (urutan & yang sudah tayang). Satu daerah
   per hari; tandai `done` setelah tayang.
 - Hook di slide/frame pertama, teks besar, maks 6 kata per baris, template navy + putih.
