@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-01",
+  "slot": "06.00",
+  "pillar": "Cuaca harian",
+  "format": "reel",
+  "label": "Cuaca Jabar",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "20 dari 27 daerah di Jabar bakal hujan hari ini",
+      "highlight": [
+        "20 dari 27"
+      ],
+      "sub": "Selasa, 1 Des 2026 · Prakiraan BMKG",
+      "seconds": 3.5
+    },
+    {
+      "num": "!",
+      "title": "Daerah yang perlu waspada",
+      "body": "Hujan petir: Kab. Bogor dan Kota Depok. Hindari berteduh di bawah pohon dan baliho.",
+      "seconds": 5
+    },
+    {
+      "kind": "table",
+      "title": "Kabupaten",
+      "subtitle": "Suhu (°C) · kondisi terberat hari ini",
+      "rows": [
+        {
+          "name": "Bogor",
+          "temp": "25–30",
+          "cond": "Hujan Petir"
+        },
+        {
+          "name": "Sukabumi",
+          "temp": "24–29",
+          "cond": "Berawan"
+        },
+        {
+          "name": "Cianjur",
+          "temp": "21–29",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Bandung",
+          "temp": "20–26",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Garut",
+          "temp": "19–28",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Tasikmalaya",
+          "temp": "24–29",
+          "cond": "Berawan"
+        },
+        {
+          "name": "Ciamis",
+          "temp": "22–30",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Kuningan",
+          "temp": "21–29",
+          "cond": "Berawan"
+        },
+        {
+          "name": "Cirebon",
+          "temp": "26–31",
+          "cond": "Berawan"
+        }
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "table",
+      "title": "Kabupaten",
+      "subtitle": "Suhu (°C) · kondisi terberat hari ini",
+      "rows": [
+        {
+          "name": "Majalengka",
+          "temp": "20–27",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Sumedang",
+          "temp": "21–27",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Indramayu",
+          "temp": "25–32",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Subang",
+          "temp": "21–24",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Purwakarta",
+          "temp": "25–31",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Karawang",
+          "temp": "25–31",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Bekasi",
+          "temp": "25–30",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Bandung Barat",
+          "temp": "20–25",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Pangandaran",
+          "temp": "24–30",
+          "cond": "Hujan Ringan"
+        }
+      ],
+      "seconds": 5
+    },
+    {
+      "kind": "table",
+      "title": "Kota",
+      "subtitle": "Suhu (°C) · kondisi terberat hari ini",
+      "rows": [
+        {
+          "name": "Kota Bogor",
+          "temp": "22–27",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Kota Sukabumi",
+          "temp": "20–29",
+          "cond": "Berawan"
+        },
+        {
+          "name": "Kota Bandung",
+          "temp": "20–26",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Kota Cirebon",
+          "temp": "26–31",
+          "cond": "Berawan"
+        },
+        {
+          "name": "Kota Bekasi",
+          "temp": "25–31",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Kota Depok",
+          "temp": "24–30",
+          "cond": "Hujan Petir"
+        },
+        {
+          "name": "Kota Cimahi",
+          "temp": "21–26",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Kota Tasikmalaya",
+          "temp": "22–30",
+          "cond": "Hujan Ringan"
+        },
+        {
+          "name": "Kota Banjar",
+          "temp": "23–30",
+          "cond": "Berawan"
+        }
+      ],
+      "seconds": 5
+    },
+    {
+      "num": "i",
+      "title": "Rangkuman hari ini",
+      "body": "Paling panas: Indramayu, sampai 32°C. Paling sejuk: Garut, 19°C.",
+      "seconds": 4.5
+    },
+    {
+      "kind": "cta",
+      "title": "Di daerahmu udah hujan belum?",
+      "body": "Komen nama daerahmu. Follow buat update cuaca Jabar tiap pagi.",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "☁️ Prakiraan cuaca Jawa Barat, Selasa, 1 Des 2026\n\n20 dari 27 kabupaten/kota diprakirakan hujan hari ini, umumnya mulai siang sampai sore.\n⚡ Waspada hujan petir: Kab. Bogor dan Kota Depok\n🌡️ Suhu 19–32°C\n\nBarudak, di daerahmu gimana? Komen di bawah 👇\nShare ke temen yang mau berangkat kerja/sekolah!\n\nSumber: BMKG (prakiraan per titik pantau tiap kab/kota). Cuaca bisa berubah, pantau update di aplikasi Info BMKG.\n\n#jabartren #lebihtahujabar #cuacajabar #bmkg #infocuaca",
+  "voiceover_text": "Halo Barudak! Ini prakiraan cuaca Jawa Barat hari ini, Selasa satu Desember, dari BMKG. Dua puluh dari dua puluh tujuh daerah diprakirakan hujan. Waspada hujan petir di Kabupaten Bogor dan Kota Depok. Suhu antara sembilan belas sampai tiga puluh dua derajat. Cek daerahmu di video ini, dan follow Jabar Tren buat update cuaca tiap pagi!",
+  "voice": {
+    "provider": "Speko/Cartesia",
+    "name": "Siti - Ad Narrator"
+  },
+  "source": "BMKG api.bmkg.go.id",
+  "status": "draft",
+  "voiceover": "voiceover.wav"
+}
