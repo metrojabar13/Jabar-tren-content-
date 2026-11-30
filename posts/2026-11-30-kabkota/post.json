@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-30",
+  "slot": "20.00",
+  "pillar": "Seri 27 kab/kota",
+  "series_no": 3,
+  "daerah": "Kota Cirebon",
+  "format": "reel",
+  "label": "Seri Kab/Kota #3",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Kenapa Cirebon dijuluki Kota Udang?",
+      "highlight": [
+        "Kota Udang"
+      ],
+      "sub": "Seri 27 kab/kota Jabar · #3 Kota Cirebon",
+      "illustration": "aset/ilustrasi/udang.png",
+      "seconds": 3.5
+    },
+    {
+      "num": 1,
+      "title": "Dari kata cai rebon",
+      "body": "Cai artinya air, rebon artinya udang kecil. Konon dari air sisa olahan rebon saat membuat terasi.",
+      "illustration": "aset/ilustrasi/udang.png",
+      "seconds": 5
+    },
+    {
+      "num": 2,
+      "title": "Dulu warganya pencari rebon",
+      "body": "Awal abad ke-15, banyak warga mencari rebon lalu mengolahnya jadi terasi dan petis. Kini Cirebon juga dikenal sebagai Kota Wali.",
+      "illustration": "aset/ilustrasi/udang.png",
+      "seconds": 5.5
+    },
+    {
+      "num": 3,
+      "title": "Punya 4 keraton",
+      "body": "Kasepuhan, Kanoman, Kacirebonan, dan Kaprabonan. Semuanya bisa dikunjungi wisatawan.",
+      "illustration": "aset/ilustrasi/keraton.png",
+      "seconds": 4.5
+    },
+    {
+      "num": 4,
+      "title": "Kasepuhan yang tertua",
+      "body": "Berawal dari Dalem Agung Pakungwati yang dibangun Pangeran Cakrabuana sekitar tahun 1430.",
+      "illustration": "aset/ilustrasi/keraton.png",
+      "seconds": 5
+    },
+    {
+      "kind": "cta",
+      "title": "Udah pernah ke keraton Cirebon?",
+      "body": "Komen keraton favoritmu! Besok seri #4: Kabupaten Pangandaran.",
+      "illustration": "aset/ilustrasi/keraton.png",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "Kenapa Cirebon dijuluki Kota Udang? 🦐\n\nSeri 27 kab/kota Jabar #3: Kota Cirebon\n\n📌 Nama Cirebon dipercaya berasal dari \"cai rebon\": cai = air, rebon = udang kecil. Konon dari air sisa olahan rebon saat membuat terasi.\n📌 Awal abad ke-15, banyak warga mencari rebon lalu mengolahnya jadi terasi dan petis. Kini Cirebon juga dikenal sebagai Kota Wali.\n📌 Cirebon punya 4 keraton: Kasepuhan, Kanoman, Kacirebonan, dan Kaprabonan.\n📌 Kasepuhan yang tertua, berawal dari Dalem Agung Pakungwati yang dibangun Pangeran Cakrabuana sekitar 1430.\n\nBarudak, udah pernah ke keraton Cirebon? Komen keraton favoritmu 👇\nBesok seri #4: Kabupaten Pangandaran. Follow biar nggak ketinggalan!\n\n#jabartren #lebihtahujabar #cirebon #kotaudang #faktaunik",
+  "sources": [
+    "https://www.liputan6.com/regional/read/4111246/senja-kala-julukan-kota-udang-cirebon-sebagai-warisan-leluhur",
+    "https://www.detik.com/jabar/cirebon-raya/d-7930106/menyusuri-jejak-sejarah-cirebon-yang-kini-berusia-598-tahun",
+    "https://en.wikipedia.org/wiki/Cirebon",
+    "https://www.detik.com/jabar/cirebon-raya/d-7690174/destinasi-4-keraton-di-cirebon-untuk-libur-akhir-tahun",
+    "https://tirto.id/akulturasi-budaya-dalam-sejarah-keraton-kasepuhan-cirebon-gdld",
+    "https://www.inews.id/playlists/10-peninggalan-kerajaan-cirebon-dari-keraton-hingga-kereta-kencana",
+    "https://journal.unpar.ac.id/index.php/risa/article/view/3806/2879"
+  ],
+  "status": "draft",
+  "voiceover_text": "Barudak! Kenapa Cirebon dijuluki Kota Udang? Ternyata jawabannya ada di namanya sendiri! Cirebon dipercaya berasal dari kata cai rebon. Cai artinya air, rebon artinya udang kecil. Konon dari air sisa olahan rebon waktu bikin terasi. Tapi tunggu dulu! Di awal abad kelima belas, banyak warganya mencari rebon, lalu mengolahnya jadi terasi dan petis. Dan bukan cuma itu! Cirebon punya empat keraton: Kasepuhan, Kanoman, Kacirebonan, dan Kaprabonan. Yang paling tua, Kasepuhan, berawal dari Dalem Agung Pakungwati sekitar tahun seribu empat ratus tiga puluh. Kamu udah pernah ke sana? Komen di bawah, dan follow Jabar Tren buat seri berikutnya!",
+  "voiceover": "voiceover.mp3",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "fbWrPiTR3TJJxRSdqryZ",
+    "name": "Vidi - Energetic Indonesian",
+    "model_id": "eleven_multilingual_v2"
+  }
+}

@@ -234,6 +234,43 @@ const S={
    <path d="M330 140 q40 60 90 10" fill="none" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/><path d="M570 140 q-40 60 -90 10" fill="none" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/>
    <path d="M290 480 L440 480" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/><path d="M460 480 L612 480" stroke="${C.y}" stroke-width="5" stroke-dasharray="10 8"/>
    <g transform="translate(720 210)"><path d="M-70 -40 L40 -40 L80 0 L40 40 L-70 40Z" fill="${C.y}"/><circle cx="40" cy="0" r="10" fill="#0B1F3A"/><text x="-20" y="12" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="32" fill="#0B1F3A">BDG</text></g>`,
+
+ cai:`${shadow(450,525,300,16)}
+   <path d="M140 470 C260 420 330 520 450 470 S640 420 760 470 L760 520 L140 520Z" fill="#3B82C4"/>
+   <path d="M140 490 C260 450 330 530 450 490 S640 450 760 490" fill="none" stroke="#9CD3FF" stroke-width="8" opacity=".7"/>
+   <path d="M450 60 C450 60 330 220 330 300 A120 120 0 0 0 570 300 C570 220 450 60 450 60Z" fill="#5BB0F0"/>
+   <path d="M400 290 A55 55 0 0 0 440 350" fill="none" stroke="${C.white}" stroke-width="14" stroke-linecap="round" opacity=".8"/>
+   <g transform="translate(700 170)"><circle r="56" fill="${C.y}"/></g>
+   <g transform="translate(190 250)"><path d="M0 -40 C0 -40 -28 0 -28 18 A28 28 0 0 0 28 18 C28 0 0 -40 0 -40Z" fill="#9CD3FF"/></g>`,
+ pohon:`${shadow(450,525,260,16)}
+   <rect x="420" y="300" width="60" height="220" rx="14" fill="#7A4A2A"/>
+   <path d="M420 420 L360 470 M480 400 L540 450" stroke="#7A4A2A" stroke-width="20" stroke-linecap="round"/>
+   <circle cx="450" cy="200" r="150" fill="${C.leaf}"/><circle cx="330" cy="260" r="100" fill="${C.leaf2}"/><circle cx="570" cy="260" r="100" fill="${C.leaf2}"/>
+   ${[[400,170],[500,220],[360,280],[560,300],[450,300],[520,140]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="16" fill="${C.red}"/>`).join('')}
+   <path d="M160 500 C260 470 330 530 420 505" fill="none" stroke="#5BB0F0" stroke-width="18" stroke-linecap="round"/>
+   <path d="M480 505 C580 480 660 530 750 500" fill="none" stroke="#5BB0F0" stroke-width="18" stroke-linecap="round"/>`,
+ 'papan-ci':`${shadow(450,525,240,16)}
+   <rect x="438" y="110" width="24" height="410" rx="8" fill="#9CA1AC"/>
+   ${[['Cimahi',150,-1],['Cibeunying',250,1],['Cianjur',350,-1]].map(([t,y,d])=>`<g transform="translate(450 ${y})"><path d="${d>0?'M-20 -38 L260 -38 L300 0 L260 38 L-20 38Z':'M20 -38 L-260 -38 L-300 0 L-260 38 L20 38Z'}" fill="${d>0?C.y:C.white}"/>
+     <text x="${d>0?120:-120}" y="14" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="40" fill="#0B1F3A">${t}</text></g>`).join('')}
+   <path d="M120 500 C240 470 330 530 450 500 S660 470 780 500" fill="none" stroke="#5BB0F0" stroke-width="16" stroke-linecap="round"/>`,
+ udang:`${shadow(450,520,280,16)}
+   <g transform="translate(450 300)">
+   <path d="M200 -40 C150 -150 -80 -170 -170 -60 C-220 0 -190 90 -120 120 L-60 60 C-110 40 -120 0 -90 -30 C-30 -90 120 -90 160 -10Z" fill="#F07A5A"/>
+   ${[0,1,2,3,4].map(i=>`<path d="M${150-i*60} ${-60-((i==1||i==2)?40:0)} q-10 50 -40 70" fill="none" stroke="#C9553A" stroke-width="8" stroke-linecap="round"/>`).join('')}
+   <path d="M-120 120 L-200 170 L-150 110 L-220 120Z" fill="#F07A5A"/>
+   <circle cx="150" cy="-60" r="14" fill="#0B1F3A"/><circle cx="155" cy="-65" r="4" fill="${C.white}"/>
+   <path d="M200 -50 Q300 -160 340 -60 M195 -40 Q320 -110 330 0" fill="none" stroke="#F07A5A" stroke-width="6" stroke-linecap="round"/>
+   ${[0,1,2,3].map(i=>`<line x1="${100-i*55}" y1="20" x2="${80-i*55}" y2="80" stroke="#C9553A" stroke-width="7" stroke-linecap="round"/>`).join('')}</g>
+   ${[[180,150],[720,420],[700,130]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="16" fill="none" stroke="#9CD3FF" stroke-width="6"/>`).join('')}`,
+ keraton:`${shadow(450,525,320,16)}
+   <rect x="160" y="300" width="580" height="220" fill="#C9553A"/>
+   ${[0,1,2,3,4,5,6,7,8,9,10,11].map(i=>`<rect x="${168+i*48}" y="${i%2?310:300}" width="34" height="${i%2?18:28}" fill="#B8352A"/>`).join('')}
+   ${[0,1,2,3,4].map(r=>[0,1,2,3,4,5,6,7,8,9,10].filter(c=>170+c*52+(r%2)*26+44<=736).map(c=>`<rect x="${170+c*52+(r%2)*26}" y="${340+r*34}" width="44" height="26" fill="#D96A4E" opacity=".55"/>`).join('')).join('')}
+   <path d="M370 520 L370 360 Q450 280 530 360 L530 520Z" fill="#0B1F3A"/>
+   <path d="M330 300 L450 170 L570 300Z" fill="#7A4A2A"/><path d="M370 210 L450 120 L530 210Z" fill="#5B3420"/>
+   <rect x="440" y="90" width="20" height="40" fill="${C.y}"/>
+   ${[[240,200],[660,200]].map(([x,y])=>`<g transform="translate(${x} ${y})"><circle r="44" fill="${C.white}"/><circle r="30" fill="#5BB0F0"/><circle r="12" fill="${C.y}"/></g>`).join('')}`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
 for(const [n,g] of Object.entries(S)){

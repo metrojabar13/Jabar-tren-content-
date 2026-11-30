@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30",
+  "slot": "18.30",
+  "pillar": "Kalender Senin: asal-usul nama \"Ci-\"",
+  "format": "reel",
+  "label": "Asal-usul Nama",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Kenapa nama daerah di Jabar banyak diawali Ci-?",
+      "highlight": ["Ci-"],
+      "sub": "Cimahi, Cibeunying, Cianjur…",
+      "illustration": "aset/ilustrasi/papan-ci.png",
+      "seconds": 3.5
+    },
+    {
+      "num": 1,
+      "title": "Ci- itu dari kata cai",
+      "body": "Dalam bahasa Sunda, cai artinya air, bisa juga berarti sungai.",
+      "illustration": "aset/ilustrasi/cai.png",
+      "seconds": 4.5
+    },
+    {
+      "num": 2,
+      "title": "Kampung dulu dekat sumber air",
+      "body": "Zaman dulu permukiman di Jawa Barat banyak dibangun dekat mata air dan sungai. Makanya air dipakai jadi penanda nama tempat.",
+      "illustration": "aset/ilustrasi/cai.png",
+      "seconds": 5.5
+    },
+    {
+      "num": 3,
+      "title": "Cimahi = cai mahi",
+      "body": "Mahi artinya cukup. Jadi Cimahi kira-kira berarti air yang cukup, karena daerahnya dulu kaya sumber air.",
+      "illustration": "aset/ilustrasi/cai.png",
+      "seconds": 5
+    },
+    {
+      "num": 4,
+      "title": "Cibeunying = air + pohon",
+      "body": "Beunying adalah pohon kerabat beringin yang tumbuh dekat sumber air. Sekarang pohonnya sudah jarang ditemukan di Bandung.",
+      "illustration": "aset/ilustrasi/pohon.png",
+      "seconds": 5.5
+    },
+    {
+      "kind": "cta",
+      "title": "Nama daerahmu diawali Ci- juga?",
+      "body": "Komen namanya, siapa tahu dibahas di Senin berikutnya!",
+      "illustration": "aset/ilustrasi/papan-ci.png",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "Kenapa nama daerah di Jawa Barat banyak diawali \"Ci-\"? 💧\n\n📌 \"Ci\" berasal dari kata Sunda \"cai\", artinya air atau sungai.\n📌 Zaman dulu, permukiman banyak dibangun dekat mata air dan sungai, jadi air dipakai sebagai penanda nama tempat.\n📌 Cimahi = cai mahi, \"air yang cukup\", karena wilayahnya dulu kaya sumber air.\n📌 Cibeunying = ci + beunying, nama pohon kerabat beringin yang tumbuh dekat sumber air (menurut buku Toponimi Kota Bandung).\n\nBarudak, nama daerahmu diawali Ci- juga? Komen namanya, siapa tahu dibahas Senin depan 👇\n\n#jabartren #lebihtahujabar #asalusul #bahasasunda #faktaunik",
+  "sources": [
+    "https://www.detik.com/edu/detikpedia/d-8025567/asal-usul-nama-daerah-di-jawa-barat-banyak-berawalan-ci",
+    "https://www.detik.com/jabar/budaya/d-8573612/asal-usul-nama-kota-cimahi",
+    "https://digilib.uinsgd.ac.id/103498/4/4_bab1.pdf",
+    "https://jabarprov.go.id/en/berita/begini-asal-usul-nama-cibeunying-di-kota-bandung-yang-belum-banyak-diketahui-16254",
+    "https://mojok.co/terminal/nama-tempat-di-bandung-diambil-dari-nama-tumbuhan/"
+  ],
+  "status": "draft"
+}
