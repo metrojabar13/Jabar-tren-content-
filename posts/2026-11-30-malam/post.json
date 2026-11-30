@@ -8,7 +8,9 @@
     {
       "kind": "hook",
       "title": "Kenapa nama daerah di Jabar banyak diawali Ci-?",
-      "highlight": ["Ci-"],
+      "highlight": [
+        "Ci-"
+      ],
       "sub": "Cimahi, Cibeunying, Cianjur…",
       "illustration": "aset/ilustrasi/papan-ci.png",
       "seconds": 3.5
@@ -57,5 +59,13 @@
     "https://jabarprov.go.id/en/berita/begini-asal-usul-nama-cibeunying-di-kota-bandung-yang-belum-banyak-diketahui-16254",
     "https://mojok.co/terminal/nama-tempat-di-bandung-diambil-dari-nama-tumbuhan/"
   ],
-  "status": "draft"
+  "status": "approved",
+  "voiceover_text": "Barudak! Pernah sadar nggak, kenapa nama daerah di Jawa Barat banyak banget yang diawali Ci? Ternyata, Ci itu dari kata Sunda cai, artinya air! Zaman dulu, kampung-kampung dibangun dekat mata air dan sungai. Makanya, air jadi penanda nama tempat. Tapi tunggu dulu! Coba lihat Cimahi. Asalnya dari cai mahi, artinya air yang cukup, karena daerahnya dulu kaya sumber air. Dan bukan cuma itu! Cibeunying, dari ci dan beunying, nama pohon kerabat beringin yang tumbuh dekat sumber air. Nama daerahmu diawali Ci juga? Komen di bawah, dan follow Jabar Tren!",
+  "voiceover": "voiceover.mp3",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "GUayVlRERCW3lAyesWtW",
+    "name": "Arirang - Playful and Energetic",
+    "model_id": "eleven_multilingual_v2"
+  }
 }
