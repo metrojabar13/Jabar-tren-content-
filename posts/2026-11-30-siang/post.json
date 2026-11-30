@@ -9,7 +9,9 @@
     {
       "kind": "hook",
       "title": "Bosan bawa kue? Ini 5 suvenir khas Bandung",
-      "highlight": ["5 suvenir khas Bandung"],
+      "highlight": [
+        "5 suvenir khas Bandung"
+      ],
       "sub": "Edisi kerajinan & suvenir",
       "illustration": "aset/ilustrasi/tas-oleh.png"
     },
@@ -65,5 +67,6 @@
     "https://mojok.co/liputan/gang-tamim/",
     "https://www.detik.com/jabar/wisata/d-6821067/30-oleh-oleh-khas-bandung-mulai-dari-makanan-hingga-kerajinan-tangan"
   ],
-  "status": "draft"
+  "status": "hold",
+  "catatan": "Ditahan pengguna 30 Nov; bisa dipakai di hari lain (cek ulang hari/teks sebelum tayang)."
 }
