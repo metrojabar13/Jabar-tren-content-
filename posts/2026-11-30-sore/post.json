@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "slot": "15.30",
+  "pillar": "Kuliner, wisata & Barudak",
+  "format": "carousel",
+  "label": "Ngopi Sore",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "3 kedai kopi di Dago buat Senin sore",
+      "highlight": [
+        "Senin sore"
+      ],
+      "sub": "Ada yang cangkirnya bisa dimakan",
+      "illustration": "aset/ilustrasi/kopi.png"
+    },
+    {
+      "num": 1,
+      "title": "Kyomi Space",
+      "body": "Jl. Ir. H. Juanda No. 130, masuk lewat gang kecil. Kedai bernuansa Jepang yang hangat kayak rumah nenek. Uniknya, ada kopi yang disajikan di cangkir yang bisa dimakan.",
+      "illustration": "aset/ilustrasi/kopi.png"
+    },
+    {
+      "num": 2,
+      "title": "Kopi Warga",
+      "body": "Jl. Ir. H. Juanda No. 48. Tagline-nya 'Dari Warga untuk Warga', biji kopinya dari kebun sendiri dan petani mitra. Suasananya santai, cocok buat ngobrol lama.",
+      "illustration": "aset/ilustrasi/biji-kopi.png"
+    },
+    {
+      "num": 3,
+      "title": "Kopi Cantel",
+      "body": "Bagian dari Sama-Sama Collective di ujung Jl. Progo, nggak jauh dari Dago bawah. Andalannya kopi susu gula aren yang creamy.",
+      "illustration": "aset/ilustrasi/es-kopi.png"
+    },
+    {
+      "kind": "cta",
+      "title": "Senin sore ini ngopi di mana?",
+      "body": "Komen kedai andalanmu, siapa tahu masuk rekomendasi berikutnya.",
+      "illustration": "aset/ilustrasi/kopi.png"
+    }
+  ],
+  "caption": "Senin sore, saatnya ngopi santai ☕ Ini 3 kedai kopi di kawasan Dago:\n\n1️⃣ Kyomi Space (Jl. Ir. H. Juanda 130, masuk gang): nuansa Jepang yang hangat, dan ada kopi dengan cangkir yang bisa dimakan 🍪\n2️⃣ Kopi Warga (Jl. Ir. H. Juanda 48): 'Dari Warga untuk Warga', biji kopi dari kebun sendiri & petani mitra.\n3️⃣ Kopi Cantel (Sama-Sama Collective, ujung Jl. Progo): kopi susu gula aren yang creamy.\n\nMenu & jam buka bisa berubah, cek Instagram/Google Maps masing-masing dulu ya.\n\nBarudak, Senin sore ini ngopi di mana? Komen 👇\n\n#jabartren #lebihtahujabar #ngopibandung #kafebandung #dago",
+  "sources": [
+    "https://wanderlog.com/place/details/4367111/kyomi-space",
+    "https://whatsnewindonesia.com/ultimate-guide/bandung/food-and-drink/recommended-coffee-shops-dago",
+    "https://whatsnewindonesia.com/bandung/best-hidden-cafes-bandung",
+    "https://binus.ac.id/bandung/creativepreneurship/2024/05/08/kopi-sebagai-seni-menemukan-inspirasi-dari-gaya-hidup-cafe-kopi-warga/",
+    "https://wanderlog.com/place/details/1507260/kopi-cantel",
+    "https://www.detik.com/jabar/kuliner/d-8134301/9-es-kopi-susu-creamy-enak-di-bandung-wajib-dicoba"
+  ],
+  "status": "draft"
+}
