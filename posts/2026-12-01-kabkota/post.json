@@ -71,12 +71,15 @@
     "https://timesindonesia.co.id/wisata/145019/amerika-punya-grand-canyon-indonesia-punya-green-canyon",
     "https://www.goodnewsfromindonesia.id/2026/08/20/cagar-alam-pananjung-pangandaran-habitat-rafflesia-patma-di-pesisir-selatan-jawa-barat"
   ],
-  "status": "approved",
+  "status": "posted",
   "voiceover": "voiceover.mp3",
   "voice": {
     "provider": "ElevenLabs",
     "voice_id": "fbWrPiTR3TJJxRSdqryZ",
     "name": "Vidi - Energetic Indonesian",
     "model_id": "eleven_multilingual_v2"
-  }
+  },
+  "media_id": "18128415670941702",
+  "permalink": "https://www.instagram.com/reel/DgaE6GEhm3F/",
+  "posted_at": "2026-12-01T20:22+0700"
 }
