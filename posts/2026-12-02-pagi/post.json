@@ -199,6 +199,8 @@
     "name": "Siti - Ad Narrator"
   },
   "source": "BMKG api.bmkg.go.id",
-  "status": "draft",
-  "voiceover": "voiceover.wav"
+  "status": "posted",
+  "voiceover": "voiceover.wav",
+  "media_id": "18123262376320671",
+  "posted_at": "2026-12-02T06:46+0700"
 }
