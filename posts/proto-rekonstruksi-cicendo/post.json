@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-01",
+  "slot": "prototipe",
+  "pillar": "Format baru: rekonstruksi kasus (neon wireframe)",
+  "format": "reel",
+  "label": "Rekonstruksi Kasus",
+  "generator": "generator/rekonstruksi.py",
+  "voiceover": "voiceover.mp3",
+  "voice": {"provider": "ElevenLabs", "voice_id": "fbWrPiTR3TJJxRSdqryZ", "name": "Vidi - Energetic Indonesian", "model_id": "eleven_multilingual_v2"},
+  "caption": "Rekonstruksi kasus pengeroyokan remaja di Cicendo, Bandung. 🕯️\n\nSenin malam (23/11) delapan remaja berkumpul, minum miras dan memakai tembakau sintetis. Dini hari Selasa (24/11) cekcok soal utang urunan berujung pengeroyokan. Korban sempat lari ke bengkel tambal ban, tapi dikejar dan dianiaya lagi hingga meninggal. Senin (30/11) tiga pelaku ditangkap, lima lainnya masih diburu.\n\nCekcok kecil, berakhir petaka. Menurut kamu, apa yang harus berubah? Komen 👇\n\nIlustrasi rekonstruksi berdasarkan keterangan polisi. Identitas korban dan pelaku tidak ditampilkan karena masih di bawah umur.\nSumber: Polrestabes Bandung via detikcom, Liputan6, Republika, JPNN.\n\n#jabartren #lebihtahujabar #kabarbandung #cicendo #stopkekerasan",
+  "sources": [
+    "https://news.detik.com/berita/d-8777575/3-pengeroyok-remaja-hingga-tewas-di-bandung-ditangkap-5-orang-masih-diburu",
+    "https://www.liputan6.com/regional/read/8345924/3-pengeroyok-remaja-di-cicendo-bandung-ditangkap-ini-motifnya",
+    "https://rejabar.republika.co.id/berita/tp9fgt349/remaja-17-tahun-tewas-dikeroyok-di-bandung-pelaku-sempat-ajak-minum-minuman-keras",
+    "https://jpnn.com/news/tragedi-cicendo-8-orang-bermabuk-mabukan-cekcok-1-mati",
+    "https://daerah.sindonews.com/read/1778261/174/kronologi-pengeroyokan-remaja-di-cicendo-bandung-hingga-tewas-5-pelaku-masih-buron-1796094755"
+  ],
+  "status": "draft"
+}
