@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "slot": "11.30",
+  "pillar": "Oleh-oleh Bandung (wisatawan)",
+  "tema": "tahan lama buat dibawa jauh",
+  "format": "carousel",
+  "label": "Oleh-oleh Bandung",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Rumahmu jauh? Bawa 5 oleh-oleh awet ini",
+      "highlight": ["5 oleh-oleh awet"],
+      "sub": "Edisi tahan lama buat perjalanan jauh",
+      "illustration": "aset/ilustrasi/tas-oleh.png"
+    },
+    {
+      "num": 1,
+      "title": "Kopi bubuk Kopi Aroma",
+      "body": "Pabrik kopi legendaris sejak 1930 di Jl. Banceuy No. 51. Tidak punya cabang, jadi belinya harus langsung ke tokonya.",
+      "illustration": "aset/ilustrasi/biji-kopi.png"
+    },
+    {
+      "num": 2,
+      "title": "Keripik pedas Maicih",
+      "body": "Lahir di Bandung tahun 2010 dan memulai tren keripik super pedas. Kemasannya rapat, gampang masuk koper.",
+      "illustration": "aset/ilustrasi/keripik.png"
+    },
+    {
+      "num": 3,
+      "title": "Batagor frozen Batagor Riri",
+      "body": "Batagor tenggiri sejak 1985 di Jl. Burangrang No. 41. Ada versi frozen yang dikemas vakum buat dibawa pulang.",
+      "illustration": "aset/ilustrasi/batagor.png"
+    },
+    {
+      "num": 4,
+      "title": "Pie Toko Kue Liza",
+      "body": "Pie-nya disebut bisa bertahan sampai dua minggu. Outlet oleh-olehnya ada di Paskal Hyper Square.",
+      "illustration": "aset/ilustrasi/pie.png"
+    },
+    {
+      "num": 5,
+      "title": "Kerupuk seblak kering",
+      "body": "Versi kering seblak, jauh lebih awet daripada seblak basah. Gampang dicari di toko camilan dan pusat oleh-oleh.",
+      "illustration": "aset/ilustrasi/seblak.png"
+    },
+    {
+      "kind": "cta",
+      "title": "Oleh-oleh awet favoritmu apa?",
+      "body": "Komen di bawah, dan save buat daftar belanja sebelum pulang!",
+      "illustration": "aset/ilustrasi/tas-oleh.png"
+    }
+  ],
+  "caption": "Rumahmu jauh dari Bandung? Bawa oleh-oleh yang awet di perjalanan 🧳 Ini 5 pilihannya:\n\n1️⃣ Kopi bubuk Kopi Aroma: pabrik kopi legendaris sejak 1930 di Jl. Banceuy No. 51, tanpa cabang.\n2️⃣ Keripik pedas Maicih: lahir di Bandung tahun 2010, kemasannya rapat.\n3️⃣ Batagor frozen Batagor Riri: batagor tenggiri sejak 1985 di Jl. Burangrang No. 41, dikemas vakum.\n4️⃣ Pie Toko Kue Liza: disebut tahan sampai dua minggu, outlet oleh-olehnya di Paskal Hyper Square.\n5️⃣ Kerupuk seblak kering: lebih awet dari seblak basah, banyak di toko camilan.\n\nTips: cek tanggal kedaluwarsa di kemasan, dan simpan batagor frozen di cooler bag. Jam buka tiap toko beda-beda, cek Google Maps dulu ya.\n\nBarudak, oleh-oleh awet favoritmu apa? Komen 👇\nSave buat daftar belanja sebelum pulang!\n\n#jabartren #lebihtahujabar #oleholehbandung #kulinerbandung #liburanbandung",
+  "sources": [
+    "https://www.liputan6.com/citizen6/read/774564/pabrik-kopi-di-bandung-ini-berdiri-sejak-1930",
+    "https://www.goodnewsfromindonesia.id/2025/04/25/kopi-aroma-kopi-legendaris-yang-memikat-hati-kota-priangan-sejak-1930",
+    "https://www.detik.com/jabar/kuliner/d-6089761/5-kopi-legendaris-di-kota-bandung",
+    "https://www.detik.com/jabar/kuliner/d-6624504/si-pedas-yang-melegenda-dari-bandung",
+    "https://goodindonesianfood.com/story/en/food-of-the-month-keripik-pedas-maicih",
+    "https://www.detik.com/jabar/kuliner/d-6062969/ini-rekomendasi-5-pusat-oleh-oleh-di-bandung-surganya-kuliner",
+    "https://www.cnnindonesia.com/gaya-hidup/20210729202401-267-674028/oleh-oleh-khas-bandung-yang-tetap-eksis-di-masa-pandemi",
+    "https://www.haibunda.com/moms-life/20251127092732-76-381014/20-oleh-oleh-khas-bandung-yang-banyak-diburu-wisatawan",
+    "https://id.my-best.com/117497"
+  ],
+  "status": "draft"
+}

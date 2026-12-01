@@ -271,6 +271,27 @@ const S={
    <path d="M330 300 L450 170 L570 300Z" fill="#7A4A2A"/><path d="M370 210 L450 120 L530 210Z" fill="#5B3420"/>
    <rect x="440" y="90" width="20" height="40" fill="${C.y}"/>
    ${[[240,200],[660,200]].map(([x,y])=>`<g transform="translate(${x} ${y})"><circle r="44" fill="${C.white}"/><circle r="30" fill="#5BB0F0"/><circle r="12" fill="${C.y}"/></g>`).join('')}`,
+
+ keripik:`${shadow(450,525,260,16)}
+   <path d="M290 110 L610 110 L640 510 L260 510Z" fill="${C.red}"/><rect x="280" y="96" width="340" height="34" rx="6" fill="${C.red2}"/>
+   ${[0,1,2,3,4,5,6,7].map(i=>`<rect x="${290+i*42}" y="100" width="18" height="26" fill="#8C2A20"/>`).join('')}
+   <rect x="320" y="200" width="260" height="110" rx="20" fill="${C.y}"/><text x="450" y="272" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="58" fill="#0B1F3A">PEDAS</text>
+   ${[[360,400],[450,380],[540,410],[400,450],[500,455]].map(([x,y],i)=>`<ellipse cx="${x}" cy="${y}" rx="44" ry="26" transform="rotate(${i*25-30} ${x} ${y})" fill="#F3C66B" stroke="#E2483A" stroke-width="6"/>`).join('')}
+   <g transform="translate(720 200) rotate(25)"><path d="M0 -70 C40 -60 40 60 0 80 C-30 60 -30 -40 0 -70Z" fill="${C.red}"/><rect x="-8" y="-100" width="16" height="36" rx="6" fill="${C.leaf}"/></g>`,
+ batagor:`${plate(450,430,300)}
+   ${[[350,380],[460,360],[560,390],[410,420],[520,425]].map(([x,y])=>`<g transform="translate(${x} ${y})"><rect x="-55" y="-40" width="110" height="80" rx="18" fill="#C9862F"/><rect x="-45" y="-30" width="90" height="30" rx="12" fill="#E3A94E"/></g>`).join('')}
+   <path d="M300 440 Q450 380 600 440" fill="none" stroke="#7A3E1A" stroke-width="18" stroke-linecap="round" opacity=".85"/>
+   <g transform="translate(730 170)"><rect x="-90" y="-80" width="180" height="160" rx="18" fill="#9CD3FF" opacity=".85"/><rect x="-70" y="-60" width="140" height="120" rx="12" fill="#C9862F"/><text y="14" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="34" fill="${C.white}">FROZEN</text></g>`,
+ pie:`${plate(450,440,280)}
+   <ellipse cx="450" cy="400" rx="220" ry="70" fill="#C9762B"/><ellipse cx="450" cy="380" rx="200" ry="58" fill="#E3A94E"/>
+   ${[-120,-60,0,60,120].map(d=>`<line x1="${450+d}" y1="330" x2="${450+d}" y2="430" stroke="#C9762B" stroke-width="12"/>`).join('')}
+   ${[-30,0,30].map(d=>`<line x1="270" y1="${380+d}" x2="630" y2="${380+d}" stroke="#C9762B" stroke-width="12"/>`).join('')}
+   <g transform="translate(720 170)"><rect x="-60" y="-70" width="120" height="140" rx="14" fill="${C.white}"/>${[0,1,2,3,4,5,6].map(i=>`<rect x="-40" y="${-40+i*15}" width="${i==0?80:60}" height="6" fill="${i==0?C.red:C.shade}"/>`).join('')}<text y="-48" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="22" fill="#0B1F3A">14 hari</text></g>`,
+ seblak:`${shadow(450,525,260,16)}
+   <path d="M300 130 L600 130 L620 510 L280 510Z" fill="${C.y}"/><rect x="290" y="116" width="320" height="30" rx="6" fill="${C.y2}"/>
+   <rect x="320" y="200" width="260" height="90" rx="18" fill="${C.red}"/><text x="450" y="262" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="50" fill="${C.white}">SEBLAK</text>
+   ${[[350,370],[430,360],[520,380],[380,430],[470,440],[550,440]].map(([x,y],i)=>`<path d="M${x-40} ${y} q20 -30 40 0 t40 0" fill="none" stroke="#F07A5A" stroke-width="18" stroke-linecap="round" transform="rotate(${i*30} ${x} ${y})"/>`).join('')}
+   <g transform="translate(730 260) rotate(-20)"><path d="M0 -70 C40 -60 40 60 0 80 C-30 60 -30 -40 0 -70Z" fill="${C.red}"/><rect x="-8" y="-100" width="16" height="36" rx="6" fill="${C.leaf}"/></g>`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
 for(const [n,g] of Object.entries(S)){
