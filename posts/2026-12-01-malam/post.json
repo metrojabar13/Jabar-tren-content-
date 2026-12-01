@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-01",
+  "slot": "18.30",
+  "pillar": "Kalender Selasa: kabar Jabar penjelas",
+  "format": "carousel",
+  "label": "Kabar Jabar",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Remaja 17 tahun tewas dikeroyok teman sendiri di Cicendo",
+      "highlight": ["teman sendiri"],
+      "sub": "Apa yang terjadi, dan apa pelajarannya buat kita",
+      "photo": "aset/foto/cicendo/lokasi-bengkel.jpg",
+      "photo_note": "Foto: Istimewa"
+    },
+    {
+      "num": 1,
+      "title": "Berawal dari kumpul malam",
+      "body": "Senin malam (23/11), delapan remaja termasuk korban berkumpul di Kecamatan Cicendo. Menurut polisi, mereka minum minuman keras dan memakai tembakau sintetis.",
+      "photo": "aset/foto/cicendo/lokasi-bengkel.jpg",
+      "photo_note": "Foto: Istimewa"
+    },
+    {
+      "num": 2,
+      "title": "Cekcok berujung pengeroyokan",
+      "body": "Dini hari Selasa (24/11), korban dipukul dan ditendang. Ia sempat lari ke sebuah bengkel tambal ban, tapi dikejar dan dianiaya lagi hingga akhirnya meninggal.",
+      "photo": "aset/foto/cicendo/pintu-garis-polisi.jpg",
+      "photo_note": "Foto: Istimewa"
+    },
+    {
+      "num": 3,
+      "title": "Pemicunya diduga utang",
+      "body": "Polisi menyebut perselisihan dipicu utang urunan tembakau sintetis. Korban dan para pelaku saling kenal dan berteman. Polisi menegaskan ini bukan kasus bullying.",
+      "photo": "aset/foto/cicendo/pintu-garis-polisi.jpg",
+      "photo_note": "Foto: Istimewa"
+    },
+    {
+      "num": 4,
+      "title": "3 ditangkap, 5 masih diburu",
+      "body": "Senin (30/11) malam, tim gabungan Polda Jabar dan Polrestabes Bandung menangkap 3 terduga pelaku berusia 16–17 tahun. Mereka dijerat UU Perlindungan Anak.",
+      "photo": "aset/foto/cicendo/konferensi-pers.jpg",
+      "photo_note": "Foto: Istimewa"
+    },
+    {
+      "num": 5,
+      "title": "Apa artinya buat kita?",
+      "body": "Miras dan tembakau sintetis bisa mengubah cekcok kecil jadi petaka. Kenali pergaulan anak, adik, dan teman kita sebelum terlambat."
+    },
+    {
+      "kind": "cta",
+      "title": "Lihat kekerasan? Jangan diam.",
+      "body": "Hubungi polisi di nomor 110. Turut berduka untuk keluarga korban.",
+      "source": "Polrestabes Bandung via detik, Liputan6, Republika"
+    }
+  ],
+  "caption": "Remaja 17 tahun asal Cilacap tewas dikeroyok teman-temannya sendiri di Cicendo, Kota Bandung. 🕯️\n\n📌 Senin malam (23/11), delapan remaja termasuk korban berkumpul. Menurut polisi, mereka minum minuman keras dan memakai tembakau sintetis.\n📌 Dini hari Selasa (24/11), korban dipukul dan ditendang. Ia sempat lari ke sebuah bengkel tambal ban, tapi dikejar dan dianiaya lagi hingga meninggal.\n📌 Polisi menyebut pemicunya utang urunan tembakau sintetis. Korban dan pelaku saling kenal, dan polisi menegaskan ini bukan kasus bullying.\n📌 Senin (30/11) malam, tim gabungan Polda Jabar dan Polrestabes Bandung menangkap 3 terduga pelaku (16–17 tahun). Lima lainnya masih diburu. Para tersangka dijerat UU Perlindungan Anak.\n\nApa pelajarannya? Miras dan tembakau sintetis bisa mengubah cekcok kecil jadi petaka. Kenali pergaulan anak, adik, dan teman kita.\n\nLihat kekerasan? Jangan diam, hubungi polisi di 110.\nTurut berduka untuk keluarga korban. 🤍\n\nIdentitas korban dan pelaku sengaja tidak kami tampilkan karena masih di bawah umur.\nSumber: Polrestabes Bandung via detikcom, Liputan6, Republika, JPNN.\n\n#jabartren #lebihtahujabar #kabarbandung #cicendo #stopkekerasan",
+  "sources": [
+    "https://news.detik.com/berita/d-8777575/3-pengeroyok-remaja-hingga-tewas-di-bandung-ditangkap-5-orang-masih-diburu",
+    "https://www.liputan6.com/regional/read/8345924/3-pengeroyok-remaja-di-cicendo-bandung-ditangkap-ini-motifnya",
+    "https://rejabar.republika.co.id/berita/tp9fgt349/remaja-17-tahun-tewas-dikeroyok-di-bandung-pelaku-sempat-ajak-minum-minuman-keras",
+    "https://jpnn.com/news/tragedi-cicendo-8-orang-bermabuk-mabukan-cekcok-1-mati",
+    "https://www.inilahkoran.id/polisi-tangkap-3-remaja-pelaku-pengeroyokan-di-cicendo-tegaskan-bukan-kasus-bullying",
+    "https://daerah.sindonews.com/read/1778261/174/kronologi-pengeroyokan-remaja-di-cicendo-bandung-hingga-tewas-5-pelaku-masih-buron-1796094755",
+    "https://www.inews.id/regional/jabar/viral-remaja-asal-cilacap-dikeroyok-hingga-tewas-di-bengkel-bandung-terekam-cctv"
+  ],
+  "catatan": "Foto dari pengguna (1, 2, 5). Foto CCTV dan foto tersangka sengaja tidak dipakai (anak di bawah umur). Kredit foto perlu dikonfirmasi pengguna.",
+  "status": "draft"
+}
