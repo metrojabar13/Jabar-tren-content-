@@ -292,6 +292,22 @@ const S={
    <rect x="320" y="200" width="260" height="90" rx="18" fill="${C.red}"/><text x="450" y="262" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="50" fill="${C.white}">SEBLAK</text>
    ${[[350,370],[430,360],[520,380],[380,430],[470,440],[550,440]].map(([x,y],i)=>`<path d="M${x-40} ${y} q20 -30 40 0 t40 0" fill="none" stroke="#F07A5A" stroke-width="18" stroke-linecap="round" transform="rotate(${i*30} ${x} ${y})"/>`).join('')}
    <g transform="translate(730 260) rotate(-20)"><path d="M0 -70 C40 -60 40 60 0 80 C-30 60 -30 -40 0 -70Z" fill="${C.red}"/><rect x="-8" y="-100" width="16" height="36" rx="6" fill="${C.leaf}"/></g>`,
+
+ hotel:`<g transform="translate(450 0)">${shadow(0,520,300,18)}
+   <rect x="-150" y="90" width="300" height="420" rx="12" fill="${C.white}"/>
+   <rect x="-170" y="70" width="340" height="40" rx="10" fill="${C.y}"/>
+   <text y="100" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="30" fill="#0B1F3A">HOTEL</text>
+   ${[0,1,2,3,4,5].map(r=>[0,1,2,3].map(c=>`<rect x="${-120+c*64}" y="${135+r*56}" width="44" height="36" rx="6" fill="${(r*4+c)%5==2?C.y:'#9FB3CF'}"/>`).join('')).join('')}
+   <rect x="-40" y="440" width="80" height="70" rx="8" fill="#0B1F3A"/>
+   <g transform="translate(250 360)"><rect x="-70" y="-10" width="140" height="80" rx="16" fill="${C.red}"/><rect x="-50" y="-30" width="100" height="24" rx="10" fill="${C.red2}"/><rect x="-60" y="70" width="10" height="20" fill="#5B3420"/><rect x="50" y="70" width="10" height="20" fill="#5B3420"/></g>
+   <g transform="translate(-260 200)"><circle r="60" fill="${C.y}"/><text y="18" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="54" fill="#0B1F3A">Rp</text></g></g>`,
+ kasur:`${shadow(450,520,300,16)}
+   <rect x="160" y="300" width="580" height="140" rx="24" fill="${C.white}"/>
+   <rect x="160" y="200" width="60" height="300" rx="14" fill="#7A4A2A"/><rect x="680" y="280" width="60" height="220" rx="14" fill="#7A4A2A"/>
+   <rect x="240" y="250" width="160" height="70" rx="30" fill="${C.shade}"/>
+   <path d="M380 300 L740 300 L740 440 L380 440Z" fill="#33557F"/><path d="M380 300 L740 300 L740 330 L380 330Z" fill="#4C6E9A"/>
+   <g transform="translate(700 150)"><circle r="56" fill="${C.y}"/><circle cx="24" cy="-14" r="48" fill="#0B1F3A"/></g>
+   ${[[260,120],[340,170],[560,110]].map(([x,y])=>`<text x="${x}" y="${y}" font-family="Inter Display" font-weight="900" font-size="44" fill="${C.white}" opacity=".7">z</text>`).join('')}`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
 for(const [n,g] of Object.entries(S)){

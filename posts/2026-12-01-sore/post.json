@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-01",
+  "slot": "15.30",
+  "pillar": "Rekomendasi wisatawan: hotel hemat",
+  "format": "carousel",
+  "label": "Hotel Hemat Bandung",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Liburan ke Bandung? 5 hotel hemat ini lokasinya strategis",
+      "highlight": ["5 hotel hemat"],
+      "sub": "Dekat pusat kota, mal, dan wisata",
+      "illustration": "aset/ilustrasi/hotel.png"
+    },
+    {
+      "num": 1,
+      "title": "ibis budget Bandung Asia Afrika",
+      "body": "Jl. Asia Afrika No. 128. Sekitar 6 menit jalan kaki ke Gedung Merdeka dan Museum Konferensi Asia Afrika.",
+      "illustration": "aset/ilustrasi/hotel.png"
+    },
+    {
+      "num": 2,
+      "title": "Golden Flower by KAGUM Hotels",
+      "body": "Di kawasan Asia Afrika, sekitar 5 menit jalan kaki ke Museum KAA dan Pasar Baru. Pas buat yang mau belanja.",
+      "illustration": "aset/ilustrasi/kasur.png"
+    },
+    {
+      "num": 3,
+      "title": "POP! Hotel Festival Citylink",
+      "body": "Persis di sebelah mal Festival Citylink. Tinggal jalan kaki buat cari makan dan belanja.",
+      "illustration": "aset/ilustrasi/hotel.png"
+    },
+    {
+      "num": 4,
+      "title": "Zest Sukajadi Bandung",
+      "body": "Jl. Sukajadi No. 16, sekitar 750 meter ke Paris Van Java Mall. Dekat juga ke Jalan Cihampelas.",
+      "illustration": "aset/ilustrasi/kasur.png"
+    },
+    {
+      "num": 5,
+      "title": "Amaris Hotel Cihampelas",
+      "body": "Jl. Cihampelas No. 171, di jalur belanja jeans dan kuliner Cihampelas. Cocok buat yang mau jalan-jalan kaki.",
+      "illustration": "aset/ilustrasi/hotel.png"
+    },
+    {
+      "kind": "cta",
+      "title": "Kamu biasa nginep di mana kalau ke Bandung?",
+      "body": "Komen rekomendasimu, dan save buat rencana liburan berikutnya!",
+      "illustration": "aset/ilustrasi/kasur.png"
+    }
+  ],
+  "caption": "Liburan ke Bandung tapi mau hemat? 🏨 Ini 5 hotel kelas hemat yang lokasinya strategis:\n\n1️⃣ ibis budget Bandung Asia Afrika (Jl. Asia Afrika No. 128): ±6 menit jalan kaki ke Gedung Merdeka.\n2️⃣ Golden Flower by KAGUM Hotels: ±5 menit jalan kaki ke Museum KAA dan Pasar Baru.\n3️⃣ POP! Hotel Festival Citylink: persis di sebelah mal Festival Citylink.\n4️⃣ Zest Sukajadi Bandung (Jl. Sukajadi No. 16): ±750 m ke Paris Van Java Mall.\n5️⃣ Amaris Hotel Cihampelas (Jl. Cihampelas No. 171): di jalur belanja & kuliner Cihampelas.\n\nTips: harga kamar berubah tergantung tanggal, akhir pekan biasanya lebih mahal. Bandingkan dulu di aplikasi pemesanan sebelum booking.\n\nBarudak, kamu biasa nginep di mana kalau ke Bandung? Komen 👇\nSave buat rencana liburan berikutnya!\n\n#jabartren #lebihtahujabar #hotelbandung #liburanbandung #wisatabandung",
+  "sources": [
+    "https://all.accor.com/hotel/9185/index.en.shtml",
+    "https://www.booking.com/hotel/id/ibis-budget-bandung-asia-afrika.en-gb.html",
+    "https://www.tiket.com/en-us/hotel/indonesia/area/asia-afrika-203001552029122596",
+    "https://www.discoverasr.com/en/pop-hotels/indonesia/pop-hotel-festival-citylink-bandung",
+    "https://swiss-belhotel.com/en-gb/zest-hotel-bandung/experiences/paris-van-java",
+    "https://hotels.com/ho558391/zest-hotel-sukajadi-bandung-bandung-indonesia",
+    "https://www.successfulmeetings.com/Meeting-Event-Venues/Bandung-Indonesia/Convention-Hotel/Amaris-Hotel-Cihampelas-p9634754",
+    "https://www.agoda.com/amaris-hotel-cihampelas-bandung/hotel/bandung-id.html"
+  ],
+  "catatan": "Bukan konten berbayar. Harga sengaja tidak dicantumkan karena berubah per tanggal.",
+  "status": "draft"
+}
