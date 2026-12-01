@@ -9,7 +9,9 @@
     {
       "kind": "hook",
       "title": "Rumahmu jauh? Bawa 5 oleh-oleh awet ini",
-      "highlight": ["5 oleh-oleh awet"],
+      "highlight": [
+        "5 oleh-oleh awet"
+      ],
       "sub": "Edisi tahan lama buat perjalanan jauh",
       "illustration": "aset/ilustrasi/tas-oleh.png"
     },
@@ -62,5 +64,6 @@
     "https://www.haibunda.com/moms-life/20251127092732-76-381014/20-oleh-oleh-khas-bandung-yang-banyak-diburu-wisatawan",
     "https://id.my-best.com/117497"
   ],
-  "status": "draft"
+  "status": "skipped",
+  "catatan": "Dilewati atas permintaan pengguna 1 Des."
 }

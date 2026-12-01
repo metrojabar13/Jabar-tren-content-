@@ -199,6 +199,7 @@
     "name": "Siti - Ad Narrator"
   },
   "source": "BMKG api.bmkg.go.id",
-  "status": "draft",
-  "voiceover": "voiceover.wav"
+  "status": "skipped",
+  "voiceover": "voiceover.wav",
+  "catatan": "Dilewati atas permintaan pengguna 1 Des."
 }
