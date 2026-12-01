@@ -308,6 +308,44 @@ const S={
    <path d="M380 300 L740 300 L740 440 L380 440Z" fill="#33557F"/><path d="M380 300 L740 300 L740 330 L380 330Z" fill="#4C6E9A"/>
    <g transform="translate(700 150)"><circle r="56" fill="${C.y}"/><circle cx="24" cy="-14" r="48" fill="#0B1F3A"/></g>
    ${[[260,120],[340,170],[560,110]].map(([x,y])=>`<text x="${x}" y="${y}" font-family="Inter Display" font-weight="900" font-size="44" fill="${C.white}" opacity=".7">z</text>`).join('')}`,
+
+ pantai:`${shadow(450,525,320,14)}
+   <path d="M60 330 C200 300 320 360 460 330 S720 300 840 330 L840 520 L60 520Z" fill="#3B82C4"/>
+   <path d="M60 380 C200 350 320 410 460 380 S720 350 840 380" fill="none" stroke="#9CD3FF" stroke-width="8" opacity=".7"/>
+   <path d="M60 440 C200 410 320 470 460 440 S720 410 840 440" fill="none" stroke="#9CD3FF" stroke-width="6" opacity=".5"/>
+   <path d="M560 330 C600 230 700 200 780 230 C820 250 830 300 840 330Z" fill="${C.leaf2}"/>
+   ${[[610,250],[660,220],[720,215],[770,235]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="38" fill="${C.leaf}"/>`).join('')}
+   <path d="M60 500 L380 500 C340 470 260 455 60 470Z" fill="#E9D3B5"/>
+   <g transform="translate(200 150)"><circle r="62" fill="${C.y}"/></g>
+   <g transform="translate(150 480)"><rect x="-3" y="-120" width="8" height="120" fill="#7A4A2A" transform="rotate(8)"/>${[0,60,120,180,240,300].map(a=>`<path d="M14 -122 q40 -10 60 20" fill="none" stroke="${C.leaf}" stroke-width="10" stroke-linecap="round" transform="rotate(${a} 14 -122)"/>`).join('')}</g>`,
+ ngarai:`${shadow(450,525,320,14)}
+   <path d="M80 520 L80 120 C160 140 200 220 260 300 L330 520Z" fill="${C.leaf2}"/>
+   <path d="M820 520 L820 110 C740 140 700 220 640 300 L570 520Z" fill="${C.leaf2}"/>
+   <path d="M80 120 C160 140 200 220 260 300" fill="none" stroke="${C.leaf}" stroke-width="18"/>
+   <path d="M820 110 C740 140 700 220 640 300" fill="none" stroke="${C.leaf}" stroke-width="18"/>
+   <path d="M330 520 L420 300 L480 300 L570 520Z" fill="#2FB5A0"/>
+   <path d="M400 470 q50 -20 100 0" fill="none" stroke="#9CF0E0" stroke-width="6" opacity=".8"/>
+   <path d="M240 210 C340 170 560 170 660 210 L660 240 C560 205 340 205 240 240Z" fill="#B8865A"/>
+   <g transform="translate(450 455)"><rect x="-26" y="-46" width="14" height="30" rx="6" fill="${C.red}"/><rect x="14" y="-46" width="14" height="30" rx="6" fill="${C.red}"/><circle cx="-19" cy="-56" r="11" fill="#E8B07A"/><circle cx="21" cy="-56" r="11" fill="#E8B07A"/><path d="M-70 -18 L70 -18 L52 6 L-52 6Z" fill="${C.y}"/></g>`,
+ rusa:`${shadow(450,525,240,14)}
+   <path d="M60 520 L840 520 L840 470 C700 450 200 450 60 470Z" fill="${C.leaf}"/>
+   <g transform="translate(430 300)">
+   <ellipse cx="0" cy="40" rx="130" ry="60" fill="#B8752F"/>
+   <rect x="-100" y="70" width="18" height="140" rx="8" fill="#9E5419"/><rect x="-60" y="70" width="18" height="140" rx="8" fill="#9E5419"/>
+   <rect x="60" y="70" width="18" height="140" rx="8" fill="#9E5419"/><rect x="95" y="70" width="18" height="140" rx="8" fill="#9E5419"/>
+   <path d="M90 10 L150 -90 L190 -80 L140 30Z" fill="#B8752F"/>
+   <ellipse cx="185" cy="-90" rx="48" ry="30" fill="#B8752F"/><circle cx="200" cy="-96" r="7" fill="#0B1F3A"/>
+   <path d="M160 -112 L140 -190 M150 -150 L115 -170 M175 -115 L200 -195 M190 -155 L225 -170" stroke="#5B3420" stroke-width="10" stroke-linecap="round"/>
+   ${[[-60,20],[-20,50],[20,10],[60,40]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="9" fill="${C.white}" opacity=".7"/>`).join('')}</g>
+   ${[[120,200],[760,170],[700,260]].map(([x,y])=>`<g transform="translate(${x} ${y})"><circle r="46" fill="${C.leaf2}"/><circle cx="30" cy="-20" r="38" fill="${C.leaf}"/><rect x="-6" y="30" width="12" height="80" fill="#7A4A2A"/></g>`).join('')}`,
+ kalender:`${shadow(450,525,220,14)}
+   <rect x="250" y="110" width="400" height="390" rx="28" fill="${C.white}"/>
+   <rect x="250" y="110" width="400" height="100" rx="28" fill="${C.red}"/><rect x="250" y="180" width="400" height="30" fill="${C.red}"/>
+   <rect x="320" y="80" width="22" height="70" rx="11" fill="#0B1F3A"/><rect x="558" y="80" width="22" height="70" rx="11" fill="#0B1F3A"/>
+   <text x="450" y="182" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="54" fill="${C.white}">OKTOBER</text>
+   <text x="450" y="390" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="190" fill="#0B1F3A">25</text>
+   <text x="450" y="465" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="54" fill="${C.red}">2012</text>
+   <g transform="translate(730 200)"><circle r="56" fill="${C.y}"/><text y="20" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="58" fill="#0B1F3A">27</text></g>`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
 for(const [n,g] of Object.entries(S)){

@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-01",
+  "slot": "20.00",
+  "pillar": "Seri 27 kab/kota",
+  "series_no": 4,
+  "daerah": "Kab. Pangandaran",
+  "format": "reel",
+  "label": "Seri Kab/Kota #4",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Kabupaten paling bungsu di Jawa Barat",
+      "highlight": [
+        "paling bungsu"
+      ],
+      "sub": "Seri 27 kab/kota Jabar · #4 Kabupaten Pangandaran",
+      "illustration": "aset/ilustrasi/pantai.png",
+      "seconds": 3.5
+    },
+    {
+      "num": 1,
+      "title": "Lahir 25 Oktober 2012",
+      "body": "Hari itu DPR mengesahkan UU Nomor 21 Tahun 2012. Pangandaran resmi berpisah dari Kabupaten Ciamis dengan 10 kecamatan.",
+      "illustration": "aset/ilustrasi/kalender.png",
+      "seconds": 5
+    },
+    {
+      "num": 2,
+      "title": "Artinya: tujuan para pendatang",
+      "body": "Menurut cerita rakyat, dari kata pangan (mencari nafkah) dan andar (pendatang). Belum ada kajian ilmiah yang memastikannya.",
+      "illustration": "aset/ilustrasi/pantai.png",
+      "seconds": 5.5
+    },
+    {
+      "num": 3,
+      "title": "Green Canyon aslinya Cukang Taneuh",
+      "body": "Artinya jembatan tanah, jembatan kapur alami di atas Sungai Cijulang. Nama Green Canyon baru populer awal 1990-an.",
+      "illustration": "aset/ilustrasi/ngarai.png",
+      "seconds": 5.5
+    },
+    {
+      "num": 4,
+      "title": "Ada hutan di ujung pantainya",
+      "body": "Semenanjung Pananjung adalah cagar alam. Di padang Cikamal, rusa dan banteng biasa berkumpul.",
+      "illustration": "aset/ilustrasi/rusa.png",
+      "seconds": 5
+    },
+    {
+      "kind": "cta",
+      "title": "Kamu pernah ke Pangandaran?",
+      "body": "Komen spot favoritmu! Besok seri #5: Kabupaten Kuningan.",
+      "illustration": "aset/ilustrasi/pantai.png",
+      "seconds": 3.5
+    }
+  ],
+  "caption": "Kabupaten paling bungsu di Jawa Barat 🏖️\n\nSeri 27 kab/kota Jabar #4: Kabupaten Pangandaran\n\n📌 Lahir 25 Oktober 2012, saat DPR mengesahkan UU No. 21/2012. Pangandaran berpisah dari Kabupaten Ciamis dengan 10 kecamatan.\n📌 Menurut cerita rakyat, namanya dari \"pangan\" (mencari nafkah) dan \"andar\" (pendatang): tujuan para pendatang. Belum ada kajian ilmiahnya.\n📌 Green Canyon aslinya bernama Cukang Taneuh, artinya jembatan tanah, jembatan kapur alami di atas Sungai Cijulang.\n📌 Semenanjung Pananjung adalah cagar alam. Di padang Cikamal, rusa dan banteng biasa berkumpul.\n\nBarudak, pernah ke Pangandaran? Komen spot favoritmu 👇\nBesok seri #5: Kabupaten Kuningan. Follow biar nggak ketinggalan!\n\n#jabartren #lebihtahujabar #pangandaran #greencanyon #faktaunik",
+  "voiceover_text": "Barudak! Tahu nggak, kabupaten paling bungsu di Jawa Barat? Ternyata, Pangandaran! Lahirnya dua puluh lima Oktober dua ribu dua belas, waktu DPR mengesahkan undang-undangnya, dan resmi berpisah dari Ciamis. Namanya pun punya cerita. Menurut cerita rakyat, artinya tujuan para pendatang. Tapi tunggu dulu! Green Canyon yang terkenal itu, nama aslinya Cukang Taneuh, artinya jembatan tanah, jembatan kapur alami di atas Sungai Cijulang. Dan bukan cuma itu! Di ujung pantainya ada hutan cagar alam Pananjung, tempat rusa dan banteng berkumpul. Kamu pernah ke sana? Komen di bawah, dan follow Jabar Tren buat seri berikutnya!",
+  "sources": [
+    "https://peraturan.bpk.go.id/Details/39113/uu-no-21-tahun-2012",
+    "https://www.detik.com/jabar/budaya/d-8135567/perjalanan-panjang-pangandaran-menjadi-kabupaten-di-jawa-barat",
+    "https://p2k.stekom.ac.id/ensiklopedia/Daftar_kabupaten_dan_kota_di_Jawa_Barat_berdasarkan_waktu_pembentukan",
+    "https://news.detik.com/berita-jawa-barat/d-4914804/menelisik-makna-pangandaran",
+    "https://jurnal.unigal.ac.id/artefak/article/download/1067/pdf",
+    "https://www.goodnewsfromindonesia.id/indonesiana/wisata/mengunjungi-keindahan-cukang-taneuh-mutiara-ngarai-hijau-di-pangandaran",
+    "https://timesindonesia.co.id/wisata/145019/amerika-punya-grand-canyon-indonesia-punya-green-canyon",
+    "https://www.goodnewsfromindonesia.id/2026/08/20/cagar-alam-pananjung-pangandaran-habitat-rafflesia-patma-di-pesisir-selatan-jawa-barat"
+  ],
+  "status": "draft",
+  "voiceover": "voiceover.mp3",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "fbWrPiTR3TJJxRSdqryZ",
+    "name": "Vidi - Energetic Indonesian",
+    "model_id": "eleven_multilingual_v2"
+  }
+}
