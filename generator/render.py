@@ -139,9 +139,13 @@ def footer(d, w, h, pad, idx=None, total=None, swipe=False):
         d.text((w - pad - d.textlength(t, font=ff), h - pad - 40), t, font=ff, fill=MUTED)
 
 
-def render_slide(slide, w, h, label, idx, total, is_reel, root):
+def render_slide(slide, w, h, label, idx, total, is_reel, root, transparent=False):
     photo = root / slide["photo"] if slide.get("photo") else None
-    img, d = base(w, h, photo)
+    if transparent:  # lapisan depan saja (untuk Reel bergerak)
+        img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+        d = ImageDraw.Draw(img)
+    else:
+        img, d = base(w, h, photo)
     pad = 90 if is_reel else 80
     # Zona aman Reels: hindari 250px atas & 420px bawah (UI Instagram).
     top = 260 if is_reel else pad + 120
@@ -292,6 +296,38 @@ def make_reel(frames, out_mp4, durations, music=None, music_start=0, voiceover=N
     shutil.rmtree(tmp)
 
 
+def make_reel_motion(slides, out, durs, music, music_start, voiceover, w, h, label, root):
+    """Reel dengan latar Ken Burns, teks masuk bertahap, dan transisi bervariasi."""
+    import motion
+    data = []
+    for i, (s, dur) in enumerate(zip(slides, durs), 1):
+        photo = root / s["photo"] if s.get("photo") else None
+        bw, bh = int(w * motion.OVER), int(h * motion.OVER)
+        if photo:
+            bg, _ = base(bw, bh, photo)
+        else:
+            bg = motion.ornament_bg(bw, bh, NAVY, NAVY_2, ACCENT, i)
+        fg = render_slide(s, w, h, label, i, len(slides), True, root, transparent=True)
+        data.append(dict(bg=bg, blocks=motion.split_blocks(fg, w, h), dur=dur))
+    silent = out / "_motion.mp4"
+    total = motion.render_video(data, w, h, silent)
+    if voiceover:
+        audio_in = ["-i", str(voiceover)]
+        af = ["-af", "adelay=300|300,apad,loudnorm=I=-14:TP=-1.5"]
+    elif music:
+        audio_in = ["-ss", str(music_start), "-i", str(music)]
+        af = ["-af", f"afade=t=in:st=0:d=0.5,afade=t=out:st={total - 1.5}:d=1.5,"
+                     "loudnorm=I=-14:TP=-1.5"]
+    else:
+        audio_in = ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
+        af = []
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), *audio_in,
+                    "-map", "0:v", "-map", "1:a", "-t", str(total), "-c:v", "copy", *af,
+                    "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest",
+                    "-movflags", "+faststart", str(out / "reel.mp4")], check=True)
+    silent.unlink()
+
+
 def main(path):
     post_file = Path(path)
     post = json.loads(post_file.read_text())
@@ -321,7 +357,11 @@ def main(path):
             durs = [round(d * k, 2) for d in durs]
         else:
             vo = None
-        make_reel(files, out / "reel.mp4", durs, music, post.get("music_start", 0), vo)
+        if post.get("motion", True):
+            make_reel_motion(slides, out, durs, music, post.get("music_start", 0), vo, w, h,
+                             post.get("label", ""), root)
+        else:
+            make_reel(files, out / "reel.mp4", durs, music, post.get("music_start", 0), vo)
         # cover = slide hook
         shutil.copy(files[0], out / "cover.jpg")
     print("OK:", ", ".join(p.name for p in sorted(out.iterdir())))

@@ -105,3 +105,5 @@ Cuaca: **selalu Reel dengan voice over suara Siti** (Speko, Cartesia sonic-3.5).
   kalau cocok (hook, sunda, prasmanan, ayam, mie, kantor); kalau tidak ada yang cocok,
   tambahkan ilustrasi baru di build.js, jalankan `node aset/ilustrasi/build.js`, dan cek visual.
   Jangan pakai foto/gambar dari internet.
+
+- Reel otomatis dirender BERGERAK (generator/motion.py): latar Ken Burns (zoom in/out, geser kiri/kanan bergantian), teks & ilustrasi masuk bertahap dari bawah, transisi antarslide bergantian (dorong kiri, dorong atas, zoom). Untuk versi lama (fade + zoom pelan) isi `"motion": false` di post.json.
