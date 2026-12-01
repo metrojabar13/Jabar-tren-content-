@@ -8,7 +8,9 @@
     {
       "kind": "hook",
       "title": "Liburan ke Bandung? 5 hotel hemat ini lokasinya strategis",
-      "highlight": ["5 hotel hemat"],
+      "highlight": [
+        "5 hotel hemat"
+      ],
       "sub": "Dekat pusat kota, mal, dan wisata",
       "illustration": "aset/ilustrasi/hotel.png"
     },
@@ -60,6 +62,6 @@
     "https://www.successfulmeetings.com/Meeting-Event-Venues/Bandung-Indonesia/Convention-Hotel/Amaris-Hotel-Cihampelas-p9634754",
     "https://www.agoda.com/amaris-hotel-cihampelas-bandung/hotel/bandung-id.html"
   ],
-  "catatan": "Bukan konten berbayar. Harga sengaja tidak dicantumkan karena berubah per tanggal.",
-  "status": "draft"
+  "catatan": "Ditahan pengguna 1 Des; bisa dipakai di hari lain.",
+  "status": "hold"
 }
