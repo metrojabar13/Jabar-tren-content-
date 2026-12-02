@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-02",
+  "slot": "11.30",
+  "pillar": "Oleh-oleh Bandung (wisatawan)",
+  "tema": "kerajinan & suvenir khas",
+  "format": "carousel",
+  "label": "Oleh-oleh Bandung",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Bosan bawa kue? Ini 5 suvenir khas Bandung",
+      "highlight": [
+        "5 suvenir khas Bandung"
+      ],
+      "sub": "Edisi kerajinan & suvenir",
+      "illustration": "aset/ilustrasi/tas-oleh.png"
+    },
+    {
+      "num": 1,
+      "title": "Angklung dari Saung Angklung Udjo",
+      "body": "Bisa nonton pertunjukan angklung, lalu bawa pulang angklungnya. Lokasinya di Jl. Padasuka No. 118, dekat Cicaheum.",
+      "illustration": "aset/ilustrasi/angklung.png"
+    },
+    {
+      "num": 2,
+      "title": "Wayang golek di Cupumanik",
+      "body": "Galeri wayang golek di Jl. H. Akbar No. 10, seberang pintu utara Stasiun Bandung. Ada juga angklung dan wayang kulit.",
+      "illustration": "aset/ilustrasi/wayang.png"
+    },
+    {
+      "num": 3,
+      "title": "Sepatu & tas kulit Cibaduyut",
+      "body": "Sentra sepatu kulit yang perajinnya ada sejak 1920-an. Tokonya berderet sepanjang Jl. Cibaduyut, dan masih bisa nawar.",
+      "illustration": "aset/ilustrasi/sepatu.png"
+    },
+    {
+      "num": 4,
+      "title": "Rajutan Binong Jati",
+      "body": "Sentra rajut sejak 1960-an di Jl. Binong Jati, Batununggal. Ada sweter, kardigan, sampai aksesori rajut.",
+      "illustration": "aset/ilustrasi/rajut.png"
+    },
+    {
+      "num": 5,
+      "title": "Jeans Cihampelas",
+      "body": "Dikenal sebagai jalan jeans sejak akhir 1980-an. Sekalian mampir ke Gang Tamim, gang yang terkenal dengan denimnya.",
+      "illustration": "aset/ilustrasi/jeans.png"
+    },
+    {
+      "kind": "cta",
+      "title": "Kamu pernah bawa pulang yang mana?",
+      "body": "Komen di bawah, dan save buat daftar belanja sebelum pulang!",
+      "illustration": "aset/ilustrasi/tas-oleh.png"
+    }
+  ],
+  "caption": "Oleh-oleh dari Bandung nggak harus kue! 🎁 Ini 5 suvenir & kerajinan khas yang awet dibawa pulang:\n\n1️⃣ Angklung, Saung Angklung Udjo: nonton pertunjukannya, bawa pulang angklungnya. Jl. Padasuka No. 118.\n2️⃣ Wayang golek, Cupumanik: galeri wayang di Jl. H. Akbar No. 10, seberang pintu utara Stasiun Bandung.\n3️⃣ Sepatu & tas kulit, Cibaduyut: sentra sepatu kulit sejak 1920-an, masih bisa nawar.\n4️⃣ Rajutan, Binong Jati: sweter & kardigan dari sentra rajut sejak 1960-an.\n5️⃣ Jeans, Cihampelas: jalan jeans legendaris, plus denim di Gang Tamim.\n\nTips: jam buka tiap toko beda-beda, cek Google Maps dulu sebelum berangkat ya.\n\nBarudak, kamu pernah bawa pulang yang mana? Komen 👇\nSave buat daftar belanja sebelum pulang!\n\n#jabartren #lebihtahujabar #oleholehbandung #kerajinanbandung #liburanbandung",
+  "sources": [
+    "https://www.bandung.go.id/news/read/7571/saung-angklung-udjo-tempat-wisata-budaya-dan-edukasi?lang=en",
+    "https://www.goodnewsfromindonesia.id/2025/09/16/saung-angklung-udjo-merawat-warisan-budaya-sunda-melalui-harmoni-bambu",
+    "https://www.exploresunda.com/bandung-shopping-souvenir.html",
+    "https://wanderlog.com/place/details/10068927/cupumanik",
+    "https://ukmindonesia.id/baca-deskripsi-posts/pusatnya-produksi-alas-kaki-kenalan-dengan-sentra-kerajinan-sepatu-kulit-di-cibaduyut",
+    "https://www.fimela.com/lifestyle/read/2411871/keistimewaan-surga-wisata-belanja-cibaduyut-bandung",
+    "https://finance.detik.com/foto-bisnis/d-7602099/potret-terkini-sentra-produksi-sepatu-cibaduyut",
+    "https://setkab.go.id/serap-2000-pekerja-menperin-sentra-ikm-rajut-bandung-tembus-pasar-singapura-hingga-nigeria",
+    "https://www.detik.com/jabar/jabar-gaskeun/d-6589240/mengintip-proses-pembuatan-sweater-rajut-dari-kampoeng-radjoet-bandung",
+    "https://ekonomi.bisnis.com/read/20150722/12/454756/menengok-dulu-dan-kini-kawasan-wisata-belanja-cihampelas-bandung",
+    "https://mojok.co/liputan/gang-tamim/",
+    "https://www.detik.com/jabar/wisata/d-6821067/30-oleh-oleh-khas-bandung-mulai-dari-makanan-hingga-kerajinan-tangan"
+  ],
+  "status": "draft",
+  "catatan": "Dipakai ulang dari draf 30 Nov (ditahan pengguna)."
+}
