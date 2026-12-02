@@ -346,9 +346,44 @@ const S={
    <text x="450" y="390" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="190" fill="#0B1F3A">25</text>
    <text x="450" y="465" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="54" fill="${C.red}">2012</text>
    <g transform="translate(730 200)"><circle r="56" fill="${C.y}"/><text y="20" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="58" fill="#0B1F3A">27</text></g>`,
+ versi4:`${shadow(450,525,260,14)}
+   ${[[150,180,'1'],[330,150,'2'],[570,150,'3'],[750,180,'4']].map(([x,y,t],i)=>`<g transform="translate(${x} ${y})"><circle r="70" fill="${i%2?C.y:C.white}"/><text y="30" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="88" fill="#0B1F3A">${t}</text></g>`).join('')}
+   <g transform="translate(450 390)"><circle r="120" fill="${C.y}"/><circle r="96" fill="${C.y2}"/><text y="48" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="150" fill="#0B1F3A">?</text></g>`,
+ logam:`${shadow(450,520,300,16)}
+   <g transform="translate(300 330)"><rect x="-8" y="-210" width="16" height="60" fill="#7A4A2A"/><rect x="-150" y="-215" width="300" height="18" rx="9" fill="#7A4A2A"/>
+   <circle r="150" fill="${C.y2}"/><circle r="122" fill="${C.y}"/><circle r="50" fill="${C.y2}"/><circle r="34" fill="${C.y}"/>
+   <path d="M-90 -70 q40 -40 90 -40" fill="none" stroke="${C.white}" stroke-width="12" stroke-linecap="round" opacity=".6"/></g>
+   <g transform="translate(650 400)"><path d="M-110 100 L110 100 L90 -20 Q0 -60 -90 -20Z" fill="${C.y2}"/><ellipse cx="0" cy="-22" rx="92" ry="26" fill="${C.y}"/>
+   <path d="M90 10 C170 -10 180 -80 130 -100" fill="none" stroke="${C.y2}" stroke-width="18" stroke-linecap="round"/>
+   <rect x="-20" y="-70" width="40" height="40" rx="10" fill="${C.y2}"/><path d="M-70 30 q70 30 140 0" fill="none" stroke="${C.white}" stroke-width="8" opacity=".5"/></g>`,
+ bayi:`${shadow(450,520,220,14)}
+   <circle cx="450" cy="300" r="230" fill="${C.y}" opacity=".18"/><circle cx="450" cy="300" r="170" fill="${C.y}" opacity=".22"/>
+   <g transform="translate(450 330)"><path d="M-190 60 C-190 -60 -60 -120 60 -100 C170 -80 210 20 190 80 C150 160 -150 170 -190 60Z" fill="${C.white}"/>
+   <path d="M-150 70 C-60 30 60 40 170 80" fill="none" stroke="${C.shade}" stroke-width="10"/>
+   <circle cx="-90" cy="-40" r="78" fill="#F2C94C"/><circle cx="-112" cy="-48" r="7" fill="#0B1F3A"/><circle cx="-70" cy="-48" r="7" fill="#0B1F3A"/>
+   <path d="M-108 -14 q18 14 36 0" fill="none" stroke="#0B1F3A" stroke-width="6" stroke-linecap="round"/><circle cx="-130" cy="-20" r="10" fill="${C.red}" opacity=".35"/><circle cx="-50" cy="-20" r="10" fill="${C.red}" opacity=".35"/>
+   <path d="M-150 -90 C-130 -130 -50 -130 -30 -90 C-60 -110 -120 -110 -150 -90Z" fill="${C.y2}"/></g>
+   ${[[170,140],[740,120],[760,330],[140,380]].map(([x,y])=>`<path d="M${x} ${y-24} L${x+8} ${y-8} L${x+24} ${y} L${x+8} ${y+8} L${x} ${y+24} L${x-8} ${y+8} L${x-24} ${y} L${x-8} ${y-8}Z" fill="${C.y}"/>`).join('')}`,
+ dangiang:`${shadow(450,525,200,14)}
+   ${[260,200,140].map((r,i)=>`<circle cx="450" cy="280" r="${r}" fill="none" stroke="${C.y}" stroke-width="${6+i*4}" opacity="${.25+i*.2}" stroke-dasharray="${i==1?'30 20':'none'}"/>`).join('')}
+   <g transform="translate(450 300)"><path d="M-90 220 L-60 20 Q0 -10 60 20 L90 220Z" fill="${C.white}"/><circle cy="-50" r="60" fill="#E8B07A"/>
+   <path d="M-66 -70 C-60 -130 60 -130 66 -70 C40 -90 -40 -90 -66 -70Z" fill="${C.choc}"/>
+   <path d="M-60 40 L-150 -40 M60 40 L150 -40" stroke="#E8B07A" stroke-width="26" stroke-linecap="round"/>
+   <circle cx="-158" cy="-50" r="26" fill="${C.y}"/><circle cx="158" cy="-50" r="26" fill="${C.y}"/></g>
+   ${[[180,120],[720,130],[150,420],[760,420],[450,40]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="10" fill="${C.y}"/>`).join('')}`,
+ kajene:`${shadow(450,525,280,16)}
+   <g transform="translate(450 420)">${[[-180,0],[-60,0],[60,0],[180,0],[-120,-56],[0,-56],[120,-56],[-60,-112],[60,-112],[0,-168]].map(([x,y])=>`<g transform="translate(${x} ${y})"><path d="M-56 30 L-44 -22 L44 -22 L56 30Z" fill="${C.y2}"/><path d="M-44 -22 L44 -22 L34 -34 L-34 -34Z" fill="${C.y}"/><path d="M-30 0 L20 0" stroke="${C.white}" stroke-width="6" opacity=".5"/></g>`).join('')}</g>
+   ${[[150,130],[760,110],[780,300]].map(([x,y])=>`<path d="M${x} ${y-30} L${x+10} ${y-10} L${x+30} ${y} L${x+10} ${y+10} L${x} ${y+30} L${x-10} ${y+10} L${x-30} ${y} L${x-10} ${y-10}Z" fill="${C.white}"/>`).join('')}`,
+ naskah:`${shadow(450,525,300,14)}
+   <g transform="translate(450 300) rotate(-6)">
+   ${[0,1,2].map(i=>`<rect x="-300" y="${-120+i*90}" width="600" height="70" rx="12" fill="#E9C98A" stroke="#B8865A" stroke-width="4"/>
+     ${[0,1].map(j=>`<path d="M-250 ${-100+i*90+j*26} ${Array.from({length:12},(_,k)=>`q20 ${k%2?10:-10} 40 0`).join(' ')}" fill="none" stroke="${C.choc}" stroke-width="5" opacity=".75"/>`).join('')}
+     <circle cx="0" cy="${-85+i*90}" r="8" fill="${C.choc}"/>`).join('')}
+   <path d="M0 -150 L0 180" stroke="${C.red}" stroke-width="6"/></g>
+   <g transform="translate(760 140)"><circle r="56" fill="${C.y}"/><text y="18" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="46" fill="#0B1F3A">kuno</text></g>`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
-for(const [n,g] of Object.entries(S)){
+const only=process.argv.slice(2);for(const [n,g] of Object.entries(S)){if(only.length&&!only.includes(n))continue;
   await p.setContent(`<html><body style="margin:0;background:transparent"><svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">${g}</svg></body></html>`);
   await p.waitForTimeout(150);await p.screenshot({path:n+'.png',omitBackground:true});}
 await b.close()})();
