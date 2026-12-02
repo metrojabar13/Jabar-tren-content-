@@ -6,14 +6,14 @@ BLUE=(0,90,200); RED=(214,40,40)
 im=Image.new('RGB',(W,H),NAVY); d=ImageDraw.Draw(im)
 # diagonal split glow
 for i in range(0,W*2,70): d.line([(i,0),(i-H,H)],fill=N2,width=18)
-ph=Image.open('aset/foto/persib/duel-viettel.jpg').convert('RGB')
-PH=720; sc=PH/ph.height; ph=ph.resize((int(ph.width*sc),PH)); x0=(ph.width-W)//2+40; ph=ph.crop((x0,0,x0+W,PH))
+ph=Image.open('aset/foto/persib/duel-ayobandung.jpg').convert('RGB')
+PH=720; sc=PH/ph.height; ph=ph.resize((int(ph.width*sc),PH)); x0=max(0,(ph.width-W)//2); ph=ph.crop((x0,0,x0+W,PH))
 im.paste(ph,(0,0))
 ov=Image.new('RGBA',(W,PH),(0,0,0,0)); od=ImageDraw.Draw(ov)
 for y in range(PH):
     a=0
     if y<200: a=int(170*(1-y/200))
-    if y>380: a=int(255*min(1,(y-380)/300))
+    if y>470: a=int(255*min(1,(y-470)/230))
     od.line([(0,y),(W,y)],fill=NAVY+(a,))
 im.paste(ov,(0,0),ov); d=ImageDraw.Draw(im)
 def ctext(y,t,f,c=WH):
@@ -34,7 +34,7 @@ for path,cx in [('aset/foto/persib/logo-persib.png',250),('aset/foto/persib/logo
     l=lg(path,150); im.paste(l,(cx-l.width//2,450),l)
 d.rounded_rectangle([W//2-70,490,W//2+70,570],20,fill=Y)
 ctext(494,'VS',font(F_BLACK,64),NAVY)
-d.text((W-180,410),'Foto: Istimewa',font=font(F_MED,20),fill=(220,225,235))
+t='Foto: Ayo Bandung/Irfan Al-Faritsi'; fc=font(F_MED,20); d.text((W-40-d.textlength(t,font=fc),126),t,font=fc,fill=(235,238,245))
 f=font(F_BLACK,34)
 for cx,t,c in [(250,'PERSIB BANDUNG',BLUE),(830,'THE CONG-VIETTEL',RED)]:
     w=d.textlength(t,font=f); d.rounded_rectangle([cx-w/2-22,612,cx+w/2+22,668],16,fill=c); d.text((cx-w/2,620),t,font=f,fill=WH)
