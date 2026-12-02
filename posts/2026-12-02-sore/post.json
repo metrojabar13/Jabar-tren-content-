@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-02",
+  "slot": "15.30",
+  "pillar": "Kabar Jabar penjelas",
+  "format": "carousel",
+  "label": "Kabar Jabar",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Tahu tempe bakal hilang dari pasar 3 hari",
+      "highlight": [
+        "3 hari"
+      ],
+      "sub": "Perajin se-Jabar mogok 8–10 Desember",
+      "photo": "aset/foto/kedelai/pasar-tahu.jpg",
+      "photo_note": "Foto: Istimewa",
+      "photo_layout": "split"
+    },
+    {
+      "num": 1,
+      "title": "Kedelai hampir Rp12.000/kg",
+      "body": "Di Bandung, harganya mendekati Rp12.000 per kg. Perajin khawatir bisa tembus Rp13.000.",
+      "photo": "aset/foto/kedelai/aduk-kedelai.jpg",
+      "photo_note": "Foto: Istimewa",
+      "photo_layout": "split"
+    },
+    {
+      "num": 2,
+      "title": "Kenapa bisa naik?",
+      "body": "Kedelai hampir semuanya impor. Rupiah melemah ke Rp18.355 per dolar AS, harga ikut naik.",
+      "photo": "aset/foto/kedelai/tahu-kuning.jpg",
+      "photo_note": "Foto: Istimewa",
+      "photo_layout": "split"
+    },
+    {
+      "num": 3,
+      "title": "Mogok 8–10 Desember",
+      "body": "Paguyuban perajin Jabar dan Kota Bandung stop produksi dan distribusi selama tiga hari.",
+      "photo": "aset/foto/kedelai/beli-tahu.jpg",
+      "photo_note": "Foto: Istimewa",
+      "photo_layout": "split"
+    },
+    {
+      "num": 4,
+      "title": "Setelah itu, harga naik",
+      "body": "Tahu direncanakan naik Rp5.000 per papan. Tempe naik Rp500–Rp1.000 per kg.",
+      "photo": "aset/foto/kedelai/pasar-tahu.jpg",
+      "photo_note": "Foto: Istimewa",
+      "photo_layout": "split"
+    },
+    {
+      "num": 5,
+      "title": "Apa kata Pemkot Bandung?",
+      "body": "Wali Kota Farhan minta Disdagin berdialog dengan perajin dan menjaga pasokan kedelai.",
+      "photo": "aset/foto/kedelai/aduk-kedelai.jpg",
+      "photo_note": "Foto: Istimewa",
+      "photo_layout": "split"
+    },
+    {
+      "num": "!",
+      "title": "Apa artinya buat kamu?",
+      "body": "Tahu tempe bisa kosong di pasar 8–10 Desember. Belanja lebih awal, dan siap-siap harganya naik setelah itu."
+    },
+    {
+      "kind": "cta",
+      "title": "Harga naik, kamu tetap beli tahu tempe?",
+      "body": "Tulis jawabanmu di komentar. Save buat pengingat sebelum 8 Desember.",
+      "source": "Pemkot Bandung, Paguyuban Tahu Tempe, Pikiran Rakyat, IDN Times"
+    }
+  ],
+  "caption": "Tahu tempe bakal hilang dari pasar selama 3 hari 😟\n\n📌 Harga kedelai di Bandung kini mendekati Rp12.000/kg, dan perajin khawatir bisa tembus Rp13.000.\n📌 Pemicunya: kedelai hampir semuanya impor, sementara rupiah melemah sampai Rp18.355 per dolar AS.\n📌 Paguyuban perajin tahu tempe Jabar dan Kota Bandung sepakat mogok produksi dan distribusi pada 8–10 Desember 2026.\n📌 Setelah mogok, tahu direncanakan naik Rp5.000 per papan dan tempe Rp500–Rp1.000 per kg.\n📌 Wali Kota Bandung Muhammad Farhan meminta Disdagin berdialog dengan perajin dan memastikan pasokan kedelai tetap lancar.\n\nApa artinya buat kamu? Stok di pasar bisa kosong 8–10 Desember, jadi belanja lebih awal.\n\nBarudak, kalau harganya naik, kamu tetap beli tahu tempe? Komen 👇\n\n📸: Istimewa\nSumber: Paguyuban Tahu Tempe Kota Bandung, Pemkot Bandung (via Pikiran Rakyat, IDN Times Jabar, Koran Mandala, Radar Bandung).\n\n#jabartren #lebihtahujabar #kedelai #tahutempe #kabarbandung",
+  "sources": [
+    "https://jabar.idntimes.com/news/jawa-barat/perajin-tahu-tempe-di-jabar-sepakat-mogok-produksi-8-10-desember-00-nqtvm-q77tkm",
+    "https://jabar.idntimes.com/news/jawa-barat/rupiah-melemah-perajin-tahu-tempe-cibuntu-ancam-mogok-massal-00-nqtvm-0bxsc8",
+    "https://koran.pikiran-rakyat.com/ekonomi/pr-30310590377/harga-kedelai-melonjak-perajin-tahu-tempe-jabar-mogok-produksi-tiga-hari",
+    "https://www.koranmandala.com/daerah/225759/pengrajin-tahu-tempe-bandung-kompak-setop-produksi-mulai-8-desember-2026",
+    "https://www.koranmandala.com/daerah/225803/pengrajin-tahu-tempe-bakal-mogok-produksi-ini-respons-farhan/",
+    "https://www.radarbandung.id/2026/12/01/pasokan-kedelai-menyusut-pemkot-bandung-khawatir-produksi-tahu-tempe-terganggu/",
+    "https://www.harapanrakyat.com/2026/11/kedelai-tembus-rp12-100-per-kilogram-perajin-tahu-cibuntu-bandung-ancang-ancang-mogok-produksi/",
+    "https://fokusjabar.id/2026/12/01/harga-kedelai-mencekik-pengrajin-tahu-tempe-kota-bandung-bakal-mogok-produksi-3-hari/",
+    "https://www.inilahkoran.id/industri-besar-berebut-kedelai-pengrajin-tahu-tempe-bandung-terancam-kebagian-sisa"
+  ],
+  "catatan": "Foto watermark Republika, Tribunnews, dan satu foto berlogo tidak dipakai. Kredit foto 'Istimewa' sesuai permintaan pengguna.",
+  "status": "draft"
+}

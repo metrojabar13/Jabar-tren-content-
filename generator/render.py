@@ -85,9 +85,28 @@ def draw_lines(draw, lines, fnt, size, x, y, fill, spacing=1.12, highlight=None)
     return y
 
 
-def base(w, h, photo=None):
+def base(w, h, photo=None, layout="full", split_at=0.5):
     img = Image.new("RGB", (w, h), NAVY)
-    if photo:
+    if photo and layout == "split":
+        # Foto terang di setengah bawah, menyatu ke navy lewat gradasi di atasnya.
+        ph = Image.open(photo).convert("RGB")
+        top = int(h * split_at)
+        ph_h = h - top
+        scale = max(w / ph.width, ph_h / ph.height)
+        ph = ph.resize((int(ph.width * scale) + 1, int(ph.height * scale) + 1), Image.LANCZOS)
+        left, ptop = (ph.width - w) // 2, (ph.height - ph_h) // 2
+        img.paste(ph.crop((left, ptop, left + w, ptop + ph_h)), (0, top))
+        overlay = Image.new("RGBA", (w, h))
+        od = ImageDraw.Draw(overlay)
+        fade = 200
+        for y in range(top, top + fade):
+            a = int(255 * (1 - (y - top) / fade) ** 1.6)
+            od.line([(0, y), (w, y)], fill=NAVY + (a,))
+        for y in range(h - 260, h):  # gelap di bawah supaya footer terbaca
+            a = int(235 * ((y - (h - 260)) / 260) ** 1.2)
+            od.line([(0, y), (w, y)], fill=NAVY + (a,))
+        img = Image.alpha_composite(img.convert("RGBA"), overlay).convert("RGB")
+    elif photo:
         # Foto dipotong pas ukuran, lalu ditutup lapisan navy bergradasi
         # supaya teks putih tetap terbaca dan warna khas akun tetap terjaga.
         ph = Image.open(photo).convert("RGB")
@@ -145,7 +164,8 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root, transparent=Fals
         img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
     else:
-        img, d = base(w, h, photo)
+        img, d = base(w, h, photo, slide.get("photo_layout", "full"),
+                      0.5 if slide.get("kind") == "hook" else 0.58)
     pad = 90 if is_reel else 80
     # Zona aman Reels: hindari 250px atas & 420px bawah (UI Instagram).
     top = 260 if is_reel else pad + 120
@@ -157,11 +177,11 @@ def render_slide(slide, w, h, label, idx, total, is_reel, root, transparent=Fals
     y = top
 
     if kind == "hook":
-        max_h = (bottom - top) // 2 - 20 if ill else bottom - top - 160
+        max_h = (bottom - top) // 2 - 20 if (ill or slide.get("photo_layout") == "split") else bottom - top - 160
         fnt, lines, size = fit_text(d, slide["title"], F_BLACK, 132 if is_reel else 112, 64,
                                     max_w, max_h)
         block_h = int(len(lines) * size * 1.12)
-        y = top + 10 if ill else top + (bottom - top - block_h) // 2 - 40
+        y = top + 10 if (ill or slide.get("photo_layout") == "split") else top + (bottom - top - block_h) // 2 - 40
         y = draw_lines(d, lines, fnt, size, pad, y, WHITE, highlight=slide.get("highlight"))
         if slide.get("sub"):
             sf = font(F_SEMI, 44)
