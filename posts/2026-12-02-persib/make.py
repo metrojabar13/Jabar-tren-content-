@@ -18,11 +18,16 @@ def shield(cx,cy,col,lab):
     d.polygon([(cx-s,cy-s),(cx+s,cy-s),(cx+s,cy+20),(cx,cy+s+40),(cx-s,cy+20)],fill=col)
     d.polygon([(cx-s+16,cy-s+16),(cx+s-16,cy-s+16),(cx+s-16,cy+14),(cx,cy+s+18),(cx-s+16,cy+14)],outline=WH,width=6)
     f=font(F_BLACK,64); w=d.textlength(lab,font=f); d.text((cx-w/2,cy-60),lab,font=f,fill=WH)
-shield(270,420,RED,'TCV'); shield(810,420,BLUE,'PSB')
-f=font(F_BLACK,92); ctext(380,'VS',f,Y)
-f=font(F_BOLD,40)
-for cx,t in [(270,'The Cong-Viettel'),(810,'Persib Bandung')]:
-    w=d.textlength(t,font=f); d.text((cx-w/2,625),t,font=f,fill=WH)
+pl=Image.open('posts/2026-12-02-persib/players.png').convert('RGBA')
+pl=pl.crop(pl.getbbox()); sc=440/pl.height
+pl=pl.resize((int(pl.width*sc),440))
+im.paste(pl,((W-pl.width)//2,245),pl)
+d.rounded_rectangle([W//2-70,250,W//2+70,330],20,fill=Y)
+f=font(F_BLACK,64); ctext(254,'VS',f,NAVY)
+d.text((W-215,250),'Ilustrasi: Istimewa',font=font(F_MED,18),fill=(170,180,200))
+f=font(F_BLACK,34)
+for cx,t,c in [(250,'THE CONG-VIETTEL',RED),(830,'PERSIB BANDUNG',BLUE)]:
+    w=d.textlength(t,font=f); d.rounded_rectangle([cx-w/2-22,612,cx+w/2+22,668],16,fill=c); d.text((cx-w/2,620),t,font=f,fill=WH)
 # info bar
 d.rounded_rectangle([60,695,W-60,775],22,fill=N2)
 ctext(715,'Rabu, 2 Des 2026 · 17.00 WIB · Stadion Hang Day, Hanoi',font(F_SEMI,32))
