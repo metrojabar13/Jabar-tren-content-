@@ -380,7 +380,7 @@ const S={
      ${[0,1].map(j=>`<path d="M-250 ${-100+i*90+j*26} ${Array.from({length:12},(_,k)=>`q20 ${k%2?10:-10} 40 0`).join(' ')}" fill="none" stroke="${C.choc}" stroke-width="5" opacity=".75"/>`).join('')}
      <circle cx="0" cy="${-85+i*90}" r="8" fill="${C.choc}"/>`).join('')}
    <path d="M0 -150 L0 180" stroke="${C.red}" stroke-width="6"/></g>
-   <g transform="translate(760 140)"><circle r="56" fill="${C.y}"/><text y="18" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="46" fill="#0B1F3A">kuno</text></g>`,
+   <g transform="translate(730 150)"><circle r="56" fill="${C.y}"/><text y="18" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="46" fill="#0B1F3A">kuno</text></g>`,
 };
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:900,height:560}});
 const only=process.argv.slice(2);for(const [n,g] of Object.entries(S)){if(only.length&&!only.includes(n))continue;

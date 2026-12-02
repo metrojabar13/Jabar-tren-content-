@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-02",
+  "slot": "20.00",
+  "pillar": "Seri 27 kab/kota",
+  "series_no": 5,
+  "daerah": "Kab. Kuningan",
+  "format": "reel",
+  "label": "Seri Kab/Kota #5",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "4 versi asal nama Kuningan",
+      "highlight": [
+        "4 versi"
+      ],
+      "sub": "Seri 27 kab/kota Jabar · #5 Kabupaten Kuningan",
+      "illustration": "aset/ilustrasi/versi4.png",
+      "seconds": 7.0
+    },
+    {
+      "num": 1,
+      "title": "Dari logam kuningan",
+      "body": "Versi menurut sejarawan Edi Suhardi Ekajati.",
+      "illustration": "aset/ilustrasi/logam.png",
+      "seconds": 5.7
+    },
+    {
+      "num": 2,
+      "title": "Bayi Arya Kemuning",
+      "body": "Menurut cerita, putra Sunan Gunung Jati ini berkulit kuning seperti ibunya.",
+      "illustration": "aset/ilustrasi/bayi.png",
+      "seconds": 6.9
+    },
+    {
+      "num": 3,
+      "title": "Dangiang kuning",
+      "body": "Ilmu gaib milik Demunawan, penguasa Kuningan di zaman Galuh.",
+      "illustration": "aset/ilustrasi/dangiang.png",
+      "seconds": 8.4
+    },
+    {
+      "num": 4,
+      "title": "Nama lamanya Kajene",
+      "body": "Artinya kuning atau emas.",
+      "illustration": "aset/ilustrasi/kajene.png",
+      "seconds": 4.75
+    },
+    {
+      "title": "Tapi namanya sudah tua",
+      "body": "Naskah Carita Parahyangan sudah mencatat nama Kuningan sejak awal Galuh.",
+      "illustration": "aset/ilustrasi/naskah.png",
+      "seconds": 5.0
+    },
+    {
+      "kind": "cta",
+      "title": "Kamu percaya versi yang mana?",
+      "body": "Komen angkanya: 1, 2, 3, atau 4!",
+      "illustration": "aset/ilustrasi/versi4.png",
+      "seconds": 6.55
+    }
+  ],
+  "caption": "4 versi asal nama Kuningan, semuanya soal warna kuning 💛\n\nSeri 27 kab/kota Jabar #5: Kabupaten Kuningan\n\n1️⃣ Dari logam kuningan, versi sejarawan Edi Suhardi Ekajati.\n2️⃣ Dari bayi bernama Arya Kemuning, putra Sunan Gunung Jati yang menurut cerita berkulit kuning seperti ibunya.\n3️⃣ Dari dangiang kuning, ilmu gaib milik Demunawan, penguasa Kuningan di zaman Galuh.\n4️⃣ Dari nama lamanya, Kajene, yang artinya kuning atau emas.\n\nYang pasti, naskah Carita Parahyangan sudah mencatat nama Kuningan sejak awal Galuh. Belum ada kajian yang memastikan versi mana yang benar.\n\nBarudak, kamu percaya yang mana? Komen angkanya 👇\n\n#jabartren #lebihtahujabar #kuningan #sejarahsunda #faktaunik",
+  "voiceover_text": "Empat versi. Kamu pasti salah tebak. Asal nama Kuningan ternyata semuanya soal satu warna. Kuning. Versi satu: dari logam kuningan, menurut sejarawan Edi Suhardi Ekajati. Versi dua? Bayi bernama Arya Kemuning. Putra Sunan Gunung Jati, kulitnya kuning seperti ibunya. Tapi tunggu dulu! Versi tiga paling misterius. Dangiang kuning, ilmu gaib milik Demunawan, penguasa Kuningan zaman Galuh. Versi empat: nama lamanya Kajene, artinya kuning atau emas. Masalahnya, Carita Parahyangan sudah mencatat nama Kuningan sejak awal Galuh. Barudak, kamu percaya yang mana? Komen angkanya. Empat versi, satu Kuningan.",
+  "sources": [
+    "https://kuningankab.go.id/home/kilas-sejarah-kuningan/",
+    "https://id.wikipedia.org/wiki/Kabupaten_Kuningan",
+    "https://www.detik.com/jabar/cirebon-raya/d-7962811/menelisik-petilasan-pangeran-arya-kemuning-di-kuningan",
+    "https://pustaka.unpad.ac.id/wp-content/uploads/2016/08/Abstrak-Naskah-Sejarah-Kuningan-Dari-Masa-Ke-Masa.pdf",
+    "https://kumparan.com/afif-alhariri/merawat-kuningan-dalam-ingatan"
+  ],
+  "status": "approved",
+  "voiceover": "voiceover.mp3",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "fbWrPiTR3TJJxRSdqryZ",
+    "name": "Vidi - Energetic Indonesian",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "catatan": "Pengguna minta: 'kuningan jadikan reel tayang nanti malam' (2 Des)."
+}
