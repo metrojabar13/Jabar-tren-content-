@@ -6,27 +6,37 @@ BLUE=(0,90,200); RED=(214,40,40)
 im=Image.new('RGB',(W,H),NAVY); d=ImageDraw.Draw(im)
 # diagonal split glow
 for i in range(0,W*2,70): d.line([(i,0),(i-H,H)],fill=N2,width=18)
+ph=Image.open('aset/foto/persib/duel-viettel.jpg').convert('RGB')
+PH=720; sc=PH/ph.height; ph=ph.resize((int(ph.width*sc),PH)); x0=(ph.width-W)//2+40; ph=ph.crop((x0,0,x0+W,PH))
+im.paste(ph,(0,0))
+ov=Image.new('RGBA',(W,PH),(0,0,0,0)); od=ImageDraw.Draw(ov)
+for y in range(PH):
+    a=0
+    if y<200: a=int(170*(1-y/200))
+    if y>380: a=int(255*min(1,(y-380)/300))
+    od.line([(0,y),(W,y)],fill=NAVY+(a,))
+im.paste(ov,(0,0),ov); d=ImageDraw.Draw(im)
 def ctext(y,t,f,c=WH):
     w=d.textlength(t,font=f); d.text(((W-w)/2,y),t,font=f,fill=c)
 lg=logo(96); im.paste(lg,(60,52),lg)
-d.rounded_rectangle([W-430,70,W-60,128],29,fill=Y); f=font(F_BLACK,30)
-t='PREDIKSI · ACL TWO'; d.text((W-245-d.textlength(t,font=f)/2,79),t,font=f,fill=NAVY)
-ctext(190,'Matchday 6 · Grup E',font(F_SEMI,36),Y)
+d.rounded_rectangle([W-300,64,W-40,114],25,fill=Y); f=font(F_BLACK,25)
+t='PREDIKSI · ACL TWO'; d.text((W-170-d.textlength(t,font=f)/2,75),t,font=f,fill=NAVY)
+
 # shields
 def shield(cx,cy,col,lab):
     s=150
     d.polygon([(cx-s,cy-s),(cx+s,cy-s),(cx+s,cy+20),(cx,cy+s+40),(cx-s,cy+20)],fill=col)
     d.polygon([(cx-s+16,cy-s+16),(cx+s-16,cy-s+16),(cx+s-16,cy+14),(cx,cy+s+18),(cx-s+16,cy+14)],outline=WH,width=6)
     f=font(F_BLACK,64); w=d.textlength(lab,font=f); d.text((cx-w/2,cy-60),lab,font=f,fill=WH)
-pl=Image.open('posts/2026-12-02-persib/players.png').convert('RGBA')
-pl=pl.crop(pl.getbbox()); sc=440/pl.height
-pl=pl.resize((int(pl.width*sc),440))
-im.paste(pl,((W-pl.width)//2,245),pl)
-d.rounded_rectangle([W//2-70,250,W//2+70,330],20,fill=Y)
-f=font(F_BLACK,64); ctext(254,'VS',f,NAVY)
-d.text((W-215,250),'Ilustrasi: Istimewa',font=font(F_MED,18),fill=(170,180,200))
+def lg(path,h):
+    l=Image.open(path).convert('RGBA'); l=l.crop(l.getbbox()); return l.resize((int(l.width*h/l.height),h))
+for path,cx in [('aset/foto/persib/logo-persib.png',250),('aset/foto/persib/logo-viettel.png',830)]:
+    l=lg(path,150); im.paste(l,(cx-l.width//2,450),l)
+d.rounded_rectangle([W//2-70,490,W//2+70,570],20,fill=Y)
+ctext(494,'VS',font(F_BLACK,64),NAVY)
+d.text((W-180,410),'Foto: Istimewa',font=font(F_MED,20),fill=(220,225,235))
 f=font(F_BLACK,34)
-for cx,t,c in [(250,'THE CONG-VIETTEL',RED),(830,'PERSIB BANDUNG',BLUE)]:
+for cx,t,c in [(250,'PERSIB BANDUNG',BLUE),(830,'THE CONG-VIETTEL',RED)]:
     w=d.textlength(t,font=f); d.rounded_rectangle([cx-w/2-22,612,cx+w/2+22,668],16,fill=c); d.text((cx-w/2,620),t,font=f,fill=WH)
 # info bar
 d.rounded_rectangle([60,695,W-60,775],22,fill=N2)
@@ -43,8 +53,8 @@ for big,txt in facts:
 # prediction
 d.rounded_rectangle([60,y+10,W-60,y+150],26,fill=Y)
 d.text((100,y+38),'PREDIKSI JABAR TREN',font=font(F_BLACK,34),fill=NAVY)
-d.text((100,y+80),'Viettel vs Persib',font=font(F_SEMI,30),fill=NAVY)
-sc='1 - 2'; f=font(F_BLACK,104); x0=W-110-d.textlength(sc,font=f); d.text((x0,y+12),sc,font=f,fill=NAVY)
+d.text((100,y+80),'Persib vs Viettel',font=font(F_SEMI,30),fill=NAVY)
+sc='2 - 1'; f=font(F_BLACK,104); x0=W-110-d.textlength(sc,font=f); d.text((x0,y+12),sc,font=f,fill=NAVY)
 fl=font(F_SEMI,24); d.text((W-100,y+66),'',font=fl,fill=NAVY)
 ctext(H-72,'Barudak, tebak skornya di kolom komentar!',font(F_SEMI,32),WH)
 im.save('posts/2026-12-02-persib/slide-01.jpg',quality=92)
