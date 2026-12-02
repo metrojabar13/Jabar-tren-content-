@@ -68,7 +68,7 @@
     "https://pustaka.unpad.ac.id/wp-content/uploads/2016/08/Abstrak-Naskah-Sejarah-Kuningan-Dari-Masa-Ke-Masa.pdf",
     "https://kumparan.com/afif-alhariri/merawat-kuningan-dalam-ingatan"
   ],
-  "status": "approved",
+  "status": "sent_unconfirmed",
   "voiceover": "voiceover.mp3",
   "voice": {
     "provider": "ElevenLabs",
