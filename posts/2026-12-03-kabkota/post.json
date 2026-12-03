@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-03",
+  "slot": "20.00",
+  "pillar": "kabkota",
+  "series_no": 6,
+  "daerah": "Kota Bogor",
+  "format": "reel",
+  "label": "Seri Kab/Kota #6",
+  "slides": [
+    {
+      "kind": "hook",
+      "title": "Kota Hujan, tapi bukan juara hujan",
+      "highlight": [
+        "bukan juara"
+      ],
+      "sub": "Seri 27 kab/kota Jabar · #6 Kota Bogor",
+      "illustration": "aset/ilustrasi/hujan.png",
+      "seconds": 7.3
+    },
+    {
+      "num": 1,
+      "title": "4.812 mm setahun",
+      "body": "Curah hujan Kota Bogor tahun 2024, data BMKG.",
+      "illustration": "aset/ilustrasi/hujan.png",
+      "seconds": 7.3
+    },
+    {
+      "num": 2,
+      "title": "Cuma peringkat 6",
+      "body": "Juara 1 justru Mimika, Papua: 6.610 mm.",
+      "illustration": "aset/ilustrasi/podium.png",
+      "seconds": 8.1
+    },
+    {
+      "num": 3,
+      "title": "Kenapa sering hujan?",
+      "body": "Di kaki Gunung Salak, dikelilingi gunung, dan terbuka ke angin laut.",
+      "illustration": "aset/ilustrasi/gunung-garut.png",
+      "seconds": 7.4
+    },
+    {
+      "num": 4,
+      "title": "Dulu namanya Buitenzorg",
+      "body": "Bahasa Belanda: \"tanpa kekhawatiran\". Nama dari Gubernur Jenderal van Imhoff (1745).",
+      "illustration": "aset/ilustrasi/istana.png",
+      "seconds": 5.2
+    },
+    {
+      "num": 5,
+      "title": "Kebun Raya sejak 1817",
+      "body": "Berdiri 18 Mei 1817, digagas ahli botani Reinwardt.",
+      "illustration": "aset/ilustrasi/pohon.png",
+      "seconds": 6.1
+    },
+    {
+      "kind": "cta",
+      "title": "Tim bawa payung atau tim nekat?",
+      "body": "Barudak Bogor, komen di bawah!",
+      "illustration": "aset/ilustrasi/hujan.png",
+      "seconds": 5.7
+    }
+  ],
+  "caption": "Bogor dijuluki Kota Hujan, tapi ternyata bukan juara hujan di Indonesia 🌧️\n\nData BMKG 2024 (dikutip BPS di Statistik Indonesia 2025): curah hujan Kota Bogor 4.812 mm setahun. Banyak, tapi cuma peringkat 6. Juara 1-nya Mimika, Papua, dengan 6.610 mm.\n\nKenapa Bogor sering hujan? Kotanya di kaki Gunung Salak, dikelilingi gunung, dan terbuka ke angin laut.\n\nFakta lain:\n🏛️ Nama lamanya Buitenzorg, bahasa Belanda artinya \"tanpa kekhawatiran\", dari Gubernur Jenderal van Imhoff (1745).\n🌳 Kebun Raya Bogor berdiri 18 Mei 1817, digagas ahli botani Reinwardt.\n\nBarudak, kalian tim bawa payung atau tim nekat? Komen 👇\n\nSeri 27 kab/kota Jabar #6 · Berikutnya: Kab. Sumedang\n\nSumber: detik, ANTARA, Wikipedia (Bogor Botanical Gardens, Bogor Palace)\n\n#jabartren #lebihtahujabar #kotabogor #kotahujan #faktaunik",
+  "voiceover_text": "Bogor dijuluki Kota Hujan. Tapi tahu nggak? Bogor ternyata bukan juara hujan di Indonesia! Tahun dua ribu dua puluh empat, curah hujan Kota Bogor empat ribu delapan ratus dua belas milimeter. Banyak, tapi cuma peringkat enam. Juara satunya justru Mimika, Papua: enam ribu enam ratus sepuluh milimeter. Terus, kenapa Bogor sering hujan? Kotanya di kaki Gunung Salak, dikelilingi gunung, dan terbuka ke angin laut. Nama lamanya Buitenzorg. Bahasa Belanda, artinya tanpa kekhawatiran. Dan Kebun Raya Bogor sudah berdiri sejak delapan belas Mei, seribu delapan ratus tujuh belas. Barudak, kalian tim bawa payung atau tim nekat? Komen!",
+  "sources": [
+    "https://www.detik.com/edu/detikpedia/d-8245881/10-daerah-dengan-curah-hujan-tertinggi-di-ri-nomor-1-bukan-bogor",
+    "https://www.antaranews.com/berita/5764365/mengapa-bogor-lebih-sering-hujan-ini-penjelasan-ilmiahnya",
+    "https://www.detik.com/jabar/budaya/d-8147226/buitenzorg-kota-yang-lahir-dari-lelahnya-seorang-penguasa-kolonial",
+    "https://en.wikipedia.org/wiki/Bogor_Botanical_Gardens",
+    "https://en.wikipedia.org/wiki/Bogor_Palace"
+  ],
+  "status": "draft",
+  "voiceover": "voiceover.mp3",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "fbWrPiTR3TJJxRSdqryZ",
+    "name": "Vidi - Energetic Indonesian",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "music": "aset/musik/lofi-hujan.mp3",
+  "music_vol": 0.18,
+  "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des)."
+}

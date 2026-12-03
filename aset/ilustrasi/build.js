@@ -374,6 +374,23 @@ const S={
  kajene:`${shadow(450,525,280,16)}
    <g transform="translate(450 420)">${[[-180,0],[-60,0],[60,0],[180,0],[-120,-56],[0,-56],[120,-56],[-60,-112],[60,-112],[0,-168]].map(([x,y])=>`<g transform="translate(${x} ${y})"><path d="M-56 30 L-44 -22 L44 -22 L56 30Z" fill="${C.y2}"/><path d="M-44 -22 L44 -22 L34 -34 L-34 -34Z" fill="${C.y}"/><path d="M-30 0 L20 0" stroke="${C.white}" stroke-width="6" opacity=".5"/></g>`).join('')}</g>
    ${[[150,130],[760,110],[780,300]].map(([x,y])=>`<path d="M${x} ${y-30} L${x+10} ${y-10} L${x+30} ${y} L${x+10} ${y+10} L${x} ${y+30} L${x-10} ${y+10} L${x-30} ${y} L${x-10} ${y-10}Z" fill="${C.white}"/>`).join('')}`,
+ hujan:`${shadow(450,525,320,14)}
+   ${[[170,330,120],[300,290,170],[620,300,150],[750,340,110]].map(([x,h,w])=>`<rect x="${x-w/2}" y="${525-h*0.6}" width="${w}" height="${h*0.6}" rx="8" fill="${C.line}"/>${[0,1,2].map(r=>`<rect x="${x-w/2+18}" y="${525-h*0.6+20+r*40}" width="${w-36}" height="18" rx="4" fill="${C.navy2}"/>`).join('')}`).join('')}
+   <g transform="translate(450 170)"><circle cx="-110" cy="20" r="80" fill="${C.white}"/><circle cx="0" cy="-20" r="110" fill="${C.white}"/><circle cx="120" cy="20" r="85" fill="${C.white}"/><rect x="-190" y="20" width="390" height="80" rx="40" fill="${C.white}"/></g>
+   ${Array.from({length:16},(_,i)=>{const x=250+i*26+(i%3)*8,y=300+(i%4)*45;return `<path d="M${x} ${y} l-14 36" stroke="#7EB6FF" stroke-width="9" stroke-linecap="round"/>`}).join('')}
+   <g transform="translate(620 430)"><path d="M-110 0 A110 90 0 0 1 110 0 Q82 -16 55 0 Q27 -16 0 0 Q-27 -16 -55 0 Q-82 -16 -110 0Z" fill="${C.y}"/><path d="M0 -88 L0 0" stroke="${C.y2}" stroke-width="6"/><path d="M0 0 L0 80 q0 22 -22 22" fill="none" stroke="${C.white}" stroke-width="10" stroke-linecap="round"/></g>`,
+ podium:`${shadow(450,525,330,14)}
+   ${[[450,1,260,C.y],[290,2,200,C.white],[610,3,160,C.white],[130,4,120,C.line],[770,5,100,C.line]].map(([x,n,h,c])=>`<rect x="${x-70}" y="${510-h}" width="140" height="${h}" rx="10" fill="${c}"/><text x="${x}" y="${510-h+62}" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="52" fill="#0B1F3A">${n}</text>`).join('')}
+   <g transform="translate(450 140)"><path d="M-60 -40 h120 v40 q0 60 -60 60 q-60 0 -60 -60z" fill="${C.y}"/><path d="M-60 -20 q-40 0 -40 30 q0 30 40 30 M60 -20 q40 0 40 30 q0 30 -40 30" fill="none" stroke="${C.y}" stroke-width="10"/><rect x="-14" y="58" width="28" height="30" fill="${C.y2}"/><rect x="-46" y="86" width="92" height="18" rx="6" fill="${C.y2}"/></g>
+   <g transform="translate(770 300)"><circle r="62" fill="${C.red}"/><text y="22" text-anchor="middle" font-family="Inter Display" font-weight="900" font-size="64" fill="#fff">#6</text></g>`,
+ istana:`${shadow(450,525,330,14)}
+   <rect x="140" y="300" width="620" height="210" rx="6" fill="${C.white}"/>
+   <path d="M120 300 L450 190 L780 300Z" fill="${C.shade}"/><path d="M160 290 L450 200 L740 290Z" fill="${C.white}"/>
+   ${[200,280,360,540,620,700].map(x=>`<rect x="${x-14}" y="310" width="28" height="190" rx="6" fill="${C.shade}"/>`).join('')}
+   <rect x="400" y="380" width="100" height="130" rx="50" fill="${C.navy2}"/>
+   <rect x="130" y="500" width="640" height="16" rx="4" fill="${C.shade}"/>
+   <path d="M450 200 L450 110" stroke="${C.shade}" stroke-width="6"/><rect x="452" y="110" width="70" height="24" fill="${C.red}"/><rect x="452" y="134" width="70" height="24" fill="${C.white}"/>
+   ${[[110,180],[800,170]].map(([x,y])=>`<g transform="translate(${x} ${y})"><circle r="44" fill="${C.leaf}"/><circle cx="30" cy="20" r="36" fill="${C.leaf2}"/></g>`).join('')}`,
  naskah:`${shadow(450,525,300,14)}
    <g transform="translate(450 300) rotate(-6)">
    ${[0,1,2].map(i=>`<rect x="-300" y="${-120+i*90}" width="600" height="70" rx="12" fill="#E9C98A" stroke="#B8865A" stroke-width="4"/>

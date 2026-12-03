@@ -316,7 +316,25 @@ def make_reel(frames, out_mp4, durations, music=None, music_start=0, voiceover=N
     shutil.rmtree(tmp)
 
 
-def make_reel_motion(slides, out, durs, music, music_start, voiceover, w, h, label, root):
+def audio_args(voiceover, music, music_start, total, music_vol=0.14):
+    """Argumen ffmpeg audio: voice over saja, musik saja, atau voice over + musik pelan di bawahnya."""
+    if voiceover and music:
+        fc = (f"[1:a]adelay=300|300,apad[vo];"
+              f"[2:a]volume={music_vol},afade=t=in:st=0:d=0.8,"
+              f"afade=t=out:st={total - 2:.2f}:d=2[mu];"
+              f"[vo][mu]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]")
+        return (["-i", str(voiceover), "-ss", str(music_start), "-stream_loop", "-1", "-i", str(music)],
+                ["-map", "[a]"], ["-filter_complex", fc])
+    if voiceover:
+        return ["-i", str(voiceover)], ["-map", "1:a"], ["-af", "adelay=300|300,apad,loudnorm=I=-14:TP=-1.5"]
+    if music:
+        return (["-ss", str(music_start), "-i", str(music)], ["-map", "1:a"],
+                ["-af", f"afade=t=in:st=0:d=0.5,afade=t=out:st={total - 1.5}:d=1.5,loudnorm=I=-14:TP=-1.5"])
+    return ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"], ["-map", "1:a"], []
+
+
+def make_reel_motion(slides, out, durs, music, music_start, voiceover, w, h, label, root,
+                     music_vol=0.14):
     """Reel dengan latar Ken Burns, teks masuk bertahap, dan transisi bervariasi."""
     import motion
     data = []
@@ -331,18 +349,9 @@ def make_reel_motion(slides, out, durs, music, music_start, voiceover, w, h, lab
         data.append(dict(bg=bg, blocks=motion.split_blocks(fg, w, h), dur=dur))
     silent = out / "_motion.mp4"
     total = motion.render_video(data, w, h, silent)
-    if voiceover:
-        audio_in = ["-i", str(voiceover)]
-        af = ["-af", "adelay=300|300,apad,loudnorm=I=-14:TP=-1.5"]
-    elif music:
-        audio_in = ["-ss", str(music_start), "-i", str(music)]
-        af = ["-af", f"afade=t=in:st=0:d=0.5,afade=t=out:st={total - 1.5}:d=1.5,"
-                     "loudnorm=I=-14:TP=-1.5"]
-    else:
-        audio_in = ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]
-        af = []
+    audio_in, amap, af = audio_args(voiceover, music, music_start, total, music_vol)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(silent), *audio_in,
-                    "-map", "0:v", "-map", "1:a", "-t", str(total), "-c:v", "copy", *af,
+                    "-map", "0:v", *amap, "-t", str(total), "-c:v", "copy", *af,
                     "-c:a", "aac", "-b:a", "192k", "-ar", "44100", "-shortest",
                     "-movflags", "+faststart", str(out / "reel.mp4")], check=True)
     silent.unlink()
@@ -379,7 +388,7 @@ def main(path):
             vo = None
         if post.get("motion", True):
             make_reel_motion(slides, out, durs, music, post.get("music_start", 0), vo, w, h,
-                             post.get("label", ""), root)
+                             post.get("label", ""), root, post.get("music_vol", 0.14))
         else:
             make_reel(files, out / "reel.mp4", durs, music, post.get("music_start", 0), vo)
         # cover = slide hook
