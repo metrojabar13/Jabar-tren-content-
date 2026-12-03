@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- Konten pertama Jabar Arena: "Sejak Gibran mundur, MU nggak pernah menang" (carousel 7 slide 1080x1350).
+<!-- Konten pertama Jabar Arena: "Sejak Gibran mundur, MU nggak pernah menang" (carousel 6 slide 1080x1350).
      Gaya: bercanda + isu ramai Jabar/nasional, data tetap fakta & bersumber. -->
 <html lang="id"><head><meta charset="utf-8">
 <style>
@@ -47,7 +47,7 @@
   .eq{margin-top:46px;font:900 130px Barlow;font-style:italic;text-transform:uppercase;line-height:.9}
 </style></head><body>
 <script>
-const T=7;
+const T=6;
 const hd=(i,tag,red)=>`<div class="hd">${tag?`<span class="tag ${red?'r':''}">${tag}</span>`:'<span></span>'}<span class="pg">${String(i).padStart(2,'0')} / 0${T}</span></div>`;
 const foot=(src)=>`<div class="foot"><div class="src">${src}</div><img class="wm" src="../../brand/final/watermark.png"></div>`;
 const S=[
@@ -75,22 +75,15 @@ const S=[
  </div>
  <div class="tot"><div><div class="k">Gol MU</div><div class="v">1</div></div><div><div class="k">Kebobolan</div><div class="v rd">10</div></div></div>`,
  'Sumber: Premier League · laporan pertandingan ManUtd.com, Sky Sports, ESPN, Al Jazeera'],
-// 4 TAHU
-[`${hd(4,'Isu Jabar')}
- <h2>Perajin tahu Jabar<br><span class="y">juga mau mogok</span></h2>
- <p class="lead">Paguyuban perajin tahu tempe Jabar & Kota Bandung sepakat stop produksi <b>8–10 Desember</b>.</p>
- <div class="box">Gara-gara Gibran? Gara-gara MU? <b class="y">Bukan dua-duanya.</b></div>
- <p class="lead">Pemicunya: kedelai (hampir semua impor) mendekati <b>Rp12.000/kg</b>, rupiah melemah ke <b>Rp18.355/US$</b>.</p>`,
- 'Sumber: Paguyuban Tahu Tempe Kota Bandung & Pemkot Bandung via IDN Times Jabar, Pikiran Rakyat'],
 // 5 TWIST
-[`${hd(5,'Plot twist',true)}
+[`${hd(4,'Plot twist',true)}
  <h2>MU udah nggak<br><span class="y">menang duluan</span></h2>
  <div class="big">11</div>
  <p class="lead" style="margin-top:14px"><b>laga Liga Inggris berturut-turut tanpa menang.</b> Kemenangan terakhir: Agustus, lawan Ipswich di kandang.</p>
  <p class="lead">Artinya 8 laga tanpa menang <b class="y">sudah terjadi sebelum 12 November</b>. Justru itu alasan Carrick dipecat.</p>`,
  'Sumber: ESPN, ABC News (3/12/2026)'],
 // 6 ANALISIS
-[`${hd(6,'Jadi kenapa MU kalah?')}
+[`${hd(5,'Jadi kenapa MU kalah?')}
  <h2>Yang bisa<br><span class="y">dibuktikan</span></h2>
  <div style="margin-top:14px">
   <div class="li"><div class="n">3,3</div><div><b>Gol kebobolan per laga</b><span>10 gol dalam 3 laga era Pochettino. Lini belakang jebol.</span></div></div>
@@ -99,9 +92,9 @@ const S=[
  </div>`,
  'Sumber: dihitung dari hasil resmi Premier League; rekor via ESPN & ABC News'],
 // 7 PELAJARAN + CTA
-[`${hd(7,'Pelajaran hari ini')}
+[`${hd(6,'Pelajaran hari ini')}
  <div class="eq">Terjadi<br>bareng <span class="y">≠</span><br><span class="y">saling bikin.</span></div>
- <p class="lead">Korelasi bukan sebab-akibat. Gibran, MU, dan tahu cuma kebetulan satu musim apes.</p>
+ <p class="lead">Korelasi bukan sebab-akibat. Gibran mundur dan MU kalah cuma kebetulan terjadi di musim yang sama.</p>
  <div class="box"><b class="y">Laga berikutnya: MU vs Coventry, 5 Desember.</b><br>Rantai 11 laga putus nggak? Tebak skornya di komentar.</div>`,
  'Data dulu, baru debat. · Jabar Arena']
 ];
