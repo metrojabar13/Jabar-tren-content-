@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- Carousel tersemat "Kenapa Jabar Arena beda": 7 slide 1080x1350 -->
+<html lang="id"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(fonts/barlow-condensed-latin-900-italic.woff2);font-weight:900;font-style:italic}
+@font-face{font-family:BarlowB;src:url(fonts/barlow-condensed-latin-700-normal.woff2);font-weight:700}
+  :root{--navy:#0B1F3A;--navy2:#142E54;--line:#1f3a63;--yellow:#FFC72C;--grey:#8FA0B8;--red:#FF6B4A}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#000}
+  .s{width:1080px;height:1350px;background:var(--navy);position:relative;overflow:hidden;color:#fff;font-family:Inter,sans-serif;padding:80px 84px 0;margin-bottom:20px}
+  .s:before{content:"";position:absolute;right:-220px;top:-220px;width:700px;height:700px;border-radius:50%;
+     background:radial-gradient(circle,#142E54 0,#142E54 42%,transparent 70%)}
+  .s > *{position:relative}
+  .hd{display:flex;justify-content:space-between;align-items:center}
+  .tag{display:inline-block;background:var(--yellow);color:var(--navy);font:900 32px Barlow;font-style:italic;letter-spacing:1.5px;padding:8px 20px 6px;border-radius:8px;text-transform:uppercase}
+  .pg{font:700 28px BarlowB;letter-spacing:3px;color:var(--grey)}
+  .num{font:900 210px Barlow;font-style:italic;color:var(--yellow);line-height:.8;margin-top:40px}
+  h1{font:900 172px Barlow;font-style:italic;text-transform:uppercase;line-height:.86;margin-top:60px}
+  h2{font:900 112px Barlow;font-style:italic;text-transform:uppercase;line-height:.9;margin-top:22px}
+  .y{color:var(--yellow)}
+  .lead{font:500 44px Inter;line-height:1.38;color:#dfe6f0;margin-top:30px}
+  .foot{position:absolute;left:84px;right:84px;bottom:56px;border-top:2px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;align-items:center}
+  .wm{height:56px}
+  .swipe{font:700 30px BarlowB;letter-spacing:3px;color:var(--yellow);text-transform:uppercase}
+  .il{font:700 20px Inter;color:var(--red);border:2px solid var(--red);padding:4px 10px;border-radius:6px;display:inline-block;margin-top:34px}
+  /* kartu perbandingan */
+  .cmp{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}
+  .cmp .c{background:var(--navy2);border-radius:16px;padding:28px 30px}
+  .cmp .c .k{font:700 26px BarlowB;letter-spacing:2px;color:var(--grey);text-transform:uppercase}
+  .cmp .c .v{font:900 104px Barlow;font-style:italic;line-height:1;margin-top:8px}
+  .cmp .c.hi{outline:3px solid var(--yellow)}
+  .st{display:grid;grid-template-columns:1fr 200px 1fr;align-items:center;margin-top:18px;font:900 64px Barlow;font-style:italic}
+  .st .m{font:700 28px BarlowB;letter-spacing:2px;color:var(--grey);text-align:center;font-style:normal;text-transform:uppercase}
+  .st .r{text-align:right}
+  .moons{display:flex;gap:12px;margin-top:34px}
+  .list{margin-top:34px}
+  .li{display:flex;gap:26px;align-items:flex-start;padding:38px 0;border-bottom:2px solid var(--line)}
+  .li .ic{flex:none;width:66px;height:66px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
+  .li b{display:block;font:900 60px Barlow;font-style:italic;text-transform:uppercase;line-height:1}
+  .li span{font:500 35px Inter;color:var(--grey);line-height:1.35}
+  .rap{margin-top:44px;background:var(--navy2);border-radius:18px;padding:44px 40px}
+  .rap .bar{height:80px;border-radius:10px;overflow:hidden;display:flex;margin-top:18px;background:#0d2546}
+  .rap .bar i{display:block;height:100%}
+  .rap .lg{display:flex;gap:40px;margin-top:22px;font:700 36px BarlowB;letter-spacing:1px;text-transform:uppercase}
+  .dot{display:inline-block;width:20px;height:20px;border-radius:5px;margin-right:10px;vertical-align:-2px}
+  .cta{margin-top:44px;display:grid;gap:18px}
+  .cta div{background:var(--navy2);border-radius:16px;padding:34px 36px;font:900 62px Barlow;font-style:italic;text-transform:uppercase;display:flex;align-items:center;gap:22px}
+  .cta div span{font:900 54px Barlow;color:var(--yellow);width:56px}
+</style></head><body>
+<script>
+const moon=(on,s=110)=>`<svg width="${s}" height="${s}" viewBox="0 0 30 30"><defs><mask id="mm${on?1:0}"><rect width="30" height="30" fill="#fff"/><circle cx="20" cy="10" r="11" fill="#000"/></mask></defs><circle cx="14" cy="16" r="12" fill="${on?'#FFC72C':'#2a4672'}" mask="url(#mm${on?1:0})"/></svg>`;
+const check=`<svg width="30" height="30" viewBox="0 0 34 34"><path d="M7 18 l7 7 l13 -15" fill="none" stroke="#0B1F3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const T=7;
+const hd=(i,tag)=>`<div class="hd">${tag?`<span class="tag">${tag}</span>`:'<span></span>'}<span class="pg">${String(i).padStart(2,'0')} / 0${T}</span></div>`;
+const foot=(i)=>`<div class="foot"><img class="wm" src="final/watermark.png"><span class="swipe">${i<T?'Geser →':'Simpan · Bagikan'}</span></div>`;
+const S=[
+// 1 COVER
+`<img src="final/ikon-radar.png" style="position:absolute;right:-150px;bottom:150px;width:440px;opacity:.3;border-radius:50%">${hd(1)}
+ <h1>Kenapa<br><span class="y">Jabar Arena</span><br>beda?</h1>
+ <p class="lead" style="font-size:50px;margin-top:54px;max-width:720px">Kebanyakan akun bola ngasih tahu <b>skornya</b>.<br>Kami ngasih tahu <b class="y">kenapa</b> skornya begitu.</p>
+ <p class="lead" style="color:var(--grey);font-size:40px;margin-top:40px">5 hal yang jadi pegangan kami ↓</p>`,
+// 2 DATA DULU
+`${hd(2,'Beda #1')}
+ <h2>Data dulu,<br><span class="y">baru debat</span></h2>
+ <p class="lead">Skor cuma ujung cerita. Kami bongkar angka di baliknya.</p>
+ <span class="il">ILUSTRASI · ANGKA FIKTIF</span>
+ <div class="cmp" style="margin-top:18px">
+   <div class="c"><div class="k">Yang kamu lihat · skor</div><div class="v">1 – 0</div></div>
+   <div class="c hi"><div class="k">Yang kami baca · xG</div><div class="v y">0,4 – 2,1</div></div>
+ </div>
+ <div class="st"><span>3</span><span class="m">tembakan</span><span class="r">18</span></div>
+ <div class="st"><span>31%</span><span class="m">penguasaan</span><span class="r">69%</span></div>
+ <p class="lead" style="margin-top:26px">Tim yang menang belum tentu main lebih baik. <b class="y">Itu yang kami jelaskan.</b></p>`,
+// 3 JADWAL WIB
+`${hd(3,'Beda #2')}
+ <h2>Jadwal WIB +<br><span class="y">Indeks Begadang</span></h2>
+ <p class="lead">Semua jadwal liga top & Liga 1 dalam jam WIB. Laga dini hari kami nilai 1–5 bulan: layak begadang atau mending tidur?</p>
+ <div class="moons">${[1,1,1,1,1].map(o=>moon(o)).join('')}</div>
+ <p class="lead" style="margin-top:30px;font-size:40px">Dihitung dari <b>form</b>, <b>head-to-head</b>, <b>rata-rata gol</b> & <b>gengsi laga</b>.</p>
+ <p class="lead" style="font-size:38px;color:var(--grey);margin-top:40px">Terbit tiap Jumat (akhir pekan) & Selasa (Liga Champions).</p>`,
+// 4 RAPOR
+`${hd(4,'Beda #3')}
+ <h2>Prediksi meleset?<br><span class="y">Kami umumkan.</span></h2>
+ <p class="lead">Tiap akhir bulan kami buka <b>Rapor Prediksi</b>: berapa yang benar, berapa yang salah, per liga. Tanpa disembunyikan.</p>
+ <div class="rap">
+   <div style="font:700 32px BarlowB;letter-spacing:2px;color:var(--grey);text-transform:uppercase">Contoh tampilan rapor · ilustrasi</div>
+   <div class="bar"><i style="width:58%;background:var(--yellow)"></i><i style="width:42%;background:var(--red)"></i></div>
+   <div class="lg"><span><span class="dot" style="background:var(--yellow)"></span>Benar</span><span><span class="dot" style="background:var(--red)"></span>Meleset</span></div>
+ </div>
+ <p class="lead" style="font-size:38px;color:var(--grey);margin-top:40px">Rapor pertama terbit akhir bulan ini. Cek di highlight <b style="color:#fff">Rapor Prediksi</b>.</p>`,
+// 5 NETRAL & BERSUMBER
+`${hd(5,'Beda #4')}
+ <h2>Netral &<br><span class="y">selalu bersumber</span></h2>
+ <div class="list">
+  <div class="li"><div class="ic">${check}</div><div><b>Bukan akun fans</b><span>Tim kesayangan main jelek? Kami bilang, pakai data.</span></div></div>
+  <div class="li"><div class="ic">${check}</div><div><b>Sumber di tiap slide</b><span>Setiap angka ada asalnya, lihat baris paling bawah.</span></div></div>
+  <div class="li" style="border:0"><div class="ic">${check}</div><div><b>Koreksi terbuka</b><span>Salah data kami perbaiki di depan, bukan dihapus diam-diam.</span></div></div>
+ </div>`,
+// 6 ANTI JUDOL + ALAT
+`${hd(6,'Beda #5')}
+ <h2>Anti judi online,<br><span class="y">jujur soal alat</span></h2>
+ <div class="list">
+  <div class="li"><div class="ic" style="background:var(--red)">${check}</div><div><b>Tanpa odds, tanpa taruhan</b><span>Prediksi kami buat bahan diskusi. Endorse situs judi selalu kami tolak.</span></div></div>
+  <div class="li"><div class="ic">${check}</div><div><b>Uji alat per budget</b><span>Sepatu, raket, bola: kelebihan dan kekurangannya, termasuk merek lokal.</span></div></div>
+  <div class="li" style="border:0"><div class="ic">${check}</div><div><b>Label jelas</b><span>Yang dibayar ditandai KERJA SAMA. Pilihan sendiri ditandai PILIHAN REDAKSI.</span></div></div>
+ </div>`,
+// 7 CTA
+`${hd(7)}
+ <h1 style="font-size:150px;margin-top:60px">Debat boleh,<br><span class="y">bawa data.</span></h1>
+ <div class="cta">
+  <div><span>1</span>Ikuti @jabar_arena</div>
+  <div><span>2</span>Nyalakan notifikasi</div>
+  <div><span>3</span>Simpan post ini</div>
+ </div>
+ <p class="lead" style="margin-top:44px;font-size:48px">Liga mana yang mau kami bedah duluan? <b class="y">Tulis di komentar.</b></p>`
+];
+document.body.innerHTML=S.map((h,i)=>`<div class="s" id="s${i+1}">${h}${foot(i+1)}</div>`).join('');
+</script>
+</body></html>

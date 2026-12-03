@@ -66,3 +66,10 @@ File: `brand/story-mulai-sini/slide-01.png` s.d. `slide-05.png` (1080×1920). Su
 
 Upload urut 01 → 05 sebagai story, lalu masukkan ke highlight **Mulai Sini** dengan sampul `brand/highlight/mulai-sini.png`.
 Konten diletakkan di area aman (tidak tertutup nama akun di atas & kolom balas di bawah); stiker taruh di ruang kosong bagian bawah tiap slide.
+
+## Post tersemat #1: "Kenapa Jabar Arena beda" (sudah jadi)
+
+Carousel 7 slide `brand/carousel-kenapa-beda/slide-01.png` s.d. `slide-07.png` (1080×1350), caption di `caption.txt`.
+Alur: cover (hook) → 5 pembeda (data dulu, jadwal WIB + Indeks Begadang, rapor prediksi terbuka, netral & bersumber, anti judol + uji alat jujur) → ajakan ikuti/notif/simpan + pertanyaan komentar.
+Posting sebagai post pertama, lalu **sematkan (pin)**. Stiker tautan di slide 05 story "Mulai Sini" diarahkan ke post ini.
+Catatan: slide 02 (skor 1-0 vs xG) dan slide 04 (bar rapor) berlabel ilustrasi/angka fiktif; biarkan labelnya.
