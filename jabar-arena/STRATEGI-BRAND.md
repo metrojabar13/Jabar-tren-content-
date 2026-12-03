@@ -202,6 +202,17 @@ Contoh:
 
 **Metrik yang paling penting:** *simpan* dan *bagikan* (tanda konten bernilai), bukan suka. Komentar debat yang sehat = tanda positioning berhasil.
 
+
+## Gaya konten: bercanda + isu yang lagi ramai, data tetap fakta
+
+Setiap konten boleh dibuka dengan lelucon yang mengaitkan olahraga dengan isu yang sedang ramai di Jabar/nasional (contoh pertama: "Sejak Gibran mundur, MU nggak pernah menang", `konten/2026-12-03-mu-gibran/`). Aturannya:
+1. **Lucunya di pembingkaian, bukan di fakta.** Semua angka, tanggal, dan kejadian harus benar dan punya sumber yang bisa dicek.
+2. **Jangan klaim sebab-akibat palsu.** Kalau dua hal cuma kebetulan, katakan kebetulan. Idealnya leluconnya dibalik dengan data (korelasi ≠ sebab-akibat).
+3. **Tertawakan situasinya, bukan orangnya.** Tidak menghina tokoh, suku, agama, suporter, atau korban. Tidak memihak politik.
+4. **Isu sensitif dilewati:** bencana dengan korban, kriminal, SARA, kesehatan orang.
+5. **Label** `ANALISIS · BERCANDA DIKIT` di cover supaya jelas nadanya.
+6. **Sumber per slide + `CATATAN.md` per konten** berisi daftar URL dan checklist verifikasi sebelum tayang.
+
 ## 10. Yang harus dihindari
 - Konten highlight, cuplikan gol, rekap momen, "breaking news" skor. Itu wilayah akun lain.
 - Ikut-ikutan berita transfer/rumor tanpa sumber.
