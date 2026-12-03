@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1600px;background:#050509;color:#F5F3EE;font-family:Inter,sans-serif;padding:56px}
+  h1{font:900 44px 'Inter Display';letter-spacing:-1.5px}
+  .sub{color:#8C8CA1;font-size:18px;margin-top:6px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+  .card{background:#0B0B12;border:1px solid #23233a;border-radius:24px;padding:30px}
+  .lab{font:800 13px Inter;letter-spacing:3px;color:#A996FF;text-transform:uppercase}
+  .name{font:900 28px 'Inter Display';margin:6px 0 22px}
+  .rowl{display:flex;align-items:center;gap:22px}
+  .wm{font:900 40px 'Inter Display';letter-spacing:-1.5px;margin-top:24px}
+  .cap{color:#8C8CA1;font-size:14px;line-height:1.55;margin-top:12px}
+  .pal{display:flex;gap:12px;margin-top:36px}
+  .s{flex:1;height:110px;border-radius:16px;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;font:700 14px Inter}
+  .s small{font:500 12px 'DejaVu Sans Mono';opacity:.85}
+</style></head><body>
+<h1>Logo Heatmap · 3 varian tanpa Volt</h1>
+<div class="sub">Pilih satu, coach langsung bikin file final (foto profil, watermark, template).</div>
+<div class="grid" id="g"></div>
+
+<div class="pal">
+  <div class="s" style="background:#0B0B12;border:1px solid #2a2a44">Ink<small>#0B0B12 · latar</small></div>
+  <div class="s" style="background:#17172A">Ink 2<small>#17172A · panel</small></div>
+  <div class="s" style="background:#7B5CFF">Ultraviolet<small>#7B5CFF · warna utama</small></div>
+  <div class="s" style="background:#A996FF;color:#0B0B12">Lavender<small>#A996FF · angka kunci</small></div>
+  <div class="s" style="background:#F5F3EE;color:#0B0B12">Paper<small>#F5F3EE · teks</small></div>
+  <div class="s" style="background:#FF6A3D">Bara<small>#FF6A3D · kejutan/minus</small></div>
+</div>
+
+<script>
+// layout 3x4: nilai 0..3 (0 dingin, 3 paling panas)
+const heat=[[0,1,2,1],[1,2,3,2],[0,1,2,0]];
+const V={
+ A:{lab:'Varian A · rekomendasi coach',name:'"Ungu Panas"',bg:'#17172A',
+    c:[['#F5F3EE',.10],['#F5F3EE',.22],['#7B5CFF',1],['#F5F3EE',1]],
+    wm:'jabar<span style="color:#A996FF">arena</span>',
+    cap:'Zona terpanas putih, sekitarnya ungu. Tenang, elegan, paling "analis". Tulisan: jabar putih + arena lavender.'},
+ B:{lab:'Varian B',name:'"Bara"',bg:'#17172A',
+    c:[['#F5F3EE',.10],['#7B5CFF',.55],['#7B5CFF',1],['#FF6A3D',1]],
+    wm:'jabar<span style="color:#FF6A3D">arena</span>',
+    cap:'Logika heatmap asli: ungu dingin → oranye bara di titik paling panas. Lebih enerjik dan sporty.'},
+ C:{lab:'Varian C',name:'"Monokrom"',bg:'#7B5CFF',
+    c:[['#0B0B12',.18],['#0B0B12',.35],['#F5F3EE',.55],['#F5F3EE',1]],
+    wm:'jabar<span style="color:#7B5CFF">arena</span>',
+    cap:'Latar ungu penuh, kotak hitam-putih. Paling mencolok di daftar followers, tetap minimalis.'}
+};
+function svg(v,size){let r='';heat.forEach((row,y)=>row.forEach((h,x)=>{const[c,o]=v.c[h];
+ r+=`<rect x="${x*32}" y="${y*34}" width="28" height="30" rx="7" fill="${c}" opacity="${o}"/>`}));
+ return `<svg width="${size}" height="${size}" viewBox="0 0 220 220"><circle cx="110" cy="110" r="110" fill="${v.bg}"/><g transform="translate(48,60)">${r}</g></svg>`}
+document.getElementById('g').innerHTML=Object.values(V).map(v=>`<div class="card"><div class="lab">${v.lab}</div><div class="name">${v.name}</div>
+<div class="rowl">${svg(v,180)}${svg(v,64)}${svg(v,40)}</div><div class="wm">${v.wm}</div><p class="cap">${v.cap}</p></div>`).join('');
+</script>
+</body></html>
