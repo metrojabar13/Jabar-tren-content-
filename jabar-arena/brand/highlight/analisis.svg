@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <rect width="1080" height="1920" fill="#0B1F3A"/>
+  <circle cx="540" cy="960" r="420" fill="#142E54"/>
+  <g transform="translate(540 960) scale(2.7) translate(-110 -112)">
+    <rect x="46" y="120" width="26" height="54" rx="6" fill="#FFFFFF" fill-opacity=".3"/>
+    <rect x="86" y="96" width="26" height="78" rx="6" fill="#FFFFFF" fill-opacity=".3"/>
+    <rect x="126" y="108" width="26" height="66" rx="6" fill="#FFFFFF" fill-opacity=".3"/>
+    <rect x="166" y="70" width="26" height="104" rx="6" fill="#FFFFFF" fill-opacity=".3"/>
+    <polyline points="59,100 99,74 139,88 179,46" fill="none" stroke="#FFC72C" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="59" cy="100" r="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/><circle cx="99" cy="74" r="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/><circle cx="139" cy="88" r="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/><circle cx="179" cy="46" r="12" fill="#FFC72C" />
+    <line x1="36" y1="184" x2="200" y2="184" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round"/></g></svg>

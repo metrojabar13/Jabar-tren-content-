@@ -170,15 +170,11 @@ Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun l
 
 ## 7. Profil Instagram
 
-- **Nama (bisa dicari):** `Jabar Arena | Analisis Bola & Olahraga`
-- **Bio:**
-  ```
-  Data dulu, baru debat. 📊
-  EPL · Serie A · UCL · Liga 1 · Olahraga Jabar
-  Jadwal WIB · Indeks Begadang · Uji Alat
-  Netral. Bersumber. Anti judi online.
-  ```
-- **Highlight profil (ikon radar, kuning di navy):** `Jadwal` · `Rapor Prediksi` · `Uji Alat` · `Atlet Jabar` · `Koreksi` · `Kerja Sama`
+Detail lengkap (nama, 2 versi bio, isi tiap highlight): **`PROFIL-IG.md`**. Sampul highlight: `brand/highlight/`.
+
+- **Nama:** `Jabar Arena | Analisis Bola & Data`
+- **Bio:** "Data dulu, baru debat. 📊 / Analisis EPL · UCL · Serie A · Liga 1 · olahraga Jabar / Jadwal WIB + Indeks Begadang 🌙 / Netral · bersumber · anti judol"
+- **Highlight:** Mulai Sini · Jadwal WIB · Rapor Prediksi · Analisis · Uji Alat · Koreksi · Olahraga Jabar
 - **3 post tersemat:**
   1. Perkenalan: "Kenapa Jabar Arena beda" (carousel)
   2. Rapor Prediksi bulan ini
