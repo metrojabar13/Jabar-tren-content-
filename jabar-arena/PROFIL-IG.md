@@ -59,7 +59,7 @@ File: `brand/story-mulai-sini/slide-01.png` s.d. `slide-05.png` (1080×1920). Su
 | Slide | Isi | Stiker yang ditambahkan saat upload |
 |---|---|---|
 | 01 | Ini Jabar Arena: siapa kami + "Data dulu, baru debat" | – |
-| 02 | "Olahraga dunia, rasa Jabar": liga top Eropa, Liga 1, timnas, olahraga Jabar; tanpa highlight & gosip | Polling: "Paling sering nonton liga apa?" (Inggris / Champions) |
+| 02 | "Olahraga dunia, dalam angka": liga top Eropa, Liga 1, timnas, olahraga Jabar; tanpa highlight & gosip | Polling: "Paling sering nonton liga apa?" (Inggris / Champions) |
 | 03 | Jadwal 5 postingan harian (WIB) | Stiker pengingat/alarm opsional |
 | 04 | Indeks Begadang: 1–5 bulan dari form, H2H, rata-rata gol, gengsi | Slider emoji 🌙 "Seberapa sering kamu begadang nonton bola?" |
 | 05 | Janji kami: netral, bersumber, rapor terbuka, koreksi terbuka, anti judol | Stiker tautan ke post tersemat "Kenapa Jabar Arena beda" |
