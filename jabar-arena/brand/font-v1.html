@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(fonts/barlow-condensed-latin-900-italic.woff2)}
+@font-face{font-family:Saira;src:url(fonts/saira-condensed-latin-900-normal.woff2)}
+@font-face{font-family:Anton;src:url(fonts/anton-latin-400-normal.woff2)}
+@font-face{font-family:BigShoulders;src:url(fonts/big-shoulders-display-latin-900-normal.woff2)}
+@font-face{font-family:Teko;src:url(fonts/teko-latin-700-normal.woff2)}
+@font-face{font-family:Chakra;src:url(fonts/chakra-petch-latin-700-italic.woff2)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1600px;background:#06111F;color:#fff;font-family:Inter,sans-serif;padding:56px}
+  h1{font:900 44px 'Inter Display';letter-spacing:-1.5px}
+  .sub{color:#8FA0B8;font-size:18px;margin-top:6px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+  .card{background:#071425;border:1px solid #1f3a63;border-radius:24px;padding:28px}
+  .lab{font:800 13px Inter;letter-spacing:3px;color:#FFC72C;text-transform:uppercase}
+  .name{font:800 20px Inter;margin:6px 0 20px;color:#fff}
+  .lock{display:flex;align-items:center;gap:14px}
+  .t{line-height:.86;text-transform:uppercase}
+  .stat{display:flex;align-items:baseline;gap:12px;margin-top:20px;color:#8FA0B8;font-size:13px}
+  .cap{color:#8FA0B8;font-size:14px;line-height:1.5;margin-top:14px}
+</style></head><body>
+<h1>Font sporty untuk logo Radar "Simpul Data"</h1>
+<div class="sub">Semua font gratis (lisensi OFL, boleh dipakai komersial). Warna tetap keluarga Jabar Tren.</div>
+<div class="grid" id="g"></div>
+<script>
+const Y='#FFC72C',W='#FFFFFF',N='#0B1F3A';
+const cx=110,cy=110,R=70,a=i=>(-90+i*60)*Math.PI/180;
+const P=(v)=>v.map((k,i)=>[cx+k*R*Math.cos(a(i)),cy+k*R*Math.sin(a(i))]);
+const S=p=>p.map(q=>q.join(',')).join(' ');
+function node(){let g='';[1,.66,.33].forEach(k=>P([k,k,k,k,k,k]).forEach(([x,y])=>g+=`<circle cx="${x}" cy="${y}" r="${k==1?4.5:3.5}" fill="${W}" fill-opacity=".4"/>`));
+  const p=P([.92,.86,.6,.48,.58,.82]);
+  g+=`<polygon points="${S(p)}" fill="${W}" fill-opacity=".08" stroke="${Y}" stroke-width="9" stroke-linejoin="round"/>`;
+  p.forEach(([x,y],i)=>g+=`<circle cx="${x}" cy="${y}" r="${i==0?13:8}" fill="${i==0?Y:W}" ${i==0?'':`stroke="${N}" stroke-width="4"`}/>`);return g;}
+const F=[
+ {lab:'Opsi 1 · rekomendasi coach',name:'Barlow Condensed Black Italic',ff:'Barlow',fs:'normal',sz:52,ls:0,
+  cap:'Rapat, tebal, miring seperti nomor punggung & grafis siaran olahraga. Tetap enak dibaca untuk statistik panjang.'},
+ {lab:'Opsi 2',name:'Saira Condensed Black (miring)',ff:'Saira',fs:'italic',sz:52,ls:0,
+  cap:'Sudut agak kotak, nuansa motorsport & e-sport. Modern dan teknis, cocok dengan citra data.'},
+ {lab:'Opsi 3',name:'Anton (miring)',ff:'Anton',fs:'italic',sz:48,ls:.5,
+  cap:'Paling tebal & padat, gaya poster pertandingan. Sangat kuat di judul, terlalu berat untuk teks panjang.'},
+ {lab:'Opsi 4',name:'Big Shoulders Display Black',ff:'BigShoulders',fs:'normal',sz:56,ls:1,
+  cap:'Terinspirasi papan nama stadion & kota industri. Tegak, maskulin, khas dan jarang dipakai akun lain.'},
+ {lab:'Opsi 5',name:'Teko Bold',ff:'Teko',fs:'normal',sz:64,ls:1,
+  cap:'Gaya angka papan skor/jam pertandingan. Paling "scoreboard", cocok untuk skor & angka besar.'},
+ {lab:'Opsi 6',name:'Chakra Petch Bold Italic',ff:'Chakra',fs:'normal',sz:44,ls:0,
+  cap:'Sudut terpotong ala jersey & game olahraga. Paling futuristik dan anak muda.'}
+];
+document.getElementById('g').innerHTML=F.map(f=>{
+ const st=`font-family:${f.ff};font-style:${f.fs};letter-spacing:${f.ls}px`;
+ return `<div class="card"><div class="lab">${f.lab}</div><div class="name">${f.name}</div>
+ <div class="lock"><svg width="120" height="120" viewBox="0 0 220 220"><circle cx="110" cy="110" r="110" fill="${N}"/>${node()}</svg>
+ <div class="t" style="${st};font-size:${f.sz}px">Jabar<br><span style="color:${Y}">Arena</span>.</div></div>
+ <div class="lock" style="margin-top:18px"><div class="t" style="${st};font-size:${f.sz*0.62}px;white-space:nowrap">Jabar <span style="color:${Y}">Arena</span></div></div>
+ <div class="stat"><span style="${st};font-size:${f.sz*1.15}px;color:${Y};line-height:1">2-1 · 62,4%</span></div>
+ <p class="cap">${f.cap}</p></div>`}).join('');
+</script>
+</body></html>
