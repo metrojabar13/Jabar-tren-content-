@@ -1,6 +1,6 @@
 # @jabar_arena: Strategi Brand & Positioning v1
 
-Brand board visual: `jabar-arena/brand/brand-board.png` (sumber: `brand-board.html`).
+Logo & warna final: `jabar-arena/brand/logo-v4.png` (sumber: `logo-v4.html`). Board lama (`brand-board`, `logo-v2`, `logo-v3`) hanya arsip.
 
 ---
 
@@ -61,22 +61,22 @@ Analogi buat followers: *"Arena-nya dunia, tribunnya di Jabar."*
 
 ## 3. Identitas visual
 
-### Logo
-- **Logo A "Tribun Data" (utama):** elips arena dilihat dari tribun, tiga batang statistik di dalamnya, batang ketiga warna lime menembus arena. Artinya: angka kunci yang menonjol dari pertandingan. Dipakai untuk foto profil.
-- **Logo B "Monogram JA" (sekunder):** huruf J+A, palang A diganti garis tren naik oranye. Dipakai untuk watermark pojok slide, stiker, dan ikon highlight.
-- **Wordmark:** `JABAR` putih + `ARENA` lime, Inter Display Black Italic.
+### Logo (final arah: Heatmap, warna keluarga Jabar Tren)
+Lihat `brand/logo-v4.png`.
+- **Ikon Heatmap:** lapangan dibagi 12 zona (3×4) seperti heatmap analis. Zona dingin navy/putih transparan, satu zona terpanas **kuning** = "di sinilah laga ditentukan". Bisa dianimasikan di Reels.
+- **Wordmark:** `jabar` putih + `arena` kuning + titik putih, bertumpuk, huruf Inter Display Black, sama persis gaya logo @jabar_tren.
+- **Satu keluarga dengan Jabar Tren:** warna & huruf sama, ikon beda (Jabar Tren = pin lokasi, Jabar Arena = heatmap), jadi tidak tertukar.
+- Varian cadangan: B "Kuning Panas" (zona makin panas makin kuning), C "Latar Kuning" (latar kuning, kotak navy).
 
-### Warna
+### Warna (mengikuti Jabar Tren)
 | Nama | HEX | Porsi | Fungsi |
 |---|---|---|---|
-| Malam Stadion | `#0A1628` | 60% | Latar utama |
-| Biru Tribun | `#13294B` | 20% | Panel, kartu, tabel |
-| Putih Kapur | `#F4F6F8` | 12% | Teks utama |
-| Lime Skor | `#C8F03C` | 6% | **Hanya** angka kunci, label kategori |
-| Oranye Kartu | `#FF6B2C` | 2% | Kejutan, kekalahan, rekor negatif |
-| Abu Statistik | `#8A96A8` | – | Sumber, catatan kecil |
-
-Sengaja tidak memakai biru Persib atau merah-putih supaya akun terlihat netral dan diterima semua suporter.
+| Navy | `#0B1F3A` | 60% | Latar utama |
+| Navy 2 | `#142E54` | 20% | Panel, kartu, tabel |
+| Putih | `#FFFFFF` | 12% | Teks utama |
+| Kuning | `#FFC72C` | 6% | **Hanya** angka kunci, label kategori, zona panas |
+| Abu Biru | `#8FA0B8` | – | Sumber, catatan kecil |
+| Merah Bata | `#FF6B4A` | 2% | Kejutan, kekalahan, rekor negatif (pakai sedikit) |
 
 ### Tipografi (semua gratis, Google Fonts)
 - Judul & skor: **Inter Display Black Italic** (alternatif: Anton)
@@ -85,7 +85,7 @@ Sengaja tidak memakai biru Persib atau merah-putih supaya akun terlihat netral d
 
 ### Aturan desain
 1. Satu slide = satu angka besar + satu kalimat. Grafik hanya pendukung.
-2. Label kategori pill lime di kiri atas: `ANGKA PEKAN INI`, `JADWAL`, `HASIL`, `PREDIKSI`, `UJI ALAT`, `RAPOR`.
+2. Label kategori pill kuning di kiri atas: `ANGKA PEKAN INI`, `JADWAL`, `HASIL`, `PREDIKSI`, `UJI ALAT`, `RAPOR`.
 3. **Baris sumber + logo wajib di setiap slide bawah.**
 4. Feed 4:5 (1080×1350), Reels/Story 9:16 (1080×1920).
 5. Foto pemain hanya dari sumber resmi/berlisensi dengan kredit. Default visual: ilustrasi, siluet, papan taktik, grafik.
@@ -171,7 +171,7 @@ Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun l
   Jadwal WIB · Indeks Begadang · Uji Alat
   Netral. Bersumber. Anti judi online.
   ```
-- **Highlight (ikon logo B, warna lime di navy):** `Jadwal` · `Rapor Prediksi` · `Uji Alat` · `Atlet Jabar` · `Koreksi` · `Kerja Sama`
+- **Highlight profil (ikon heatmap, kuning di navy):** `Jadwal` · `Rapor Prediksi` · `Uji Alat` · `Atlet Jabar` · `Koreksi` · `Kerja Sama`
 - **3 post tersemat:**
   1. Perkenalan: "Kenapa Jabar Arena beda" (carousel)
   2. Rapor Prediksi bulan ini

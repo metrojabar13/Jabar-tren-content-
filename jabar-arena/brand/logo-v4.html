@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1600px;background:#06111F;color:#fff;font-family:Inter,sans-serif;padding:56px}
+  h1{font:900 44px 'Inter Display';letter-spacing:-1.5px}
+  .sub{color:#8FA0B8;font-size:18px;margin-top:6px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+  .card{background:#071425;border:1px solid #1f3a63;border-radius:24px;padding:30px}
+  .lab{font:800 13px Inter;letter-spacing:3px;color:#FFC72C;text-transform:uppercase}
+  .name{font:900 28px 'Inter Display';margin:6px 0 22px}
+  .rowl{display:flex;align-items:center;gap:22px}
+  .cap{color:#8FA0B8;font-size:14px;line-height:1.55;margin-top:16px}
+  .fam{display:flex;gap:40px;align-items:center;margin-top:32px;background:#071425;border:1px solid #1f3a63;border-radius:24px;padding:30px}
+  .pal{display:flex;gap:12px;margin-top:28px}
+  .s{flex:1;height:110px;border-radius:16px;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;font:700 14px Inter}
+  .s small{font:500 12px 'DejaVu Sans Mono';opacity:.85}
+</style></head><body>
+<h1>Logo Heatmap · warna keluarga Jabar Tren</h1>
+<div class="sub">Navy #0B1F3A · Navy 2 #142E54 · Kuning #FFC72C · Putih. Tanpa volt, tanpa ungu.</div>
+<div class="grid" id="g"></div>
+
+<div class="fam">
+  <div style="font:800 13px Inter;letter-spacing:3px;color:#FFC72C;width:180px">SATU KELUARGA</div>
+  <img src="../../aset/logo/b-wordmark.png" style="width:170px;height:170px;border-radius:50%">
+  <div id="famA"></div>
+  <p class="cap" style="max-width:520px;margin:0">Jabar Tren = berita & tren Jabar (ikon pin lokasi). Jabar Arena = data olahraga (ikon heatmap). Warna & huruf sama, ikon berbeda: followers langsung tahu ini satu keluarga, tapi tidak tertukar.</p>
+</div>
+
+<div class="pal">
+  <div class="s" style="background:#0B1F3A;border:1px solid #2a4a78">Navy<small>#0B1F3A · latar</small></div>
+  <div class="s" style="background:#142E54">Navy 2<small>#142E54 · panel</small></div>
+  <div class="s" style="background:#FFC72C;color:#0B1F3A">Kuning<small>#FFC72C · angka kunci</small></div>
+  <div class="s" style="background:#FFFFFF;color:#0B1F3A">Putih<small>#FFFFFF · teks</small></div>
+  <div class="s" style="background:#8FA0B8;color:#0B1F3A">Abu Biru<small>#8FA0B8 · sumber/catatan</small></div>
+  <div class="s" style="background:#FF6B4A">Merah Bata<small>#FF6B4A · minus/kejutan (sedikit)</small></div>
+</div>
+
+<script>
+const heat=[[0,1,2,1],[1,2,3,2],[0,1,2,0]];
+function cells(c,tx=48,ty=60){let r='';heat.forEach((row,y)=>row.forEach((h,x)=>{const[f,o]=c[h];
+ r+=`<rect x="${x*32}" y="${y*34}" width="28" height="30" rx="7" fill="${f}" opacity="${o}"/>`}));return `<g transform="translate(${tx},${ty})">${r}</g>`}
+const V={
+ A:{lab:'Varian A · rekomendasi coach',name:'"Ikon + Wordmark"',bg:'#0B1F3A',ring:'#142E54',
+    c:[['#FFFFFF',.10],['#FFFFFF',.28],['#FFFFFF',.85],['#FFC72C',1]],
+    cap:'Heatmap navy-putih dengan satu zona kuning. Di bawahnya "jabar arena." bertumpuk seperti logo Jabar Tren. Paling serasi sekeluarga.'},
+ B:{lab:'Varian B',name:'"Kuning Panas"',bg:'#0B1F3A',ring:'#142E54',
+    c:[['#FFFFFF',.10],['#FFC72C',.35],['#FFC72C',.7],['#FFC72C',1]],
+    cap:'Semakin panas semakin kuning. Paling "heatmap", lebih ramai dan enerjik.'},
+ C:{lab:'Varian C',name:'"Latar Kuning"',bg:'#FFC72C',ring:'#FFC72C',
+    c:[['#0B1F3A',.15],['#0B1F3A',.35],['#0B1F3A',.7],['#0B1F3A',1]],
+    cap:'Kebalikan Jabar Tren: latar kuning, kotak navy. Paling mencolok dan langsung beda dari Jabar Tren di daftar akun.'}
+};
+function avatar(v,size,withWord){
+ const icon = withWord
+  ? cells(v.c,64,36).replace('translate(64,36)','translate(72,40) scale(.6)')
+  : cells(v.c);
+ const word = withWord ? `<text x="70" y="140" font-family="Inter Display" font-weight="900" font-size="38" letter-spacing="-2" fill="${v.bg==='#FFC72C'?'#0B1F3A':'#fff'}">jabar</text>
+   <text x="70" y="174" font-family="Inter Display" font-weight="900" font-size="38" letter-spacing="-2" fill="${v.bg==='#FFC72C'?'#0B1F3A':'#FFC72C'}">arena<tspan fill="${v.bg==='#FFC72C'?'#0B1F3A':'#fff'}">.</tspan></text>`:'';
+ return `<svg width="${size}" height="${size}" viewBox="0 0 220 220"><circle cx="110" cy="110" r="110" fill="${v.bg}"/>${icon}${word}</svg>`}
+document.getElementById('g').innerHTML=Object.values(V).map(v=>`<div class="card"><div class="lab">${v.lab}</div><div class="name">${v.name}</div>
+<div class="rowl">${avatar(v,170,false)}${avatar(v,64,false)}${avatar(v,40,false)}</div>
+<div class="rowl" style="margin-top:18px">${avatar(v,170,true)}<div style="font:900 38px 'Inter Display';letter-spacing:-1.5px;line-height:1">jabar<br><span style="color:#FFC72C">arena</span>.</div></div>
+<p class="cap">${v.cap}</p></div>`).join('');
+document.getElementById('famA').innerHTML=avatar(V.A,170,true);
+</script>
+</body></html>
