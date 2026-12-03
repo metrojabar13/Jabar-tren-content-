@@ -128,7 +128,7 @@ Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun l
 
 ### Template single post (dibuat sekali, pakai terus)
 1. **Kartu Angka**: 1 angka raksasa + 1 kalimat + grafik batang kecil.
-2. **Head-to-Head**: dua tim/pemain, 5 baris statistik, pemenang tiap baris di-highlight lime.
+2. **Head-to-Head**: dua tim/pemain, 5 baris statistik, pemenang tiap baris ditandai kuning.
 3. **Kartu Jadwal**: tabel tanggal, jam, lawan, venue, siaran.
 4. **Kartu Hasil dalam Angka**: skor + xG, tembakan tepat sasaran, penguasaan bola + "Angka yang menentukan: …".
 5. **Rapor Pemain**: nilai 1–10, tiga statistik, satu kalimat kesimpulan.
