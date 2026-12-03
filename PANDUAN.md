@@ -107,3 +107,40 @@ Cuaca: **selalu Reel dengan voice over suara Siti** (Speko, Cartesia sonic-3.5).
   Jangan pakai foto/gambar dari internet.
 
 - Reel otomatis dirender BERGERAK (generator/motion.py): latar Ken Burns (zoom in/out, geser kiri/kanan bergantian), teks & ilustrasi masuk bertahap dari bawah, transisi antarslide bergantian (dorong kiri, dorong atas, zoom). Untuk versi lama (fade + zoom pelan) isi `"motion": false` di post.json.
+
+## Reel berita (video warga + infografis): `generator/berita.py`
+
+Format seperti berita singkat: klip video sebagai latar, teks muncul per kata mengikuti
+narator, infografis kecil yang bergerak, stempel merah, transisi blur, penutup ponsel + logo.
+
+1. Siapkan folder `posts/<folder>/`: klip video (file dari pengguna, catat akun untuk kredit,
+   pastikan ada izin), `voiceover.mp3` (ElevenLabs), opsional `musik.mp3`.
+2. Tulis `berita.json` (format lengkap ada di docstring `generator/berita.py`). Satu adegan = satu
+   kalimat narasi. Teks adegan HARUS sama persis dengan naskah voice over, urutannya juga.
+   Gaya kata: `**tebal**`, `_miring serif_`, `==kuning==`.
+3. Cek dulu: `python3 generator/berita.py posts/<folder>/berita.json --sheet` (lembar kontak
+   1 frame/detik) atau `--still 3.5 10` (frame tertentu).
+4. Render: `python3 generator/berita.py posts/<folder>/berita.json` → `reel.mp4`
+   (±1,5–2× durasi video).
+
+Sinkron suara: tanpa transkrip, waktu kata diperkirakan dari panjang huruf dan awal tiap adegan
+dikunci ke jeda napas narator (akurat ±0,2 dtk). Kalau ada transkrip ber-timestamp, simpan sebagai
+`words.json` (`[{"text","start","end"}]`) dan isi `"words": "words.json"` → pakai waktu asli.
+
+Widget (`"widget": {"type": ...}`), waktu `"at"` = detik dari awal adegan atau `"@kata"`:
+- `gauge`: ketinggian air/kolam. `steps: [{at, value, fill 0-1, badge?}]`, `label`, `title?`
+- `toggle`: jalur buka/tutup. `title, sub, off_at`
+- `person`: siluet orang + genangan. `steps: [{at, cm, text?}]`
+- `flow`: hujan di hulu → kapasitas saluran. `from, arrow_at, steps: [{at, pct, badge?}]`
+- `namecard`: nama + jabatan tokoh. `name, role`
+- `map`: skema kawasan (sungai, rel, batas wilayah, titik rawan bernomor).
+  `title, left, right, rail, place, badge, badge_at, pins: [{at, x, y}]` (x/y 0-1, atau "river"/"rail")
+- `alert`: peringatan dini BMKG. `header, title, sub, title_at, tag, tag_at`
+- `checklist`: imbauan dicentang satu-satu. `items: [{title, sub, at}]`
+- `route`: rute A → B + pin lokasi. `title, a, b, pin_at, pin_x`
+- `chips`: dua/tiga label menyala bergantian. `label, items: [{text, at}]`
+- `stat`: angka besar. `label, value, sub`
+- `second`: widget kedua di adegan yang sama (mis. `namecard` di atas `map`). `y` menggeser posisi.
+Lainnya per adegan: `title` (judul besar), `tag` ("VIDEO WARGA"), `stamp` (`text, at, dx, y`),
+`credit`, `cap_y`. Adegan penutup: `{"type": "outro", "headline", "thumb", "dur"}`.
+Adegan tanpa teks hanya boleh di akhir (setelah narasi), mis. outro.
