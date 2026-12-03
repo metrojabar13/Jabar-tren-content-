@@ -51,3 +51,18 @@ Catatan:
 - Saat akun baru, 3 yang wajib langsung ada: **Mulai Sini, Jadwal WIB, Rapor Prediksi** (rapor bisa diawali story "Prediksi pertama kami, rapor dibuka akhir bulan").
 
 Sampul dibangun ulang dengan: `cd jabar-arena/brand && node build-highlight.js`
+
+## Isi highlight "Mulai Sini" (sudah jadi)
+
+File: `brand/story-mulai-sini/slide-01.png` s.d. `slide-05.png` (1080×1920). Sumber: `brand/story-mulai-sini.html`.
+
+| Slide | Isi | Stiker yang ditambahkan saat upload |
+|---|---|---|
+| 01 | Ini Jabar Arena: siapa kami + "Data dulu, baru debat" | – |
+| 02 | Yang kami liput: liga top Eropa, Liga 1, timnas, olahraga Jabar; tanpa highlight & gosip | Polling: "Paling sering nonton liga apa?" (Inggris / Champions) |
+| 03 | Jadwal 5 postingan harian (WIB) | Stiker pengingat/alarm opsional |
+| 04 | Indeks Begadang: 1–5 bulan dari form, H2H, rata-rata gol, gengsi | Slider emoji 🌙 "Seberapa sering kamu begadang nonton bola?" |
+| 05 | Janji kami: netral, bersumber, rapor terbuka, koreksi terbuka, anti judol | Stiker tautan ke post tersemat "Kenapa Jabar Arena beda" |
+
+Upload urut 01 → 05 sebagai story, lalu masukkan ke highlight **Mulai Sini** dengan sampul `brand/highlight/mulai-sini.png`.
+Konten diletakkan di area aman (tidak tertutup nama akun di atas & kolom balas di bawah); stiker taruh di ruang kosong bagian bawah tiap slide.

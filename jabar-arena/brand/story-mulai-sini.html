@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- Story highlight "Mulai Sini" Jabar Arena: 5 slide 1080x1920. Render: node build-story.js -->
+<html lang="id"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(fonts/barlow-condensed-latin-900-italic.woff2);font-weight:900;font-style:italic}
+@font-face{font-family:BarlowB;src:url(fonts/barlow-condensed-latin-700-normal.woff2);font-weight:700}
+  :root{--navy:#0B1F3A;--navy2:#142E54;--line:#1f3a63;--yellow:#FFC72C;--grey:#8FA0B8;--red:#FF6B4A}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#000}
+  .s{width:1080px;height:1920px;background:var(--navy);position:relative;overflow:hidden;color:#fff;font-family:Inter,sans-serif;
+     padding:290px 90px 0;margin-bottom:20px}
+  .s:before{content:"";position:absolute;right:-260px;top:-160px;width:820px;height:820px;border-radius:50%;
+     background:radial-gradient(circle,#142E54 0,#142E54 45%,transparent 70%)}
+  .s > *{position:relative}
+  .no{font:700 28px BarlowB;letter-spacing:4px;color:var(--grey)}
+  .tag{display:inline-block;background:var(--yellow);color:var(--navy);font:900 36px Barlow;font-style:italic;letter-spacing:1.5px;padding:8px 22px 6px;border-radius:8px;text-transform:uppercase}
+  h1{font:900 152px Barlow;font-style:italic;text-transform:uppercase;line-height:.88;margin-top:30px}
+  h2{font:900 104px Barlow;font-style:italic;text-transform:uppercase;line-height:.9;margin-top:28px}
+  .y{color:var(--yellow)}
+  p.lead{font:500 48px Inter;line-height:1.35;color:#dfe6f0;margin-top:36px}
+  .foot{position:absolute;left:90px;right:90px;bottom:270px;display:flex;justify-content:space-between;align-items:center}
+  .wm{height:66px}
+  .tap{font:700 38px BarlowB;letter-spacing:3px;color:var(--yellow);text-transform:uppercase}
+  .chips{display:flex;flex-wrap:wrap;gap:18px;margin-top:44px}
+  .chip{font:900 56px Barlow;font-style:italic;text-transform:uppercase;padding:18px 32px 12px;border-radius:12px;background:var(--navy2);border:2px solid var(--line)}
+  .chip.hl{background:var(--yellow);color:var(--navy);border-color:var(--yellow)}
+  .box{margin-top:56px;background:var(--navy2);border-left:8px solid var(--yellow);border-radius:12px;padding:38px 40px;font:500 42px Inter;line-height:1.4}
+  .row{display:grid;grid-template-columns:200px 1fr;align-items:center;gap:26px;padding:36px 0;border-bottom:2px solid var(--line)}
+  .row .t{font:900 86px Barlow;font-style:italic;color:var(--yellow);line-height:1}
+  .row .d b{display:block;font:900 56px Barlow;font-style:italic;text-transform:uppercase;line-height:1}
+  .row .d span{font:500 34px Inter;color:var(--grey)}
+  .moons{display:flex;gap:14px;margin-top:40px}
+  .ing{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:40px}
+  .ing div{background:var(--navy2);border-radius:14px;padding:34px 32px;font:700 48px BarlowB;text-transform:uppercase}
+  .ing div small{display:block;font:500 30px Inter;text-transform:none;color:var(--grey);margin-top:4px}
+  .scale{margin-top:50px;font:500 38px Inter;line-height:1.55;color:#dfe6f0}
+  .scale b{font:900 44px Barlow;font-style:italic;color:var(--yellow);margin-right:10px}
+  .pr{display:flex;gap:28px;align-items:flex-start;padding:24px 0;border-bottom:2px solid var(--line)}
+  .pr .ic{flex:none;width:64px;height:64px;border-radius:50%;background:var(--yellow);display:flex;align-items:center;justify-content:center}
+  .pr b{display:block;font:900 58px Barlow;font-style:italic;text-transform:uppercase;line-height:1}
+  .pr span{font:500 31px Inter;color:var(--grey);line-height:1.35}
+</style></head><body>
+<script>
+const moon=(on,s=70)=>`<svg width="${s}" height="${s}" viewBox="0 0 30 30"><defs><mask id="mm${on?1:0}"><rect width="30" height="30" fill="#fff"/><circle cx="20" cy="10" r="11" fill="#000"/></mask></defs><circle cx="14" cy="16" r="12" fill="${on?'#FFC72C':'#2a4672'}" mask="url(#mm${on?1:0})"/></svg>`;
+const check=`<svg width="34" height="34" viewBox="0 0 34 34"><path d="M7 18 l7 7 l13 -15" fill="none" stroke="#0B1F3A" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+const foot=(last)=>`<div class="foot"><img class="wm" src="final/watermark.png"><div class="tap">${last?'Ikuti & nyalakan notif':'Ketuk →'}</div></div>`;
+const S=[
+`<div class="no">01 / 05</div>
+ <div style="margin-top:40px"><img src="final/foto-profil-ikon.png" style="width:300px;border-radius:50%"></div>
+ <h1>Ini<br><span class="y">Jabar Arena.</span></h1>
+ <p class="lead">Analisis olahraga dunia dari tribun Jawa Barat. Kami baca pertandingan lewat angka, bukan lewat hype.</p>
+ <div class="box"><b class="y" style="font:900 72px Barlow;font-style:italic">DATA DULU, BARU DEBAT.</b></div>
+ ${foot()}`,
+
+`<div class="no">02 / 05</div>
+ <div style="margin-top:30px"><span class="tag">Yang kami liput</span></div>
+ <h2>Bola dunia,<br><span class="y">rasa Jabar.</span></h2>
+ <div class="chips">
+   <div class="chip hl">Liga Inggris</div><div class="chip hl">Liga Champions</div>
+   <div class="chip">Serie A</div><div class="chip">La Liga</div><div class="chip">Liga 1</div><div class="chip">Timnas</div>
+   <div class="chip">Voli</div><div class="chip">Basket</div><div class="chip">Bulu tangkis</div><div class="chip">Futsal</div>
+ </div>
+ <div class="box">Tanpa highlight, tanpa gosip transfer.<br><b>Isinya cuma data & analisis</b>, plus rekomendasi alat olahraga yang jujur.</div>
+ ${foot()}`,
+
+`<div class="no">03 / 05</div>
+ <div style="margin-top:30px"><span class="tag">5 postingan tiap hari</span></div>
+ <h2>Jadwal<br><span class="y">kami (WIB)</span></h2>
+ <div style="margin-top:30px">
+  <div class="row"><div class="t">06.30</div><div class="d"><b>Hasil dalam angka</b><span>laga semalam dibaca lewat statistik</span></div></div>
+  <div class="row"><div class="t">11.30</div><div class="d"><b>Angka pekan ini</b><span>satu statistik yang bikin kaget</span></div></div>
+  <div class="row"><div class="t">15.30</div><div class="d"><b>Carousel analisis</b><span>cerita pertandingan dalam 7 slide</span></div></div>
+  <div class="row"><div class="t">18.30</div><div class="d"><b>Jadwal · Prediksi · Uji alat</b><span>bergantian sesuai hari</span></div></div>
+  <div class="row" style="border:0"><div class="t">20.30</div><div class="d"><b>Reel analisis</b><span>grafik bergerak + papan taktik</span></div></div>
+ </div>
+ ${foot()}`,
+
+`<div class="no">04 / 05</div>
+ <div style="margin-top:30px"><span class="tag">Fitur khas</span></div>
+ <h2>Indeks<br><span class="y">Begadang</span></h2>
+ <div class="moons">${[1,1,1,1,0].map(o=>moon(o,96)).join('')}</div>
+ <p class="lead" style="margin-top:30px">Laga dini hari layak ditonton atau mending tidur? Kami nilai 1–5 bulan dari:</p>
+ <div class="ing">
+  <div>Form<small>5 laga terakhir</small></div><div>Head-to-head<small>riwayat pertemuan</small></div>
+  <div>Rata-rata gol<small>potensi laga terbuka</small></div><div>Gengsi laga<small>klasemen & rivalitas</small></div>
+ </div>
+ <div class="scale"><b>5</b>wajib begadang &nbsp;·&nbsp; <b>3</b>pasang alarm &nbsp;·&nbsp; <b>1</b>tidur aja</div>
+ ${foot()}`,
+
+`<div class="no">05 / 05</div>
+ <div style="margin-top:30px"><span class="tag">Janji kami</span></div>
+ <h2>Kenapa bisa<br><span class="y">dipercaya</span></h2>
+ <div style="margin-top:24px">
+  <div class="pr"><div class="ic">${check}</div><div><b>Netral</b><span>Bukan akun fans klub mana pun.</span></div></div>
+  <div class="pr"><div class="ic">${check}</div><div><b>Selalu ada sumber</b><span>Setiap angka dicantumkan asalnya.</span></div></div>
+  <div class="pr"><div class="ic">${check}</div><div><b>Rapor prediksi terbuka</b><span>Yang meleset juga kami umumkan.</span></div></div>
+  <div class="pr"><div class="ic">${check}</div><div><b>Koreksi terbuka</b><span>Salah data? Kami perbaiki di depan, bukan dihapus diam-diam.</span></div></div>
+  <div class="pr" style="border:0"><div class="ic" style="background:#FF6B4A">${check}</div><div><b>Anti judi online</b><span>Prediksi untuk diskusi, bukan taruhan. Tidak menerima endorse situs judi.</span></div></div>
+ </div>
+ ${foot(true)}`
+];
+document.body.innerHTML=S.map((h,i)=>`<div class="s" id="s${i+1}">${h}</div>`).join('');
+</script>
+</body></html>
