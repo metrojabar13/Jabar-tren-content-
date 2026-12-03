@@ -4,6 +4,11 @@ Brand board visual: `jabar-arena/brand/brand-board.png` (sumber: `brand-board.ht
 
 ---
 
+## Prinsip utama: DATA & ANALISIS SAJA
+
+Jabar Arena **tidak** membuat konten highlight, cuplikan gol, rekap momen, atau berita cepat. Semua konten (single post, carousel, reel) harus menjawab satu pertanyaan analisis dengan angka.
+Tes sebelum posting: *"Apa angka/insight di sini yang tidak bisa didapat dari nonton highlight?"* Kalau tidak ada, jangan diposting.
+
 ## 0. Cakupan: dunia, dengan rasa Jabar
 
 Nama tetap **Jabar Arena**, tapi liputan mencakup **Liga Inggris, Serie A, Liga Champions, La Liga, Bundesliga, Liga Europa, timnas, Liga 1, dan olahraga Jabar lintas cabang.**
@@ -84,31 +89,31 @@ Sengaja tidak memakai biru Persib atau merah-putih supaya akun terlihat netral d
 3. **Baris sumber + logo wajib di setiap slide bawah.**
 4. Feed 4:5 (1080×1350), Reels/Story 9:16 (1080×1920).
 5. Foto pemain hanya dari sumber resmi/berlisensi dengan kredit. Default visual: ilustrasi, siluet, papan taktik, grafik.
-6. **Jangan pakai potongan siaran TV** di Reels (rawan takedown hak siar). Pakai animasi papan taktik, grafik bergerak, rekaman sendiri di stadion/GOR, atau voice over di atas grafik.
+6. **Jangan pakai potongan siaran TV** di Reels (rawan takedown hak siar). Reels murni visual data: grafik bergerak, animasi papan taktik, peta tembakan/umpan, dan voice over. Tanpa video pertandingan maupun cuplikan momen.
 
 ## 4. Pilar konten
 
 | Pilar | Porsi | Contoh |
 |---|---|---|
 | **Analisis pertandingan** | 35% | EPL, UCL, Serie A, Liga 1: "3 angka yang menjelaskan kenapa tim X kalah", heatmap serangan, xG sederhana |
-| **Jadwal & hasil** | 25% | Kartu jadwal pekan ini semua tim Jabar; kartu hasil + 1 angka kunci |
+| **Jadwal & hasil dalam angka** | 25% | Kartu jadwal WIB + Indeks Begadang; hasil dibaca lewat statistik (xG, tembakan, penguasaan), bukan rekap kejadian |
 | **Prediksi & rapor** | 15% | Prediksi berbasis data sebelum laga; rapor prediksi bulanan |
 | **Rekomendasi alat** | 15% | Sepatu futsal di bawah Rp500 ribu, raket untuk pemula, uji jujur merek lokal |
-| **Komunitas & atlet Jabar** | 10% | Profil atlet Jabar, turnamen antarkampung, GOR legendaris |
+| **Data olahraga Jabar** | 10% | Statistik atlet & tim Jabar lintas cabang (voli, basket, bulu tangkis, futsal) |
 
 ## 5. Ritme 5 postingan per hari
 
-Dominan single post data (3 dari 5), 1 carousel bercerita, 1 reel bercerita.
+Dominan single post data (3 dari 5), 1 carousel analisis bercerita, 1 reel analisis bercerita. Tidak ada slot highlight/rekap.
 
 Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun langsung cari hasil.
 
 | Jam WIB | Format | Isi |
 |---|---|---|
-| 06.30 | **Single** | `HASIL` semalam (Eropa) + 1 angka kunci. Momen paling ramai |
+| 06.30 | **Single** | `HASIL DALAM ANGKA`: skor + 3 statistik yang menjelaskan hasil (bukan rekap kejadian) |
 | 11.30 | **Single** | `ANGKA PEKAN INI`: satu statistik mengejutkan |
 | 15.30 | **Carousel** | Cerita analisis 6–8 slide (lihat kerangka di bawah) |
 | 18.30 | **Single** | `JADWAL` + Indeks Begadang malam ini / `PREDIKSI` / `UJI ALAT` |
-| 20.30 | **Reel** | Storytelling 30–45 detik dengan grafik bergerak + voice over |
+| 20.30 | **Reel** | Analisis bercerita 30–45 detik: grafik bergerak + papan taktik + voice over |
 
 ### Kalender mingguan
 | Hari | Tema khusus |
@@ -118,14 +123,14 @@ Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun l
 | Rabu | **Hasil UCL** pagi + **Cabang Lain** sore (voli, basket, bulu tangkis Jabar) |
 | Kamis | **Uji Alat** + **Tebak Skor Data** untuk akhir pekan (tanpa taruhan) |
 | Jumat | **Jadwal Akhir Pekan WIB** semua liga top + Liga 1 dalam satu kartu |
-| Sabtu | Hasil cepat + 1 angka kunci, Liga 1 sore, EPL malam |
+| Sabtu | Hasil dalam angka (Liga 1 sore, EPL malam) |
 | Minggu | **Cerita Besar**: carousel/reel paling dalam minggu ini |
 
 ### Template single post (dibuat sekali, pakai terus)
 1. **Kartu Angka**: 1 angka raksasa + 1 kalimat + grafik batang kecil.
 2. **Head-to-Head**: dua tim/pemain, 5 baris statistik, pemenang tiap baris di-highlight lime.
 3. **Kartu Jadwal**: tabel tanggal, jam, lawan, venue, siaran.
-4. **Kartu Hasil**: skor besar + "Angka yang menentukan: …".
+4. **Kartu Hasil dalam Angka**: skor + xG, tembakan tepat sasaran, penguasaan bola + "Angka yang menentukan: …".
 5. **Rapor Pemain**: nilai 1–10, tiga statistik, satu kalimat kesimpulan.
 6. **Uji Alat**: foto produk, kisaran harga, 3 kelebihan, 1 kekurangan, "cocok untuk siapa".
 
@@ -134,11 +139,12 @@ Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun l
 2. **Konteks**: situasi sebelum laga
 3. **Bukti 1**: angka + grafik
 4. **Bukti 2**: angka + grafik
-5. **Titik balik**: momen/keputusan yang mengubah laga
+5. **Titik balik dalam data**: perubahan angka setelah pergantian pemain/taktik (misal grafik xG per 15 menit)
 6. **Kesimpulan**: satu kalimat yang bisa dikutip
 7. **Ajakan**: "Setuju? Debat di komentar, bawa data." + simpan/bagikan
 
 ### Kerangka reel bercerita (30–45 detik)
+- **Isi visual:** 100% grafik, peta, papan taktik. Tidak ada footage pertandingan.
 - **0–3 detik:** hook teks besar + suara ("Ada satu angka yang bikin pelatih ini dipecat.")
 - **3–25 detik:** tiga beat cerita, tiap beat satu grafik bergerak
 - **25–35 detik:** twist/kesimpulan
@@ -194,6 +200,7 @@ Contoh:
 **Metrik yang paling penting:** *simpan* dan *bagikan* (tanda konten bernilai), bukan suka. Komentar debat yang sehat = tanda positioning berhasil.
 
 ## 10. Yang harus dihindari
+- Konten highlight, cuplikan gol, rekap momen, "breaking news" skor. Itu wilayah akun lain.
 - Ikut-ikutan berita transfer/rumor tanpa sumber.
 - Memakai logo klub atau liga sebagai elemen desain utama (cukup nama tim dalam teks). Berlaku juga untuk logo Premier League, Serie A, dan UEFA.
 - Potongan video siaran resmi, termasuk highlight EPL/UCL dan lagu anthem Champions (hak siar & hak cipta musik, rawan takedown).
