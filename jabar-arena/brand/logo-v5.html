@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1600px;background:#06111F;color:#fff;font-family:Inter,sans-serif;padding:56px}
+  h1{font:900 44px 'Inter Display';letter-spacing:-1.5px}
+  .sub{color:#8FA0B8;font-size:18px;margin-top:6px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px}
+  .card{background:#071425;border:1px solid #1f3a63;border-radius:24px;padding:30px}
+  .lab{font:800 13px Inter;letter-spacing:3px;color:#FFC72C;text-transform:uppercase}
+  .name{font:900 28px 'Inter Display';margin:6px 0 22px}
+  .rowl{display:flex;align-items:center;gap:22px}
+  .cap{color:#8FA0B8;font-size:15px;line-height:1.55;margin-top:16px}
+</style></head><body>
+<h1>Jabar Arena · 4 konsep logo selain Heatmap</h1>
+<div class="sub">Semua pakai warna keluarga Jabar Tren: Navy #0B1F3A · Kuning #FFC72C · Putih.</div>
+<div class="grid" id="g"></div>
+<script>
+const Y='#FFC72C',W='#FFFFFF',N='#0B1F3A';
+// ---- 1 RADAR ----
+function radar(){
+  const cx=110,cy=112,R=72,ang=i=>(-90+i*60)*Math.PI/180;
+  const pts=(r)=>[0,1,2,3,4,5].map(i=>`${cx+r[i]*R*Math.cos(ang(i))},${cy+r[i]*R*Math.sin(ang(i))}`).join(' ');
+  let g='';[1,.66,.33].forEach(k=>g+=`<polygon points="${pts([k,k,k,k,k,k])}" fill="none" stroke="${W}" stroke-opacity=".28" stroke-width="4" stroke-linejoin="round"/>`);
+  [0,1,2].forEach(i=>g+=`<line x1="${cx+R*Math.cos(ang(i))}" y1="${cy+R*Math.sin(ang(i))}" x2="${cx+R*Math.cos(ang(i+3))}" y2="${cy+R*Math.sin(ang(i+3))}" stroke="${W}" stroke-opacity=".2" stroke-width="3"/>`);
+  const v=[.95,.55,.82,.62,.4,.88];
+  g+=`<polygon points="${pts(v)}" fill="${Y}" fill-opacity=".85" stroke="${Y}" stroke-width="7" stroke-linejoin="round"/>`;
+  return g;}
+// ---- 2 SHOT MAP ----
+function shot(){
+  let g=`<rect x="34" y="46" width="152" height="128" rx="8" fill="none" stroke="${W}" stroke-opacity=".55" stroke-width="6"/>
+  <rect x="70" y="46" width="80" height="42" fill="none" stroke="${W}" stroke-opacity=".55" stroke-width="6"/>
+  <path d="M88 88 A24 22 0 0 0 132 88" fill="none" stroke="${W}" stroke-opacity=".55" stroke-width="6"/>
+  <line x1="96" y1="40" x2="124" y2="40" stroke="${W}" stroke-width="8" stroke-linecap="round"/>`;
+  [[60,140,6],[150,128,7],[82,118,5],[130,150,5],[160,100,6],[100,150,4]].forEach(([x,y,r])=>g+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${W}" fill-opacity=".55"/>`);
+  g+=`<circle cx="114" cy="70" r="15" fill="${Y}"/>`;
+  return g;}
+// ---- 3 CENTER CIRCLE TREND ----
+function tren(){
+  return `<line x1="110" y1="36" x2="110" y2="184" stroke="${W}" stroke-opacity=".25" stroke-width="6"/>
+  <circle cx="110" cy="110" r="56" fill="none" stroke="${W}" stroke-width="9"/>
+  <polyline points="30,150 72,124 98,136 128,92 152,104 190,62" fill="none" stroke="${Y}" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="190" cy="62" r="11" fill="${Y}"/>`;}
+// ---- 4 SCOREBOARD 7-SEG ----
+function seg(){
+  const S={a:[5,0,40,11],b:[40,5,11,40],c:[40,47,11,40],d:[5,82,40,11],e:[0,47,11,40],f:[0,5,11,40],g:[5,41,40,11]};
+  const digit=(x,y,on)=>Object.entries(S).map(([k,[sx,sy,w,h]])=>`<rect x="${x+sx}" y="${y+sy}" width="${w}" height="${h}" rx="4" fill="${on.includes(k)?Y:W}" fill-opacity="${on.includes(k)?1:.12}"/>`).join('');
+  return `<rect x="30" y="50" width="160" height="120" rx="18" fill="#142E54"/>`+digit(52,63,'bcde')+digit(118,63,'abcefg')+
+   `<circle cx="47" cy="160" r="5" fill="${Y}"/><circle cx="173" cy="160" r="5" fill="${W}" fill-opacity=".3"/>`;}
+
+const V=[
+ {lab:'Konsep 1 · rekomendasi coach',name:'"Radar Pemain"',f:radar,bg:N,
+  cap:'Diagram radar segi enam, grafik khas analis untuk membandingkan kemampuan pemain. Begitu dilihat penggemar bola langsung kebaca "ini akun data". Bentuknya kuat dan tetap jelas di ukuran kecil.'},
+ {lab:'Konsep 2',name:'"Peta Tembakan"',f:shot,bg:N,
+  cap:'Setengah lapangan dengan titik-titik tembakan; titik kuning besar = peluang emas (xG tinggi). Paling "sepak bola", cocok kalau fokus utama memang bola.'},
+ {lab:'Konsep 3',name:'"Lingkaran Tengah Tren"',f:tren,bg:N,
+  cap:'Lingkaran tengah lapangan ditembus garis grafik yang naik. Arena + data dalam satu bentuk sederhana. Paling netral untuk semua cabang olahraga.'},
+ {lab:'Konsep 4',name:'"Papan Skor JA"',f:seg,bg:N,
+  cap:'Huruf J dan A ditulis dengan angka digital papan skor stadion. Retro-sporty, unik, dan bisa dipakai sebagai gaya angka di template (skor & statistik).'}
+];
+function avatar(v,size,word){
+  const inner = word
+   ? `<g transform="translate(66,18) scale(.4)">${v.f()}</g>
+      <text x="64" y="140" font-family="Inter Display" font-weight="900" font-size="38" letter-spacing="-2" fill="${W}">jabar</text>
+      <text x="64" y="174" font-family="Inter Display" font-weight="900" font-size="38" letter-spacing="-2" fill="${Y}">arena<tspan fill="${W}">.</tspan></text>`
+   : v.f();
+  return `<svg width="${size}" height="${size}" viewBox="0 0 220 220"><circle cx="110" cy="110" r="110" fill="${v.bg}"/>${inner}</svg>`;}
+document.getElementById('g').innerHTML=V.map(v=>`<div class="card"><div class="lab">${v.lab}</div><div class="name">${v.name}</div>
+<div class="rowl">${avatar(v,170,false)}${avatar(v,64,false)}${avatar(v,40,false)}${avatar(v,170,true)}</div>
+<p class="cap">${v.cap}</p></div>`).join('');
+</script>
+</body></html>
