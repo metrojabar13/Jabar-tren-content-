@@ -1,6 +1,6 @@
 # @jabar_arena: Strategi Brand & Positioning v1
 
-Logo final: `jabar-arena/brand/final/`. Template single post: `brand/template-single.html` (contoh: `final/template-kartu-angka.png`). Board `brand-board`, `logo-v2` s.d. `logo-v6`, `font-v1` hanya arsip proses.
+Logo final: `jabar-arena/brand/final/`. Template: `brand/template-single.html` (Kartu Angka) dan `brand/template-jadwal.html` (Kartu Jadwal WIB + Indeks Begadang), contoh di `final/template-*.png`. Board `brand-board`, `logo-v2` s.d. `logo-v6`, `font-v1` hanya arsip proses.
 
 ---
 

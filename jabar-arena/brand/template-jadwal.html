@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!-- Template Kartu Jadwal WIB + Indeks Begadang, Jabar Arena 1080x1350. Isi objek DATA lalu render. -->
+<html lang="id"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(fonts/barlow-condensed-latin-900-italic.woff2);font-weight:900;font-style:italic}
+@font-face{font-family:BarlowB;src:url(fonts/barlow-condensed-latin-700-normal.woff2);font-weight:700}
+  :root{--navy:#0B1F3A;--navy2:#142E54;--line:#1f3a63;--yellow:#FFC72C;--grey:#8FA0B8;--red:#FF6B4A}
+  *{box-sizing:border-box;margin:0;padding:0}
+  .post{width:1080px;height:1350px;background:var(--navy);position:relative;overflow:hidden;color:#fff;font-family:Inter,sans-serif;padding:72px 72px 0}
+  .post:before{content:"";position:absolute;right:-200px;top:-220px;width:640px;height:640px;border-radius:50%;
+    background:radial-gradient(circle,#142E54 0,#142E54 40%,transparent 70%)}
+  .top{position:relative;display:flex;justify-content:space-between;align-items:flex-start}
+  .tag{display:inline-block;background:var(--yellow);color:var(--navy);font:900 32px Barlow;font-style:italic;letter-spacing:1.5px;padding:8px 20px 6px;border-radius:8px;text-transform:uppercase}
+  .contoh{font:700 20px Inter;color:var(--red);border:2px solid var(--red);padding:6px 12px;border-radius:6px}
+  h1{position:relative;font:900 104px Barlow;font-style:italic;text-transform:uppercase;line-height:.9;margin-top:22px}
+  h1 span{color:var(--yellow)}
+  .range{position:relative;font:600 28px Inter;color:var(--grey);margin-top:10px}
+  .list{position:relative;margin-top:30px}
+  .day{font:700 26px BarlowB;letter-spacing:3px;color:var(--yellow);text-transform:uppercase;margin:22px 0 8px;display:flex;align-items:center;gap:14px}
+  .day:after{content:"";flex:1;height:2px;background:var(--line)}
+  .m{display:grid;grid-template-columns:150px 1fr 186px;align-items:center;gap:20px;padding:12px 20px;border-radius:14px;margin:6px 0}
+  .m.top1{background:var(--navy2);outline:3px solid var(--yellow)}
+  .jam{font:900 58px Barlow;font-style:italic;line-height:1}
+  .liga{font:700 19px BarlowB;letter-spacing:2px;color:var(--grey);text-transform:uppercase}
+  .tim{min-width:0}
+  .nm{font:900 44px Barlow;font-style:italic;text-transform:uppercase;line-height:1.02;white-space:nowrap}
+  .tim small{font:700 30px BarlowB;font-style:normal;color:var(--grey);margin:0 10px}
+  .moons{display:flex;gap:6px;justify-content:flex-end}
+  .moons.santai{font:700 22px BarlowB;letter-spacing:2px;color:var(--grey)}
+  .badge{display:inline-block;margin-top:6px;background:var(--yellow);color:var(--navy);font:900 18px Barlow;font-style:italic;letter-spacing:1px;padding:3px 8px 1px;border-radius:4px;vertical-align:middle}
+  .foot{position:absolute;left:72px;right:72px;bottom:56px;border-top:2px solid var(--line);padding-top:22px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+  .legend{font:500 21px Inter;color:var(--grey);line-height:1.4;max-width:600px}
+  .legend b{color:#fff}
+  .wm{height:58px}
+</style></head><body>
+<div class="post" id="post"></div>
+<script>
+// ====== ISI KONTEN DI SINI ======
+// begadang: 1-5 (Indeks Begadang) untuk laga larut malam/dini hari; 0 = laga sore/malam, tampil 'JAM SANTAI'. top: true = laga paling layak begadang (maks 1).
+const DATA = {
+  contoh: true,                       // false-kan saat pakai jadwal asli
+  judul: ['Jadwal', 'Akhir Pekan'],   // baris 2 berwarna kuning
+  rentang: '[Sabtu, tgl] – [Senin, tgl] · semua jam WIB',
+  hari: [
+    { label: 'Sabtu', laga: [
+      { jam: '15.30', liga: 'Liga 1', a: 'Tim A', b: 'Tim B', begadang: 0 },
+      { jam: '22.00', liga: 'Liga Inggris', a: 'Tim C', b: 'Tim D', begadang: 3 },
+    ]},
+    { label: 'Minggu dini hari', laga: [
+      { jam: '00.30', liga: 'Liga Inggris', a: 'Tim E', b: 'Tim F', begadang: 5, top: true },
+      { jam: '02.45', liga: 'Serie A', a: 'Tim G', b: 'Tim H', begadang: 4 },
+    ]},
+    { label: 'Minggu', laga: [
+      { jam: '19.00', liga: 'Liga 1', a: 'Tim I', b: 'Tim J', begadang: 0 },
+      { jam: '23.30', liga: 'Liga Inggris', a: 'Tim K', b: 'Tim L', begadang: 4 },
+    ]},
+  ],
+  sumber: 'Jadwal: [sumber resmi liga] · jam dikonversi ke WIB'
+};
+// =================================
+const moon = on => `<svg width="30" height="30" viewBox="0 0 30 30"><defs><mask id="m${on?1:0}"><rect width="30" height="30" fill="#fff"/><circle cx="20" cy="10" r="11" fill="#000"/></mask></defs>
+  <circle cx="14" cy="16" r="12" fill="${on?'#FFC72C':'#2a4672'}" mask="url(#m${on?1:0})"/></svg>`;
+const moons = n => !n ? `<div class="moons santai">JAM SANTAI</div>` : `<div class="moons">${[1,2,3,4,5].map(i=>moon(i<=n)).join('')}</div>`;
+document.getElementById('post').innerHTML = `
+  <div class="top"><span class="tag">Jadwal WIB</span>${DATA.contoh?'<span class="contoh">CONTOH · DATA FIKTIF</span>':''}</div>
+  <h1>${DATA.judul[0]} <span>${DATA.judul[1]}</span></h1>
+  <div class="range">${DATA.rentang}</div>
+  <div class="list">${DATA.hari.map(h=>`<div class="day">${h.label}</div>`+h.laga.map(m=>`
+    <div class="m ${m.top?'top1':''}">
+      <div><div class="jam">${m.jam}</div><div class="liga">${m.liga}</div></div>
+      <div class="tim"><div class="nm">${m.a}<small>vs</small>${m.b}</div>${m.top?'<span class="badge">WAJIB BEGADANG</span>':''}</div>
+      ${moons(m.begadang)}
+    </div>`).join('')).join('')}</div>
+  <div class="foot"><div class="legend">${moon(true).replace('width="30" height="30"','width="22" height="22" style="vertical-align:-3px"')} <b>Indeks Begadang 1–5:</b> dihitung dari form 5 laga terakhir, head-to-head, rata-rata gol & gengsi laga.<br>${DATA.sumber}</div>
+  <img class="wm" src="final/watermark.png"></div>`;
+// Nama tim panjang: kecilkan huruf sampai muat (minimal 26px).
+document.fonts.ready.then(()=>document.querySelectorAll('.nm').forEach(el=>{
+  let fs=44; while(el.scrollWidth>el.parentElement.clientWidth && fs>26){fs--; el.style.fontSize=fs+'px';}
+  if(el.scrollWidth>el.parentElement.clientWidth){el.style.whiteSpace='normal';}
+}));
+</script>
+</body></html>
