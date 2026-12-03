@@ -1,0 +1,175 @@
+# @jabar_arena: Strategi Brand & Positioning v1
+
+Brand board visual: `jabar-arena/brand/brand-board.png` (sumber: `brand-board.html`).
+
+---
+
+## 1. Celah pasar: apa yang belum diisi akun olahraga lain
+
+| Yang sudah banyak | Yang masih kosong (ini lahan kita) |
+|---|---|
+| Berita cepat & hype, skor langsung dicomot dari sumber lain | **Penjelasan kenapa** skornya begitu, pakai angka |
+| Akun fans satu klub, isinya bias | **Analis netral** yang berani bilang tim kesayangan main jelek, dengan data |
+| Sepak bola Eropa dan timnas saja | **Olahraga Jawa Barat lintas cabang**: sepak bola, voli, basket, bulu tangkis, futsal, atlet Jabar di PON & SEA Games |
+| Prediksi skor yang ujungnya nyerempet judi online | **Prediksi berbasis data + rapor prediksi terbuka**, tegas anti-judol |
+| Review alat olahraga hasil endorse, harga Jakarta | **Rekomendasi alat jujur per budget**, termasuk merek lokal Jabar (sepatu Cibaduyut, apparel Bandung) |
+| Jadwal tersebar di banyak akun | **Satu jadwal mingguan** semua tim & atlet Jabar dalam satu kartu |
+
+## 2. Positioning
+
+> **Jabar Arena adalah analis olahraga Jawa Barat yang netral: data dulu, baru debat.**
+
+- **Untuk siapa:** warga Jabar 18–34 tahun yang suka nonton dan main olahraga, aktif debat di kolom komentar, tapi capek dengan akun yang isinya cuma hype.
+- **Janji:** setiap postingan punya minimal satu angka yang belum kamu tahu, dan sumbernya jelas.
+- **Beda dari yang lain:** satu-satunya akun yang (1) mengumumkan rapor prediksinya sendiri, (2) meliput semua cabang olahraga Jabar, (3) merekomendasikan alat tanpa endorse terselubung.
+- **Tagline utama:** *Data dulu, baru debat.*
+- **Tagline cadangan:** *Baca ulang pertandingannya.* · *Angka nggak pernah baper.*
+
+### Kepribadian (brand voice)
+- **Analis tongkrongan**: pintar tapi nggak sok. Bahasa Indonesia santai, boleh selipan Sunda ringan ("Barudak", "atuh", "mantap pisan") maksimal 1–2 kata per caption.
+- **Tegas tapi adil**: kritik performa, bukan orang. Nggak pernah menghina pemain, wasit, atau suporter tim lain.
+- **Jujur soal salah**: kalau prediksi meleset, kita posting sendiri. Ini senjata kepercayaan paling kuat.
+
+## 3. Identitas visual
+
+### Logo
+- **Logo A "Tribun Data" (utama):** elips arena dilihat dari tribun, tiga batang statistik di dalamnya, batang ketiga warna lime menembus arena. Artinya: angka kunci yang menonjol dari pertandingan. Dipakai untuk foto profil.
+- **Logo B "Monogram JA" (sekunder):** huruf J+A, palang A diganti garis tren naik oranye. Dipakai untuk watermark pojok slide, stiker, dan ikon highlight.
+- **Wordmark:** `JABAR` putih + `ARENA` lime, Inter Display Black Italic.
+
+### Warna
+| Nama | HEX | Porsi | Fungsi |
+|---|---|---|---|
+| Malam Stadion | `#0A1628` | 60% | Latar utama |
+| Biru Tribun | `#13294B` | 20% | Panel, kartu, tabel |
+| Putih Kapur | `#F4F6F8` | 12% | Teks utama |
+| Lime Skor | `#C8F03C` | 6% | **Hanya** angka kunci, label kategori |
+| Oranye Kartu | `#FF6B2C` | 2% | Kejutan, kekalahan, rekor negatif |
+| Abu Statistik | `#8A96A8` | – | Sumber, catatan kecil |
+
+Sengaja tidak memakai biru Persib atau merah-putih supaya akun terlihat netral dan diterima semua suporter.
+
+### Tipografi (semua gratis, Google Fonts)
+- Judul & skor: **Inter Display Black Italic** (alternatif: Anton)
+- Isi: **Inter** Regular/Medium
+- Angka statistik: **JetBrains Mono** (angka rata kolom, kesan "data")
+
+### Aturan desain
+1. Satu slide = satu angka besar + satu kalimat. Grafik hanya pendukung.
+2. Label kategori pill lime di kiri atas: `ANGKA PEKAN INI`, `JADWAL`, `HASIL`, `PREDIKSI`, `UJI ALAT`, `RAPOR`.
+3. **Baris sumber + logo wajib di setiap slide bawah.**
+4. Feed 4:5 (1080×1350), Reels/Story 9:16 (1080×1920).
+5. Foto pemain hanya dari sumber resmi/berlisensi dengan kredit. Default visual: ilustrasi, siluet, papan taktik, grafik.
+6. **Jangan pakai potongan siaran TV** di Reels (rawan takedown hak siar). Pakai animasi papan taktik, grafik bergerak, rekaman sendiri di stadion/GOR, atau voice over di atas grafik.
+
+## 4. Pilar konten
+
+| Pilar | Porsi | Contoh |
+|---|---|---|
+| **Analisis pertandingan** | 35% | "3 angka yang menjelaskan kenapa tim X kalah", heatmap serangan, xG sederhana |
+| **Jadwal & hasil** | 25% | Kartu jadwal pekan ini semua tim Jabar; kartu hasil + 1 angka kunci |
+| **Prediksi & rapor** | 15% | Prediksi berbasis data sebelum laga; rapor prediksi bulanan |
+| **Rekomendasi alat** | 15% | Sepatu futsal di bawah Rp500 ribu, raket untuk pemula, uji jujur merek lokal |
+| **Komunitas & atlet Jabar** | 10% | Profil atlet Jabar, turnamen antarkampung, GOR legendaris |
+
+## 5. Ritme 5 postingan per hari
+
+Dominan single post data (3 dari 5), 1 carousel bercerita, 1 reel bercerita.
+
+| Jam WIB | Format | Isi |
+|---|---|---|
+| 07.00 | **Single** | `JADWAL` hari ini / `HASIL` semalam + 1 angka kunci |
+| 11.30 | **Single** | `ANGKA PEKAN INI`: satu statistik mengejutkan |
+| 15.30 | **Carousel** | Cerita analisis 6–8 slide (lihat kerangka di bawah) |
+| 18.30 | **Single** | `PREDIKSI` laga malam ini / `UJI ALAT` / perbandingan head-to-head |
+| 20.30 | **Reel** | Storytelling 30–45 detik dengan grafik bergerak + voice over |
+
+### Kalender mingguan
+| Hari | Tema khusus |
+|---|---|
+| Senin | **Rapor Pekan**: rating pemain & tim Jabar akhir pekan |
+| Selasa | **Uji Alat**: rekomendasi peralatan per budget |
+| Rabu | **Cabang Lain**: voli, basket, bulu tangkis, futsal Jabar |
+| Kamis | **Tebak Skor Data**: kita prediksi, followers adu prediksi di komentar (tanpa taruhan) |
+| Jumat | **Jadwal Akhir Pekan** semua tim Jabar dalam satu kartu |
+| Sabtu | Laga live: hasil cepat + 1 angka kunci |
+| Minggu | **Cerita Besar**: carousel/reel paling dalam minggu ini |
+
+### Template single post (dibuat sekali, pakai terus)
+1. **Kartu Angka**: 1 angka raksasa + 1 kalimat + grafik batang kecil.
+2. **Head-to-Head**: dua tim/pemain, 5 baris statistik, pemenang tiap baris di-highlight lime.
+3. **Kartu Jadwal**: tabel tanggal, jam, lawan, venue, siaran.
+4. **Kartu Hasil**: skor besar + "Angka yang menentukan: …".
+5. **Rapor Pemain**: nilai 1–10, tiga statistik, satu kalimat kesimpulan.
+6. **Uji Alat**: foto produk, kisaran harga, 3 kelebihan, 1 kekurangan, "cocok untuk siapa".
+
+### Kerangka carousel bercerita (7 slide)
+1. **Hook**: pertanyaan atau angka mengejutkan ("Tim ini menguasai bola 64%, tapi kalah 0-2. Kok bisa?")
+2. **Konteks**: situasi sebelum laga
+3. **Bukti 1**: angka + grafik
+4. **Bukti 2**: angka + grafik
+5. **Titik balik**: momen/keputusan yang mengubah laga
+6. **Kesimpulan**: satu kalimat yang bisa dikutip
+7. **Ajakan**: "Setuju? Debat di komentar, bawa data." + simpan/bagikan
+
+### Kerangka reel bercerita (30–45 detik)
+- **0–3 detik:** hook teks besar + suara ("Ada satu angka yang bikin pelatih ini dipecat.")
+- **3–25 detik:** tiga beat cerita, tiap beat satu grafik bergerak
+- **25–35 detik:** twist/kesimpulan
+- **35–45 detik:** pertanyaan ke penonton + logo
+- Selalu ada subtitle (banyak orang nonton tanpa suara).
+
+## 6. Hal kecil yang bikin dipercaya
+
+1. **Rapor Prediksi publik**: highlight khusus berisi persentase prediksi benar/salah, update tiap bulan, termasuk yang meleset.
+2. **Sumber di setiap slide.** Nggak ada sumber, nggak diposting.
+3. **Label jelas:** `ANALISIS` (opini berbasis data) dibedakan dari `FAKTA` (angka resmi).
+4. **Koreksi terbuka:** kalau salah angka, edit caption + Story "Koreksi". Jangan hapus diam-diam.
+5. **Anti-judol tertulis di bio.** Tolak semua tawaran endorse situs taruhan. Ini pembeda besar dan bikin aman dibagikan orang tua/sekolah/klub.
+6. **Transparansi endorse:** rekomendasi alat yang dibayar wajib label `KERJA SAMA`. Rekomendasi organik ditandai `PILIHAN REDAKSI`.
+7. **Netral antarklub:** jatah konten seimbang antara tim-tim Jabar.
+
+## 7. Profil Instagram
+
+- **Nama (bisa dicari):** `Jabar Arena | Analisis Olahraga Jabar`
+- **Bio:**
+  ```
+  Data dulu, baru debat. 📊
+  Analisis · Jadwal · Hasil · Uji Alat olahraga Jawa Barat
+  Netral. Bersumber. Anti judi online.
+  ↓ Jadwal pekan ini
+  ```
+- **Highlight (ikon logo B, warna lime di navy):** `Jadwal` · `Rapor Prediksi` · `Uji Alat` · `Atlet Jabar` · `Koreksi` · `Kerja Sama`
+- **3 post tersemat:**
+  1. Perkenalan: "Kenapa Jabar Arena beda" (carousel)
+  2. Rapor Prediksi bulan ini
+  3. Carousel analisis terbaik (paling banyak disimpan)
+
+## 8. Caption & hashtag
+
+**Rumus caption:** Kalimat pertama = angka/hook (harus utuh sebelum terpotong "… selengkapnya") → 2–4 baris penjelasan → satu pertanyaan → sumber.
+
+Contoh:
+> Cuma 1 dari 9 tembakan yang mengarah ke gawang. Itu cerita lengkap laga semalam.
+> Tim menguasai bola, tapi semua serangan mentok di sepertiga akhir…
+> Menurut kamu, yang salah taktiknya atau eksekusinya?
+> Sumber: [nama sumber]
+
+**Hashtag:** 3–5 saja, spesifik: `#JabarArena` (wajib) + 1 tim/cabang + 1 kota + 1 topik (`#AnalisisBola`, `#SepatuFutsal`).
+
+## 9. Rencana 90 hari
+
+| Fase | Fokus | Target |
+|---|---|---|
+| Hari 1–30 · **Fondasi** | Bangun 6 template, isi 9 post grid pertama dengan konsisten, mulai Rapor Prediksi | 500–1.000 followers, rata-rata simpan > suka × 5% |
+| Hari 31–60 · **Komunitas** | Tebak Skor Kamis rutin, balas semua komentar di 1 jam pertama, kolaborasi dengan komunitas futsal/voli/klub kampus Jabar | 2.500 followers, 10% post dapat share > 50 |
+| Hari 61–90 · **Otoritas** | Seri besar (misal "Rapor Musim Paruh Pertama"), collab post dengan toko alat olahraga lokal (berlabel), live diskusi pra-laga | 5.000+ followers, mulai dikutip akun lain |
+
+**Metrik yang paling penting:** *simpan* dan *bagikan* (tanda konten bernilai), bukan suka. Komentar debat yang sehat = tanda positioning berhasil.
+
+## 10. Yang harus dihindari
+- Ikut-ikutan berita transfer/rumor tanpa sumber.
+- Memakai logo klub atau liga sebagai elemen desain utama (cukup nama tim dalam teks).
+- Potongan video siaran resmi.
+- Kata-kata merendahkan suporter atau daerah lain.
+- Prediksi yang menyebut odds/pasaran.
