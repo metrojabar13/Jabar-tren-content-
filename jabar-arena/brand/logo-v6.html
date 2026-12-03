@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{width:1600px;background:#06111F;color:#fff;font-family:Inter,sans-serif;padding:56px}
+  h1{font:900 44px 'Inter Display';letter-spacing:-1.5px}
+  .sub{color:#8FA0B8;font-size:18px;margin-top:6px}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+  .card{background:#071425;border:1px solid #1f3a63;border-radius:24px;padding:30px}
+  .lab{font:800 13px Inter;letter-spacing:3px;color:#FFC72C;text-transform:uppercase}
+  .name{font:900 28px 'Inter Display';margin:6px 0 22px}
+  .rowl{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .cap{color:#8FA0B8;font-size:14px;line-height:1.55;margin-top:16px}
+  .lock{display:flex;align-items:center;gap:14px;margin-top:22px}
+  .lock .t{font:900 34px 'Inter Display';letter-spacing:-1.5px;line-height:.95}
+</style></head><body>
+<h1>Logo Radar · versi lebih fresh</h1>
+<div class="sub">Warna keluarga Jabar Tren. Sudut membulat, garis lebih ringan, radar yang bercerita.</div>
+<div class="grid" id="g"></div>
+<script>
+const Y='#FFC72C',W='#FFFFFF',N='#0B1F3A',N2='#142E54';
+const cx=110,cy=110,R=70,a=i=>(-90+i*60)*Math.PI/180;
+const P=(v,r=R)=>v.map((k,i)=>[cx+k*r*Math.cos(a(i)),cy+k*r*Math.sin(a(i))]);
+const S=p=>p.map(q=>q.join(',')).join(' ');
+const spokes=(op)=>[0,1,2,3,4,5].map(i=>{const[x,y]=P([1,1,1,1,1,1])[i];return `<line x1="${cx}" y1="${cy}" x2="${x}" y2="${y}" stroke="${W}" stroke-opacity="${op}" stroke-width="4" stroke-linecap="round"/>`}).join('');
+
+const hexgrid=(op,rings=[1,.6])=>rings.map(k=>`<polygon points="${S(P([k,k,k,k,k,k]))}" fill="none" stroke="${W}" stroke-opacity="${op}" stroke-width="4" stroke-linejoin="round"/>`).join('');
+// A DUEL
+function duel(){
+  const lawan=[.5,.45,.78,.88,.72,.45], kita=[.92,.88,.62,.42,.5,.8];
+  return hexgrid(.2)+spokes(.14)+
+  `<polygon points="${S(P(lawan))}" fill="none" stroke="${W}" stroke-width="7" stroke-linejoin="round"/>
+   <polygon points="${S(P(kita))}" fill="${Y}" fill-opacity=".85" stroke="${Y}" stroke-width="8" stroke-linejoin="round"/>`;}
+// B SIMPUL
+function node(){
+  let g='';[1,.66,.33].forEach(k=>P([k,k,k,k,k,k]).forEach(([x,y])=>g+=`<circle cx="${x}" cy="${y}" r="${k==1?4.5:3.5}" fill="${W}" fill-opacity=".4"/>`));
+  const v=[.92,.86,.6,.48,.58,.82],p=P(v);
+  g+=`<polygon points="${S(p)}" fill="${W}" fill-opacity=".08" stroke="${Y}" stroke-width="9" stroke-linejoin="round"/>`;
+  p.forEach(([x,y],i)=>g+=`<circle cx="${x}" cy="${y}" r="${i==0?13:8}" fill="${i==0?Y:W}" ${i==0?'':`stroke="${N}" stroke-width="4"`}/>`);
+  return g;}
+// C TEMBUS
+function tembus(){
+  const v=[1.28,.8,.6,.5,.62,.82],p=P(v);
+  return `<g transform="translate(0,12)">`+hexgrid(.22)+
+   `<polygon points="${S(p)}" fill="${Y}" stroke="${Y}" stroke-width="9" stroke-linejoin="round"/>
+    <circle cx="${p[0][0]}" cy="${p[0][1]}" r="12" fill="${W}"/></g>`;}
+
+const V=[
+ {lab:'Varian A',name:'"Duel"',f:duel,
+  cap:'Dua radar ditumpuk: garis putih = lawan, kuning = tim yang dianalisis. Cerita head-to-head langsung ada di logo. Jaring tipis bersudut bulat, tidak kaku seperti grafik Excel.'},
+ {lab:'Varian B · rekomendasi coach',name:'"Simpul Data"',f:node,
+  cap:'Jaring diganti titik-titik, sudut radar jadi simpul seperti grafik di aplikasi. Satu simpul kuning besar = statistik paling menonjol. Paling "tech".'},
+ {lab:'Varian C',name:'"Tembus Batas"',f:tembus,
+  cap:'Satu sudut radar menembus keluar batas: pemain/tim yang angkanya di atas rata-rata. Paling dinamis dan berenergi.'}
+];
+function av(v,size,word){
+  const inner=word?`<g transform="translate(64,14) scale(.42)">${v.f()}</g>
+   <text x="64" y="142" font-family="Inter Display" font-weight="900" font-size="38" letter-spacing="-2" fill="${W}">jabar</text>
+   <text x="64" y="176" font-family="Inter Display" font-weight="900" font-size="38" letter-spacing="-2" fill="${Y}">arena<tspan fill="${W}">.</tspan></text>`:v.f();
+  return `<svg width="${size}" height="${size}" viewBox="0 0 220 220"><circle cx="110" cy="110" r="110" fill="${N}"/>${inner}</svg>`;}
+const mark=(v,size)=>`<svg width="${size}" height="${size}" viewBox="10 10 200 200">${v.f()}</svg>`;
+document.getElementById('g').innerHTML=V.map(v=>`<div class="card"><div class="lab">${v.lab}</div><div class="name">${v.name}</div>
+<div class="rowl">${av(v,160,false)}${av(v,64,false)}${av(v,40,false)}</div>
+<div class="rowl" style="margin-top:18px">${av(v,160,true)}</div>
+<div class="lock">${mark(v,70)}<div class="t">jabar<br><span style="color:${Y}">arena</span>.</div></div>
+<p class="cap">${v.cap}</p></div>`).join('');
+</script>
+</body></html>
