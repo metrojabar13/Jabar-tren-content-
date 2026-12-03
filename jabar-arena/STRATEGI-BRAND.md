@@ -1,6 +1,6 @@
 # @jabar_arena: Strategi Brand & Positioning v1
 
-Logo & warna final: `jabar-arena/brand/logo-v4.png` (sumber: `logo-v4.html`). Board lama (`brand-board`, `logo-v2`, `logo-v3`) hanya arsip.
+Logo final: `jabar-arena/brand/final/`. Template single post: `brand/template-single.html` (contoh: `final/template-kartu-angka.png`). Board `brand-board`, `logo-v2` s.d. `logo-v6`, `font-v1` hanya arsip proses.
 
 ---
 
@@ -61,12 +61,18 @@ Analogi buat followers: *"Arena-nya dunia, tribunnya di Jabar."*
 
 ## 3. Identitas visual
 
-### Logo (final arah: Heatmap, warna keluarga Jabar Tren)
-Lihat `brand/logo-v4.png`.
-- **Ikon Heatmap:** lapangan dibagi 12 zona (3×4) seperti heatmap analis. Zona dingin navy/putih transparan, satu zona terpanas **kuning** = "di sinilah laga ditentukan". Bisa dianimasikan di Reels.
-- **Wordmark:** `jabar` putih + `arena` kuning + titik putih, bertumpuk, huruf Inter Display Black, sama persis gaya logo @jabar_tren.
-- **Satu keluarga dengan Jabar Tren:** warna & huruf sama, ikon beda (Jabar Tren = pin lokasi, Jabar Arena = heatmap), jadi tidak tertukar.
-- Varian cadangan: B "Kuning Panas" (zona makin panas makin kuning), C "Latar Kuning" (latar kuning, kotak navy).
+### Logo FINAL: Radar "Simpul Data" + Barlow Condensed
+File siap pakai di `brand/final/` (SVG vektor + PNG). Dibangun ulang dengan `brand/build-final.js`.
+- **Ikon:** radar segi enam dengan jaring titik-titik; sudut radar berupa simpul putih, satu simpul kuning besar = statistik paling menonjol.
+- **Wordmark:** `JABAR` putih + `ARENA` kuning + titik putih, huruf **Barlow Condensed Black Italic**, kapital.
+- **File:**
+  - `foto-profil-ikon.png`: foto profil Instagram (ikon saja, paling jelas di ukuran kecil)
+  - `foto-profil-lengkap.png`: ikon + nama, untuk header/kanal lain
+  - `logo-horizontal.png/.svg`: ikon + nama bertumpuk, latar transparan
+  - `watermark.png`: pojok slide berlatar gelap · `watermark-latar-terang.png`: untuk latar terang
+  - `ikon-radar.png`: ikon highlight, stiker, animasi
+- **Satu keluarga dengan Jabar Tren:** warna sama & titik di akhir nama sama; ikon & huruf beda.
+- **Aturan bentuk radar:** jangan pernah simetris selang-seling (bisa membentuk bintang enam sudut).
 
 ### Warna (mengikuti Jabar Tren)
 | Nama | HEX | Porsi | Fungsi |
@@ -78,10 +84,11 @@ Lihat `brand/logo-v4.png`.
 | Abu Biru | `#8FA0B8` | – | Sumber, catatan kecil |
 | Merah Bata | `#FF6B4A` | 2% | Kejutan, kekalahan, rekor negatif (pakai sedikit) |
 
-### Tipografi (semua gratis, Google Fonts)
-- Judul & skor: **Inter Display Black Italic** (alternatif: Anton)
-- Isi: **Inter** Regular/Medium
-- Angka statistik: **JetBrains Mono** (angka rata kolom, kesan "data")
+### Tipografi
+- Logo, judul, label kategori, skor & angka besar: **Barlow Condensed Black Italic** (gratis, OFL)
+- Label tabel/bar: **Barlow Condensed Bold**
+- Isi, caption di slide, sumber: **Inter** Regular/Medium (enak dibaca)
+- File font: `brand/fonts/`
 
 ### Aturan desain
 1. Satu slide = satu angka besar + satu kalimat. Grafik hanya pendukung.
@@ -171,7 +178,7 @@ Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun l
   Jadwal WIB · Indeks Begadang · Uji Alat
   Netral. Bersumber. Anti judi online.
   ```
-- **Highlight profil (ikon heatmap, kuning di navy):** `Jadwal` · `Rapor Prediksi` · `Uji Alat` · `Atlet Jabar` · `Koreksi` · `Kerja Sama`
+- **Highlight profil (ikon radar, kuning di navy):** `Jadwal` · `Rapor Prediksi` · `Uji Alat` · `Atlet Jabar` · `Koreksi` · `Kerja Sama`
 - **3 post tersemat:**
   1. Perkenalan: "Kenapa Jabar Arena beda" (carousel)
   2. Rapor Prediksi bulan ini

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Template single post Jabar Arena 1080x1350. Ganti isi di objek DATA lalu render. -->
+<html lang="id"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(fonts/barlow-condensed-latin-900-italic.woff2);font-weight:900;font-style:italic}
+@font-face{font-family:BarlowB;src:url(fonts/barlow-condensed-latin-700-normal.woff2);font-weight:700}
+  :root{--navy:#0B1F3A;--navy2:#142E54;--yellow:#FFC72C;--white:#fff;--grey:#8FA0B8;--red:#FF6B4A}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:#000}
+  .post{width:1080px;height:1350px;background:var(--navy);position:relative;overflow:hidden;color:#fff;font-family:Inter,sans-serif;padding:80px 84px}
+  .post:before{content:"";position:absolute;right:-180px;top:-180px;width:640px;height:640px;border-radius:50%;
+    background:radial-gradient(circle,#142E54 0,#142E54 40%,transparent 70%);opacity:.9}
+  .tag{position:relative;display:inline-block;background:var(--yellow);color:var(--navy);font:900 34px Barlow;font-style:italic;letter-spacing:1.5px;padding:8px 22px 6px;border-radius:8px;text-transform:uppercase}
+  .kick{position:relative;font:600 30px Inter;color:var(--grey);margin-top:42px}
+  .big{position:relative;font:900 330px Barlow;font-style:italic;color:var(--yellow);line-height:.85;letter-spacing:-4px;margin-top:26px}
+  .head{position:relative;font:900 74px Barlow;font-style:italic;text-transform:uppercase;line-height:.95;margin-top:18px;max-width:880px}
+  .bars{position:relative;margin-top:70px}
+  .row{display:flex;align-items:center;gap:22px;margin:34px 0}
+  .row .l{width:210px;font:700 40px BarlowB;text-transform:uppercase;color:#fff}
+  .row .b{flex:1;height:64px;background:var(--navy2);border-radius:8px;overflow:hidden}
+  .row .b i{display:block;height:100%;background:#fff;border-radius:8px}
+  .row.hi .b i{background:var(--yellow)}
+  .row .v{width:140px;text-align:right;font:900 58px Barlow;font-style:italic}
+  .foot{position:absolute;left:84px;right:84px;bottom:64px;display:flex;justify-content:space-between;align-items:flex-end;border-top:2px solid #1f3a63;padding-top:26px}
+  .src{font:500 24px Inter;color:var(--grey);max-width:560px;line-height:1.35}
+  .wm{height:62px}
+  .contoh{position:absolute;top:84px;right:84px;font:700 22px Inter;color:var(--red);border:2px solid var(--red);padding:6px 12px;border-radius:6px}
+</style></head><body>
+<div class="post" id="post"></div>
+<script>
+// ====== ISI KONTEN DI SINI ======
+const DATA = {
+  contoh: true,                      // false-kan saat pakai data asli
+  tag: 'Angka Pekan Ini',
+  kicker: '[Liga] · Pekan [X] · [Tim]',
+  angka: '71%',
+  judul: 'gol [tim] lahir dari serangan sisi kanan',
+  bars: [ ['Kanan', 71, true], ['Tengah', 18], ['Kiri', 11] ],
+  sumber: 'Sumber: [nama sumber data] · diolah Jabar Arena'
+};
+// =================================
+document.getElementById('post').innerHTML = `
+  ${DATA.contoh ? '<div class="contoh">CONTOH · DATA FIKTIF</div>' : ''}
+  <span class="tag">${DATA.tag}</span>
+  <div class="kick">${DATA.kicker}</div>
+  <div class="big">${DATA.angka}</div>
+  <div class="head">${DATA.judul}</div>
+  <div class="bars">${DATA.bars.map(([l,v,h])=>`<div class="row ${h?'hi':''}"><div class="l">${l}</div><div class="b"><i style="width:${v}%"></i></div><div class="v">${v}%</div></div>`).join('')}</div>
+  <div class="foot"><div class="src">${DATA.sumber}</div><img class="wm" src="final/watermark.png"></div>`;
+</script>
+</body></html>
