@@ -60,7 +60,7 @@
       "seconds": 5.7
     }
   ],
-  "caption": "Bogor dijuluki Kota Hujan, tapi ternyata bukan juara hujan di Indonesia 🌧️\n\nData BMKG 2024 (dikutip BPS di Statistik Indonesia 2025): curah hujan Kota Bogor 4.812 mm setahun. Banyak, tapi cuma peringkat 6. Juara 1-nya Mimika, Papua, dengan 6.610 mm.\n\nKenapa Bogor sering hujan? Kotanya di kaki Gunung Salak, dikelilingi gunung, dan terbuka ke angin laut.\n\nFakta lain:\n🏛️ Nama lamanya Buitenzorg, bahasa Belanda artinya \"tanpa kekhawatiran\", dari Gubernur Jenderal van Imhoff (1745).\n🌳 Kebun Raya Bogor berdiri 18 Mei 1817, digagas ahli botani Reinwardt.\n\nBarudak, kalian tim bawa payung atau tim nekat? Komen 👇\n\nSeri 27 kab/kota Jabar #6 · Berikutnya: Kab. Sumedang\n\nSumber: detik, ANTARA, Wikipedia (Bogor Botanical Gardens, Bogor Palace)\n\n#jabartren #lebihtahujabar #kotabogor #kotahujan #faktaunik",
+  "caption": "Bogor dijuluki Kota Hujan, tapi ternyata bukan juara hujan di Indonesia 🌧️\n\nData BMKG 2024 (dikutip BPS di Statistik Indonesia 2025): curah hujan Kota Bogor 4.812 mm setahun. Banyak, tapi cuma peringkat 6. Juara 1-nya Mimika, Papua, dengan 6.610 mm.\n\nKenapa Bogor sering hujan? Kotanya di kaki Gunung Salak, dikelilingi gunung, dan terbuka ke angin laut.\n\nFakta lain:\n🏛️ Nama lamanya Buitenzorg, bahasa Belanda artinya \"tanpa kekhawatiran\", dari Gubernur Jenderal van Imhoff (1745).\n🌳 Kebun Raya Bogor berdiri 18 Mei 1817, digagas ahli botani Reinwardt.\n\nBarudak, kalian tim bawa payung atau tim nekat? Komen 👇\n\nSeri 27 kab/kota Jabar #6 · Berikutnya: Kab. Sumedang\n\nSumber: detik, ANTARA, Wikipedia (Bogor Botanical Gardens, Bogor Palace) · Video: Istimewa\n\n#jabartren #lebihtahujabar #kotabogor #kotahujan #faktaunik",
   "voiceover_text": "Bogor dijuluki Kota Hujan. Tapi tahu nggak? Bogor ternyata bukan juara hujan di Indonesia! Tahun dua ribu dua puluh empat, curah hujan Kota Bogor empat ribu delapan ratus dua belas milimeter. Banyak, tapi cuma peringkat enam. Juara satunya justru Mimika, Papua: enam ribu enam ratus sepuluh milimeter. Terus, kenapa Bogor sering hujan? Kotanya di kaki Gunung Salak, dikelilingi gunung, dan terbuka ke angin laut. Nama lamanya Buitenzorg. Bahasa Belanda, artinya tanpa kekhawatiran. Dan Kebun Raya Bogor sudah berdiri sejak delapan belas Mei, seribu delapan ratus tujuh belas. Barudak, kalian tim bawa payung atau tim nekat? Komen!",
   "sources": [
     "https://www.detik.com/edu/detikpedia/d-8245881/10-daerah-dengan-curah-hujan-tertinggi-di-ri-nomor-1-bukan-bogor",
@@ -79,6 +79,6 @@
   },
   "music": "aset/musik/lofi-hujan.mp3",
   "music_vol": 0.18,
-  "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des). v2: dirender ulang dengan mesin berita.py (teks karaoke, angka berhitung, grafik peringkat, hujan bergerak) atas permintaan pengguna.",
+  "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des). v2: dirender ulang dengan mesin berita.py (teks karaoke, angka berhitung, grafik peringkat, hujan bergerak) atas permintaan pengguna. v3: video latar Istimewa (sawah, sungai, jalan hujan) slowmo 2x + grading hangat.",
   "engine": "generator/berita.py (berita.json + words.json)"
 }
