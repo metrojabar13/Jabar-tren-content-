@@ -4,24 +4,48 @@ Brand board visual: `jabar-arena/brand/brand-board.png` (sumber: `brand-board.ht
 
 ---
 
+## 0. Cakupan: dunia, dengan rasa Jabar
+
+Nama tetap **Jabar Arena**, tapi liputan mencakup **Liga Inggris, Serie A, Liga Champions, La Liga, Bundesliga, Liga Europa, timnas, Liga 1, dan olahraga Jabar lintas cabang.**
+"Jabar" artinya **dari mana kita melihat**, bukan batas yang kita liput: bahasa tongkrongan Bandung, jam tayang WIB, budaya nobar, plus porsi khusus olahraga Jabar yang nggak digarap akun lain.
+
+Analogi buat followers: *"Arena-nya dunia, tribunnya di Jabar."*
+
+**Porsi liputan:**
+| Kompetisi | Porsi | Alasan |
+|---|---|---|
+| Liga Inggris | 30% | Penonton terbesar di Indonesia, mesin pertumbuhan followers |
+| Liga Champions & Eropa | 20% | Selasa–Kamis jadi konten "laga besar" |
+| Serie A, La Liga, liga lain | 15% | Pembeda: akun lain jarang bahas Serie A pakai data |
+| Liga 1 & timnas | 15% | Persib & tim Jabar, timnas di kualifikasi/turnamen |
+| Olahraga Jabar lintas cabang | 10% | Ciri khas yang nggak bisa ditiru akun nasional |
+| Alat olahraga | 10% | Pilar rekomendasi |
+
 ## 1. Celah pasar: apa yang belum diisi akun olahraga lain
 
 | Yang sudah banyak | Yang masih kosong (ini lahan kita) |
 |---|---|
 | Berita cepat & hype, skor langsung dicomot dari sumber lain | **Penjelasan kenapa** skornya begitu, pakai angka |
 | Akun fans satu klub, isinya bias | **Analis netral** yang berani bilang tim kesayangan main jelek, dengan data |
-| Sepak bola Eropa dan timnas saja | **Olahraga Jawa Barat lintas cabang**: sepak bola, voli, basket, bulu tangkis, futsal, atlet Jabar di PON & SEA Games |
+| Akun bola Eropa terjemahan, rasa "akun luar negeri" | **Analisis Eropa dengan rasa lokal**: jam WIB, bahasa tongkrongan, "laga ini layak begadang nggak?" |
+| Jadwal pakai jam Eropa atau tersebar | **Kartu jadwal WIB** semua liga top + Liga 1 dalam satu tempat, plus "Indeks Begadang" |
+| Hanya liga top | **Olahraga Jawa Barat lintas cabang**: voli, basket, bulu tangkis, futsal, atlet Jabar di PON & SEA Games |
 | Prediksi skor yang ujungnya nyerempet judi online | **Prediksi berbasis data + rapor prediksi terbuka**, tegas anti-judol |
 | Review alat olahraga hasil endorse, harga Jakarta | **Rekomendasi alat jujur per budget**, termasuk merek lokal Jabar (sepatu Cibaduyut, apparel Bandung) |
 | Jadwal tersebar di banyak akun | **Satu jadwal mingguan** semua tim & atlet Jabar dalam satu kartu |
 
 ## 2. Positioning
 
-> **Jabar Arena adalah analis olahraga Jawa Barat yang netral: data dulu, baru debat.**
+> **Jabar Arena adalah analis olahraga dunia dari tribun Jawa Barat: netral, bersumber, data dulu baru debat.**
 
-- **Untuk siapa:** warga Jabar 18–34 tahun yang suka nonton dan main olahraga, aktif debat di kolom komentar, tapi capek dengan akun yang isinya cuma hype.
+- **Untuk siapa:** penggemar bola dan olahraga 18–34 tahun (inti: warga Jabar, tapi terbuka untuk seluruh Indonesia) yang begadang nonton Liga Inggris/Champions, aktif debat di kolom komentar, tapi capek dengan akun yang isinya cuma hype.
 - **Janji:** setiap postingan punya minimal satu angka yang belum kamu tahu, dan sumbernya jelas.
-- **Beda dari yang lain:** satu-satunya akun yang (1) mengumumkan rapor prediksinya sendiri, (2) meliput semua cabang olahraga Jabar, (3) merekomendasikan alat tanpa endorse terselubung.
+- **Beda dari yang lain:** satu-satunya akun yang (1) mengumumkan rapor prediksinya sendiri, (2) membahas liga top Eropa sekaligus olahraga Jabar lintas cabang, (3) bikin semua jadwal dalam WIB dengan Indeks Begadang, (4) merekomendasikan alat tanpa endorse terselubung.
+
+### Fitur khas (signature)
+- **Indeks Begadang (1–5 🌙):** skor tiap laga dini hari berdasarkan data (form, head-to-head, rata-rata gol, taruhan gengsi). "Layak begadang atau tidur aja?" Ini bisa jadi konten yang paling sering dibagikan.
+- **Rapor Prediksi:** persentase prediksi benar/salah per liga, update bulanan.
+- **Bandingkan Jabar:** sesekali bandingkan statistik liga top dengan Liga 1/Persib dengan adil ("Jarak lari rata-rata pemain EPL vs Liga 1").
 - **Tagline utama:** *Data dulu, baru debat.*
 - **Tagline cadangan:** *Baca ulang pertandingannya.* · *Angka nggak pernah baper.*
 
@@ -66,7 +90,7 @@ Sengaja tidak memakai biru Persib atau merah-putih supaya akun terlihat netral d
 
 | Pilar | Porsi | Contoh |
 |---|---|---|
-| **Analisis pertandingan** | 35% | "3 angka yang menjelaskan kenapa tim X kalah", heatmap serangan, xG sederhana |
+| **Analisis pertandingan** | 35% | EPL, UCL, Serie A, Liga 1: "3 angka yang menjelaskan kenapa tim X kalah", heatmap serangan, xG sederhana |
 | **Jadwal & hasil** | 25% | Kartu jadwal pekan ini semua tim Jabar; kartu hasil + 1 angka kunci |
 | **Prediksi & rapor** | 15% | Prediksi berbasis data sebelum laga; rapor prediksi bulanan |
 | **Rekomendasi alat** | 15% | Sepatu futsal di bawah Rp500 ribu, raket untuk pemula, uji jujur merek lokal |
@@ -76,23 +100,25 @@ Sengaja tidak memakai biru Persib atau merah-putih supaya akun terlihat netral d
 
 Dominan single post data (3 dari 5), 1 carousel bercerita, 1 reel bercerita.
 
+Jam disusun mengikuti jam laga Eropa: laga selesai dini hari WIB, orang bangun langsung cari hasil.
+
 | Jam WIB | Format | Isi |
 |---|---|---|
-| 07.00 | **Single** | `JADWAL` hari ini / `HASIL` semalam + 1 angka kunci |
+| 06.30 | **Single** | `HASIL` semalam (Eropa) + 1 angka kunci. Momen paling ramai |
 | 11.30 | **Single** | `ANGKA PEKAN INI`: satu statistik mengejutkan |
 | 15.30 | **Carousel** | Cerita analisis 6–8 slide (lihat kerangka di bawah) |
-| 18.30 | **Single** | `PREDIKSI` laga malam ini / `UJI ALAT` / perbandingan head-to-head |
+| 18.30 | **Single** | `JADWAL` + Indeks Begadang malam ini / `PREDIKSI` / `UJI ALAT` |
 | 20.30 | **Reel** | Storytelling 30–45 detik dengan grafik bergerak + voice over |
 
 ### Kalender mingguan
 | Hari | Tema khusus |
 |---|---|
-| Senin | **Rapor Pekan**: rating pemain & tim Jabar akhir pekan |
-| Selasa | **Uji Alat**: rekomendasi peralatan per budget |
-| Rabu | **Cabang Lain**: voli, basket, bulu tangkis, futsal Jabar |
-| Kamis | **Tebak Skor Data**: kita prediksi, followers adu prediksi di komentar (tanpa taruhan) |
-| Jumat | **Jadwal Akhir Pekan** semua tim Jabar dalam satu kartu |
-| Sabtu | Laga live: hasil cepat + 1 angka kunci |
+| Senin | **Rapor Pekan**: rating pemain & tim terbaik akhir pekan (EPL, Serie A, Liga 1) |
+| Selasa | **Malam Champions**: prediksi + Indeks Begadang laga UCL |
+| Rabu | **Hasil UCL** pagi + **Cabang Lain** sore (voli, basket, bulu tangkis Jabar) |
+| Kamis | **Uji Alat** + **Tebak Skor Data** untuk akhir pekan (tanpa taruhan) |
+| Jumat | **Jadwal Akhir Pekan WIB** semua liga top + Liga 1 dalam satu kartu |
+| Sabtu | Hasil cepat + 1 angka kunci, Liga 1 sore, EPL malam |
 | Minggu | **Cerita Besar**: carousel/reel paling dalam minggu ini |
 
 ### Template single post (dibuat sekali, pakai terus)
@@ -131,13 +157,13 @@ Dominan single post data (3 dari 5), 1 carousel bercerita, 1 reel bercerita.
 
 ## 7. Profil Instagram
 
-- **Nama (bisa dicari):** `Jabar Arena | Analisis Olahraga Jabar`
+- **Nama (bisa dicari):** `Jabar Arena | Analisis Bola & Olahraga`
 - **Bio:**
   ```
   Data dulu, baru debat. 📊
-  Analisis · Jadwal · Hasil · Uji Alat olahraga Jawa Barat
+  EPL · Serie A · UCL · Liga 1 · Olahraga Jabar
+  Jadwal WIB · Indeks Begadang · Uji Alat
   Netral. Bersumber. Anti judi online.
-  ↓ Jadwal pekan ini
   ```
 - **Highlight (ikon logo B, warna lime di navy):** `Jadwal` · `Rapor Prediksi` · `Uji Alat` · `Atlet Jabar` · `Koreksi` · `Kerja Sama`
 - **3 post tersemat:**
@@ -169,7 +195,8 @@ Contoh:
 
 ## 10. Yang harus dihindari
 - Ikut-ikutan berita transfer/rumor tanpa sumber.
-- Memakai logo klub atau liga sebagai elemen desain utama (cukup nama tim dalam teks).
-- Potongan video siaran resmi.
+- Memakai logo klub atau liga sebagai elemen desain utama (cukup nama tim dalam teks). Berlaku juga untuk logo Premier League, Serie A, dan UEFA.
+- Potongan video siaran resmi, termasuk highlight EPL/UCL dan lagu anthem Champions (hak siar & hak cipta musik, rawan takedown).
+- Menyalin infografis akun luar negeri. Ambil datanya, desain ulang, cantumkan sumber.
 - Kata-kata merendahkan suporter atau daerah lain.
 - Prediksi yang menyebut odds/pasaran.
