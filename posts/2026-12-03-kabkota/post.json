@@ -79,5 +79,6 @@
   },
   "music": "aset/musik/lofi-hujan.mp3",
   "music_vol": 0.18,
-  "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des)."
+  "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des). v2: dirender ulang dengan mesin berita.py (teks karaoke, angka berhitung, grafik peringkat, hujan bergerak) atas permintaan pengguna.",
+  "engine": "generator/berita.py (berita.json + words.json)"
 }

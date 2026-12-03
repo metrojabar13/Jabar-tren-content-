@@ -277,12 +277,14 @@ def align_times(tokens, words_json):
     for tok in tokens:
         n = norm(tok)
         hit = None
-        for k in range(j, min(j + 5, len(tr))):
+        for k in range(j, min(j + 9, len(tr))):
             if tr[k][0] == n or (len(n) > 3 and (tr[k][0].startswith(n[:4]) or n.startswith(tr[k][0][:4]))):
                 hit = k
                 break
         if hit is None:
-            out.append(None)
+            # kata yang tak cocok (mis. angka "2024" vs "dua ribu ..."): pakai waktu kata
+            # transkrip berikutnya yang belum terpakai, yaitu saat angka itu mulai diucapkan
+            out.append(tr[j][1] if j < len(tr) else None)
         else:
             out.append(tr[hit][1])
             j = hit + 1
@@ -708,13 +710,67 @@ def w_chips(sp, tl):
 
 
 def w_stat(sp, tl):
-    cw, ch = 820, 200
+    cw = 820
+    ch = 250 if sp.get("sub") else 200
     lay, d = card(cw, ch)
     d.text((40, 30), sp.get("label", "").upper(), font=font(F_SEMI, 24), fill=MUTED)
     d.text((40, 66), sp.get("value", ""), font=font(F_BLACK, 86), fill=YEL)
     if sp.get("sub"):
-        f = font(F_MED, 28)
-        d.text((cw - 40 - d.textlength(sp["sub"], font=f), 120), sp["sub"], font=f, fill=OFF)
+        d.text((40, 180), sp["sub"], font=font(F_MED, 32), fill=OFF)
+    return lay, None
+
+
+def fmt_num(v, sep="."):
+    v = int(round(v))
+    return f"{v:,}".replace(",", sep) if sep else str(v)
+
+
+def w_counter(sp, tl):
+    """Angka besar yang menghitung naik."""
+    cw, ch = 860, 250
+    lay, d = card(cw, ch)
+    d.text((40, 30), sp.get("label", "").upper(), font=font(F_SEMI, 24), fill=MUTED)
+    t0 = sp.get("count_t", 0.3)
+    p = ease_out((tl - t0) / sp.get("count_dur", 1.3))
+    v = sp.get("from", 0) + (sp["to"] - sp.get("from", 0)) * p
+    num = fmt_num(v, sp.get("sep", "."))
+    fn = font(F_BLACK, 120)
+    d.text((40, 62), num, font=fn, fill=YEL)
+    if sp.get("unit"):
+        x = 40 + d.textlength(fmt_num(sp["to"], sp.get("sep", ".")), font=fn) + 26
+        d.text((x, 122), sp["unit"], font=font(F_BOLD, 52), fill=WHITE)
+    if sp.get("sub"):
+        f = font(F_MED, 26)
+        d.text((cw - 40 - d.textlength(sp["sub"], font=f), ch - 52), sp["sub"], font=f, fill=OFF)
+    if p > 0.98 and tl - t0 < sp.get("count_dur", 1.3) + 0.4:   # kilau saat angka selesai
+        k = (tl - t0 - sp.get("count_dur", 1.3) * 0.98) / 0.4
+        d.rounded_rectangle([2, 2, cw - 3, ch - 3], 34, outline=YEL + (int(255 * (1 - clamp(k))),), width=6)
+    return lay, None
+
+
+def w_bars(sp, tl):
+    """Batang peringkat yang tumbuh, satu baris disorot."""
+    items = sp["items"]
+    cw, ch = 900, 100 + 150 * len(items)
+    lay, d = card(cw, ch)
+    d.text((40, 32), sp.get("label", "").upper(), font=font(F_SEMI, 24), fill=MUTED)
+    mx = sp.get("max") or max(it["value"] for it in items) * 1.08
+    for k, it in enumerate(items):
+        y = 90 + 150 * k
+        p = ease_out((tl - it["t"]) / 0.9)
+        a = clamp((tl - it["t"]) / 0.2)
+        if a <= 0:
+            continue
+        hl = it.get("hl")
+        col = YEL if hl else (90, 130, 200)
+        rc = RED if hl else (60, 90, 150)
+        d.ellipse([40, y, 110, y + 70], fill=rc)
+        text_c(d, 75, y + 16, it.get("rank", ""), font(F_BLACK, 30), WHITE)
+        d.text((130, y + 2), it["name"], font=font(F_BOLD, 34), fill=WHITE)
+        bw = (cw - 300) * it["value"] / mx * p
+        rr(d, [130, y + 54, 130 + max(bw, 24), y + 96], 21, fill=col)
+        d.text((150 + max(bw, 24), y + 54), fmt_num(it["value"] * p) + sp.get("unit", ""),
+               font=font(F_BLACK, 36), fill=YEL if hl else OFF)
     return lay, None
 
 
@@ -723,6 +779,7 @@ WIDGETS = {
     "flow": (w_flow, 1080), "namecard": (w_namecard, 330), "map": (w_map, 820),
     "alert": (w_alert, 1070), "checklist": (w_checklist, 820), "route": (w_route, 1060),
     "chips": (w_chips, 1090), "stat": (w_stat, 1070),
+    "counter": (w_counter, 1060), "bars": (w_bars, 1000),
 }
 
 
@@ -761,6 +818,46 @@ def tag_layer(text):
 
 
 # ---------------------------------------------------------------- reel
+_img_cache = {}
+
+
+def load_png(path, width):
+    key = (str(path), width)
+    if key not in _img_cache:
+        im = Image.open(path).convert("RGBA")
+        im = im.crop(im.getbbox())
+        _img_cache[key] = im.resize((width, int(im.height * width / im.width)), Image.LANCZOS)
+    return _img_cache[key]
+
+
+_rain = np.random.default_rng(11).random((110, 4))
+
+
+def rain_layer(tg, strength=1.0):
+    """Garis hujan miring yang jatuh terus (waktu global, mulus antaradegan)."""
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    for x0, y0, sp, ln in _rain:
+        speed = 1400 + 900 * sp
+        L = 40 + 70 * ln
+        y = (y0 * (H + 300) + tg * speed) % (H + 300) - 150
+        x = (x0 * (W + 200) - (y * 0.18)) % (W + 200) - 100
+        a = int((60 + 90 * ln) * strength)
+        d.line([x, y, x - L * 0.18, y + L], fill=(150, 195, 255, a), width=3 if ln > 0.6 else 2)
+    return lay
+
+
+def kicker_layer(text):
+    f = font(F_BLACK, 34)
+    dummy = ImageDraw.Draw(Image.new("RGB", (8, 8)))
+    tw = int(dummy.textlength(text, font=f))
+    lay = Image.new("RGBA", (tw + 64, 66), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    rr(d, [0, 0, tw + 63, 65], 33, fill=YEL)
+    d.text((32, 12), text, font=f, fill=NAVY)
+    return lay
+
+
 class Reel:
     def __init__(self, path):
         self.path = Path(path)
@@ -846,10 +943,12 @@ class Reel:
                 it["t"] = self._when(s, it.get("at"), 0.4)
             for pin in wg.get("pins", []):
                 pin["t"] = self._when(s, pin.get("at"), 0.6)
-            for key in ("off", "tag", "pin", "arrow", "title", "badge"):
+            for key in ("off", "tag", "pin", "arrow", "title", "badge", "count"):
                 if key + "_at" in wg:
                     wg[key + "_t"] = self._when(s, wg[key + "_at"], 0.5)
             wg["_in"] = self._when(s, wg.get("in"), 0.15)
+        if s.get("illus"):
+            s["illus"]["_t"] = self._when(s, s["illus"].get("at"), 0.1)
         if s.get("stamp"):
             s["stamp"]["_t"] = self._when(s, s["stamp"].get("at"), 0.8)
             s["stamp"]["_lay"] = stamp_layer(s["stamp"]["text"])
@@ -872,6 +971,29 @@ class Reel:
             base.alpha_composite(self.shade)
         out_a = 1 - ease_io((tl - (dur - TR_OUT)) / TR_OUT)
         is_navy = bg.kind == "navy"
+        tg = s["_start"] + tl
+
+        # efek hujan
+        if s.get("fx") == "rain":
+            base.alpha_composite(rain_layer(tg, s.get("fx_strength", 1.0)))
+
+        # label atas (kicker)
+        if s.get("kicker"):
+            p = ease_back(tl / 0.45)
+            paste(base, kicker_layer(s["kicker"]), W / 2, s.get("kicker_y", 300) - 50 * (1 - clamp(p)),
+                  alpha=clamp(tl / 0.25) * out_a, scale=max(0.5, p))
+
+        # ilustrasi: muncul memantul lalu mengambang
+        il = s.get("illus")
+        if il:
+            img = load_png(self.root / il["src"], il.get("w", 760))
+            t_in = tl - il.get("_t", 0.1)
+            if t_in > 0:
+                p = ease_back(t_in / 0.55)
+                bob = 10 * math.sin(2 * math.pi * tg / 3.2)
+                breathe = 1 + 0.012 * math.sin(2 * math.pi * tg / 4.1)
+                paste(base, img, W / 2, il.get("y", 660) + bob + 60 * (1 - clamp(p)),
+                      alpha=clamp(t_in / 0.25) * out_a, scale=max(0.3, p) * breathe)
 
         # judul besar
         if s.get("title"):
@@ -939,27 +1061,42 @@ class Reel:
         d.text((x + w1, 1748), t2, font=font(F_BOLD, 24), fill=WHITE)
         lg = logo(86)
         base.alpha_composite(lg, (56, 70))
+        d = ImageDraw.Draw(base)
+        d.rectangle([0, 0, W, 9], fill=(255, 255, 255, 40))
+        d.rectangle([0, 0, int(W * clamp(tg / self.total)), 9], fill=YEL)
         return base.convert("RGB")
 
     def draw_caption(self, base, s, tl, out_a):
         if not s["_layout"]:
             return
         tg = s["_start"] + tl
-        lay = Image.new("RGBA", (W, int(s["_caph"]) + 40), (0, 0, 0, 0))
+        lay = Image.new("RGBA", (W, int(s["_caph"]) + 60), (0, 0, 0, 0))
         d = ImageDraw.Draw(lay)
-        for (w, st, x, by), wt in zip(s["_layout"], s["_wt"]):
+        wts = s["_wt"]
+        karaoke = s.get("karaoke", self.spec.get("karaoke", True))
+        for k, ((w, st, x, by), wt) in enumerate(zip(s["_layout"], wts)):
             p = (tg - wt) / WORD_IN
             if p <= 0:
                 continue
             a = ease_out(p)
             fpath, size, col = STYLE_FONTS[st]
             f = font(fpath, size)
-            dy = 16 * (1 - a)
-            # bayangan tipis
-            d.text((x + 2, by + 3 + dy), w, font=f, fill=(0, 0, 0, int(120 * a)), anchor="ls")
-            d.text((x, by + dy), w, font=f, fill=col + (int(255 * a),), anchor="ls")
+            dy = 22 * (1 - a)
+            by2 = by + dy + 10
+            nxt = wts[k + 1] if k + 1 < len(wts) else wt + 0.6
+            active = karaoke and wt <= tg < max(nxt, wt + 0.18)
+            if active:
+                x0, y0, x1, y1 = f.getbbox(w, anchor="ls")
+                pp = ease_back((tg - wt) / 0.16)
+                pad = 8 * clamp(pp, 0, 1.3)
+                rr(d, [x + x0 - pad, by2 + y0 - pad, x + x1 + pad, by2 + y1 + pad], 12,
+                   fill=YEL + (int(255 * a),))
+                d.text((x, by2), w, font=f, fill=NAVY + (255,), anchor="ls")
+                continue
+            d.text((x + 2, by2 + 3), w, font=f, fill=(0, 0, 0, int(120 * a)), anchor="ls")
+            d.text((x, by2), w, font=f, fill=col + (int(255 * a),), anchor="ls")
         cy = s.get("cap_y", CAP_Y)
-        paste(base, lay, W / 2, cy + lay.height / 2, alpha=out_a)
+        paste(base, lay, W / 2, cy + lay.height / 2 - 10, alpha=out_a)
 
     def draw_outro(self, s, tl):
         dur = s["_dur"]
