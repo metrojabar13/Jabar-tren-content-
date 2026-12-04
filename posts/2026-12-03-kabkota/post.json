@@ -69,7 +69,7 @@
     "https://en.wikipedia.org/wiki/Bogor_Botanical_Gardens",
     "https://en.wikipedia.org/wiki/Bogor_Palace"
   ],
-  "status": "sent_unconfirmed",
+  "status": "posted",
   "voiceover": "voiceover.mp3",
   "voice": {
     "provider": "ElevenLabs",
@@ -79,7 +79,7 @@
   },
   "music": "aset/musik/lofi-hujan.mp3",
   "music_vol": 0.18,
-  "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des). v2: dirender ulang dengan mesin berita.py (teks karaoke, angka berhitung, grafik peringkat, hujan bergerak) atas permintaan pengguna. v3: video latar Istimewa (sawah, sungai, jalan hujan) slowmo 2x + grading hangat.",
+  "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des). v2: dirender ulang dengan mesin berita.py (teks karaoke, angka berhitung, grafik peringkat, hujan bergerak) atas permintaan pengguna. v3: video latar Istimewa (sawah, sungai, jalan hujan) slowmo 2x + grading hangat. Tayang dikonfirmasi pengguna 4 Des (media_id belum terbaca karena cache Windsor).",
   "engine": "generator/berita.py (berita.json + words.json)",
-  "sent_at": "2026-12-03 (Windsor timeout, belum terverifikasi; jangan ulang)"
+  "sent_at": "2026-12-03"
 }
