@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "slot": "20.00",
+  "pillar": "kabkota",
+  "series_no": 7,
+  "daerah": "Kab. Sumedang",
+  "format": "reel",
+  "status": "draft",
+  "voiceover": "voiceover.mp3",
+  "voice": {
+    "provider": "ElevenLabs",
+    "voice_id": "fbWrPiTR3TJJxRSdqryZ",
+    "name": "Vidi - Energetic Indonesian",
+    "model_id": "eleven_multilingual_v2"
+  },
+  "engine": "generator/berita.py (berita.json + words.json)",
+  "music": "aset/musik/lofi-hujan.mp3",
+  "sources": [
+    "https://food.detik.com/berita-boga/d-6004220/tahu-bungkeng-cikal-bakal-tahu-sumedang-yang-ada-sejak-1917",
+    "https://regional.kompas.com/read/2019/11/03/18123171/ini-rahasia-tahu-sumedang-dari-sang-perintis-ong-kino",
+    "https://www.detik.com/jabar/berita/d-6334998/sepenggal-kisah-cadas-pangeran-sumedang-dari-fotografer-belanda",
+    "https://www.cnnindonesia.com/nasional/20230403204850-20-933112/mitos-vs-fakta-sejarah-mas-galak-daendels-dan-cadas-pangeran"
+  ],
+  "catatan": "Menunggu foto/video relevan (pengguna minta foto dari internet + sumber). Akses Wikimedia ditolak sistem izin sesi."
+}
