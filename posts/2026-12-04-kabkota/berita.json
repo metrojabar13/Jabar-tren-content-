@@ -1,38 +1,136 @@
 {
-  "voiceover": "voiceover.mp3", "words": "words.json",
-  "music": "../../aset/musik/lofi-hujan.mp3", "music_vol": 0.16,
-  "scenes": [
-    {"kicker": "SERI KAB/KOTA #7 · KAB. SUMEDANG",
-     "illus": {"src": "../../aset/ilustrasi/keripik.png", "w": 640, "y": 660},
-     "title": "TAHU SUMEDANG", "title_out": 99,
-     "text": "**Tahu Sumedang** ternyata dirintis perantau dari ==Tiongkok!=="},
-    {"kicker": "AWAL 1900-AN",
-     "credit": "Sumber: detikFood, KOMPAS.com",
-     "text": "Awal ==1900-an,== **Ong Kino** bikin tahu buat keluarga dan _tetangga._",
-     "widget": {"type": "namecard", "name": "Ong Kino", "role": "perintis tahu Sumedang", "in": "@ong", "y": 900}},
-    {"kicker": "1917",
-     "credit": "Sumber: detikFood, KOMPAS.com",
-     "text": "Tahun ==1917,== anaknya, **Ong Bung Keng,** meneruskannya. Lahirlah _Tahu Bungkeng._",
-     "widget": {"type": "counter", "label": "Ong Bung Keng meneruskan usaha", "from": 1900, "to": 1917, "sep": "",
-                "sub": "asal nama Tahu Bungkeng", "count_at": "@tahun", "count_dur": 2.2, "in": 0.1, "y": 1000}},
-    {"kicker": "CADAS PANGERAN",
-     "illus": {"src": "../../aset/ilustrasi/ngarai.png", "w": 700, "y": 600},
-     "credit": "Sumber: prasasti Cadas Pangeran (via detikJabar)",
-     "text": "Lalu **Cadas Pangeran:** tebing cadas dibelah untuk ==Jalan Raya Pos,== oleh rakyat _Sumedang._",
-     "widget": {"type": "stat", "label": "Tebing cadas dibobok", "value": "1811–1812", "sub": "26 Nov 1811 – 12 Mar 1812", "in": "@tebing", "y": 1030}},
-    {"kicker": "MITOS ATAU FAKTA?",
-     "illus": {"src": "../../aset/ilustrasi/wayang.png", "w": 620, "y": 640},
-     "text": "Katanya, **Pangeran Kornel** menyalami Daendels pakai ==tangan kiri.=="},
-    {"kicker": "FAKTANYA",
-     "illus": {"src": "../../aset/ilustrasi/naskah.png", "w": 640, "y": 640},
-     "credit": "Sejarawan UI Djoko Marihandono (via CNN Indonesia)",
-     "text": "Tapi kisah ini ==tidak tercatat== di _arsip._",
-     "stamp": {"text": "TIDAK ADA DI ARSIP", "at": "@arsip", "y": 1060, "dx": 0}},
-    {"kicker": "GILIRAN KAMU",
-     "text": "Barudak, tahu Sumedang dicocol ==cengek== atau _kecap?_ **Komen!**",
-     "widget": {"type": "chips", "label": "PILIH TIM", "y": 1090, "in": 0.1,
-                "items": [{"text": "Tim cengek", "at": "@cengek"}, {"text": "Tim kecap", "at": "@kecap"}]}},
-    {"type": "outro", "headline": "Tahu Sumedang dirintis perantau Tiongkok & mitos Cadas Pangeran", "thumb": "cover.jpg",
-     "label": "KAB. SUMEDANG", "dur": 3.5}
-  ]
+ "voiceover": "voiceover.mp3",
+ "words": "words.json",
+ "music": "../../aset/musik/lofi-hujan.mp3",
+ "music_vol": 0.16,
+ "scenes": [
+  {
+   "kicker": "SERI KAB/KOTA #7 · KAB. SUMEDANG",
+   "title": "TAHU SUMEDANG",
+   "title_out": 99,
+   "text": "**Tahu Sumedang** ternyata dirintis perantau dari ==Tiongkok!==",
+   "bg": {
+    "video": "seg1.mp4",
+    "start": 0,
+    "zoom": 0.04
+   },
+   "credit": "Video: Istimewa (Humas Pemkab Sumedang)"
+  },
+  {
+   "kicker": "AWAL 1900-AN",
+   "credit": "Sumber: detikFood, KOMPAS.com · Video: Istimewa (Humas Pemkab Sumedang)",
+   "text": "Awal ==1900-an,== **Ong Kino** bikin tahu buat keluarga dan _tetangga._",
+   "widget": {
+    "type": "namecard",
+    "name": "Ong Kino",
+    "role": "perintis tahu Sumedang",
+    "in": "@ong",
+    "y": 900
+   },
+   "bg": {
+    "video": "seg2.mp4",
+    "start": 0,
+    "zoom": 0.04
+   }
+  },
+  {
+   "kicker": "1917",
+   "credit": "Sumber: detikFood, KOMPAS.com · Video: Istimewa (Humas Pemkab Sumedang)",
+   "text": "Tahun ==1917,== anaknya, **Ong Bung Keng,** meneruskannya. Lahirlah _Tahu Bungkeng._",
+   "widget": {
+    "type": "counter",
+    "label": "Ong Bung Keng meneruskan usaha",
+    "from": 1900,
+    "to": 1917,
+    "sep": "",
+    "sub": "asal nama Tahu Bungkeng",
+    "count_at": "@tahun",
+    "count_dur": 2.2,
+    "in": 0.1,
+    "y": 1000
+   },
+   "bg": {
+    "video": "seg3.mp4",
+    "start": 0,
+    "zoom": 0.04
+   }
+  },
+  {
+   "kicker": "CADAS PANGERAN",
+   "credit": "Sumber: prasasti Cadas Pangeran (via detikJabar) · Video: Istimewa (Humas Pemkab Sumedang)",
+   "text": "Lalu **Cadas Pangeran:** tebing cadas dibelah untuk ==Jalan Raya Pos,== oleh rakyat _Sumedang._",
+   "widget": {
+    "type": "stat",
+    "label": "Tebing cadas dibobok",
+    "value": "1811–1812",
+    "sub": "26 Nov 1811 – 12 Mar 1812",
+    "in": "@tebing",
+    "y": 1030
+   },
+   "bg": {
+    "video": "seg4.mp4",
+    "start": 0,
+    "zoom": 0.04
+   }
+  },
+  {
+   "kicker": "MITOS ATAU FAKTA?",
+   "text": "Katanya, **Pangeran Kornel** menyalami Daendels pakai ==tangan kiri.==",
+   "bg": {
+    "video": "seg5.mp4",
+    "start": 0,
+    "zoom": 0.04
+   },
+   "credit": "Video: Istimewa (Humas Pemkab Sumedang)"
+  },
+  {
+   "kicker": "FAKTANYA",
+   "credit": "Sejarawan UI Djoko Marihandono (via CNN Indonesia) · Video: Istimewa (Humas Pemkab Sumedang)",
+   "text": "Tapi kisah ini ==tidak tercatat== di _arsip._",
+   "stamp": {
+    "text": "TIDAK ADA DI ARSIP",
+    "at": "@arsip",
+    "y": 1060,
+    "dx": 0
+   },
+   "bg": {
+    "video": "seg6.mp4",
+    "start": 0,
+    "zoom": 0.04
+   }
+  },
+  {
+   "kicker": "GILIRAN KAMU",
+   "text": "Barudak, tahu Sumedang dicocol ==cengek== atau _kecap?_ **Komen!**",
+   "widget": {
+    "type": "chips",
+    "label": "PILIH TIM",
+    "y": 1090,
+    "in": 0.1,
+    "items": [
+     {
+      "text": "Tim cengek",
+      "at": "@cengek"
+     },
+     {
+      "text": "Tim kecap",
+      "at": "@kecap"
+     }
+    ]
+   },
+   "bg": {
+    "video": "seg7.mp4",
+    "start": 0,
+    "zoom": 0.04
+   },
+   "credit": "Video: Istimewa (Humas Pemkab Sumedang)"
+  },
+  {
+   "type": "outro",
+   "headline": "Tahu Sumedang dirintis perantau Tiongkok & mitos Cadas Pangeran",
+   "thumb": "cover.jpg",
+   "label": "KAB. SUMEDANG",
+   "dur": 3.5
+  }
+ ]
 }
