@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-04",
+  "format": "single",
+  "pillar": "ekonomi",
+  "label": "Harga Gawai",
+  "status": "draft",
+  "caption": "HP, laptop, dan tablet makin mahal, Barudak 📱💻\n\nPenyebabnya chip memori. Pabrik memori kini memprioritaskan pusat data AI, jadi pasokan untuk gawai kita makin seret dan harganya ikut naik.\n\n📌 Menurut IDC, harga chip DRAM (RAM) naik 47% dan NAND (penyimpanan) naik 63% pada kuartal II 2026.\n📌 IDC memperkirakan harga rata-rata HP di dunia naik 28,7% sepanjang 2026, dan harga rata-rata PC & laptop naik 34,8% pada kuartal IV 2026 dibanding tahun lalu.\n📌 Vendor besar diproyeksikan menaikkan harga 10–30% di semua lini produk. Harga diperkirakan belum stabil sebelum paruh kedua 2028.\n📌 Di Indonesia, harga laptop di ITC Kuningan sempat naik Rp2–4 juta (April 2026), dan harga iPad naik Rp500 ribu sampai Rp2 jutaan per model (Juni 2026).\n\nKalau memang perlu gawai baru, bandingkan harga di beberapa toko dulu sebelum beli.\n\nBarudak, masih kuat ganti HP tahun depan? Komen 👇\n\nSumber: IDC (via The Register, CNN Indonesia), CNBC Indonesia, Bisnis.com\n\n#jabartren #lebihtahujabar #hargahp #hargalaptop #gadget",
+  "sources": [
+    "https://www.theregister.com/personal-tech/2026/12/03/pc-and-phone-buyers-face-another-two-years-of-memory-misery/5314342",
+    "https://www.cnnindonesia.com/teknologi/20261203193043-206-1434759/kebutuhan-chip-memori-untuk-ai-melonjak-harga-hp-makin-mahal",
+    "https://www.cnbcindonesia.com/tech/20260407152905-37-724609/harga-laptop-naik-gila-gilaan-di-indonesia-pedagang-itc-teriak",
+    "https://teknologi.bisnis.com/read/20260626/280/1983575/apple-naikkan-harga-macbook-hingga-ipad-selisih-hingga-rp2-jutaan"
+  ],
+  "catatan": "Grafis buatan sendiri (make.py). Angka dari cuplikan hasil pencarian; halaman sumber tidak bisa dibuka langsung (DNS diblokir proxy)."
+}
