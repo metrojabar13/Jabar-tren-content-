@@ -15,3 +15,10 @@ Video: rekaman tribun milik/eksklusif Jabar Arena (konfirmasi pemilik akun 5/12)
 - Warna kartu tidak jelas di video; "kartu merah langsung" dari laporan media.
 - Video tidak menunjukkan lokasi persis jegalan relatif ke kotak penalti; teks tidak mengklaimnya.
 - Jangan pakai kata yang menghina Arhan; leluconnya soal situasi.
+
+## Voice over (reel-vo.mp4)
+- Suara: Edge TTS `id-ID-ArdiNeural`, rate +8%. Gratis, tanpa akun.
+- Audio tribun asli diturunkan ke 28%, VO di atasnya.
+- Card statis diperpanjang biar VO nggak kepotong: c0 3,8 dtk, c5 7,8 dtk, c6 5,9 dtk, c7 9,5 dtk. Klip video tidak diubah.
+- Total 48,5 detik (versi tanpa VO: reel.mp4, 37 detik).
+- Naskah VO isinya sama dengan teks di layar, tidak ada klaim baru. "Dijegal" dipakai tanpa "dari belakang" karena video tidak membuktikannya.
