@@ -22,3 +22,6 @@ Video: rekaman tribun milik/eksklusif Jabar Arena (konfirmasi pemilik akun 5/12)
 - Card statis diperpanjang biar VO nggak kepotong: c0 3,8 dtk, c5 7,8 dtk, c6 5,9 dtk, c7 9,5 dtk. Klip video tidak diubah.
 - Total 48,5 detik (versi tanpa VO: reel.mp4, 37 detik).
 - Naskah VO isinya sama dengan teks di layar, tidak ada klaim baru. "Dijegal" dipakai tanpa "dari belakang" karena video tidak membuktikannya.
+
+## Status
+- Dijadwalkan di Metricool: Sabtu 5/12 10.09 WIB sebagai Reel IG (reel-vo.mp4), id 455004653.

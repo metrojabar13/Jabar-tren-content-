@@ -17,3 +17,6 @@ Dihitung sendiri: 18/6 = 3,0 dan 19/11 ≈ 1,7 poin per laga.
 - [ ] Klasemen bisa berubah kalau ada laga pekan 12 Jumat/Sabtu yang melibatkan tim di sekitar Persib/Persebaya; cek ligaindonesiabaru.com.
 - [ ] Peralta masih absen? Cek rilis Persib H-1.
 - [ ] Tidak dipakai: kandang/tandang 4 laga terakhir dan pemenang adu penalti Piala Presiden (sumber belum cukup).
+
+## Status
+- Dijadwalkan di Metricool: Sabtu 5/12 10.15 WIB sebagai carousel IG 6 slide, id 455004763.
