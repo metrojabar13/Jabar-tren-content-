@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "format": "reel",
+  "pillar": "wisata",
+  "label": "Braga",
+  "status": "draft",
+  "caption": "Foto ala Paris sekarang cukup di Braga, Barudak 🗼📸\n\nNamanya Selkachi Paris Van Java, studio foto bernuansa Eropa klasik di Jalan Naripan No. 1, Braga, Bandung. Ini gerai kedua Selkachi setelah Ciwalk yang bernuansa Korea.\n\n📌 Ada 5 ruangan tematik: tram, vinyl, wine, lift, dan resto bar.\n📌 Renovasinya hampir 6 bulan, termasuk detail eksterior gedung.\n📌 Harga satuan Rp50.000 per ruangan. Paket 5 ruangan Rp80.000–Rp120.000.\n📌 Selama grand opening ada diskon 20% untuk semua item.\n📌 Idealnya 4–5 orang per ruangan, maksimal 6 orang.\n\nBarudak, mau foto di ruangan yang mana? Komen 👇\n\nSumber: Endrian Sofiandi, Direktur Utama Adhivasindo Group (5/12/2026) · Video: Istimewa\n\n#jabartren #lebihtahujabar #braga #bandung #studiofoto",
+  "voiceover": "voiceover.mp3",
+  "voice": {
+    "provider": "Speko (Cartesia)",
+    "voice_id": "a053f6bc-7df4-40de-96d4-de026bc47ce8",
+    "name": "Andi - Dynamic Presenter",
+    "model": "sonic-3.5"
+  },
+  "engine": "generator/berita.py (berita.json + words.json)",
+  "music": "aset/musik/lofi-hujan.mp3",
+  "catatan": "Bahan artikel & 20 video dari pengguna (5 Des). VO pakai Speko karena kredit ElevenLabs habis (sisa 58). Harga & fakta dari kutipan Endrian di artikel."
+}
