@@ -81,5 +81,8 @@
   "music_vol": 0.18,
   "catatan": "Musik: instrumental orisinal buatan generator/musik.py (bebas hak cipta pihak lain). Pengguna minta lanjut seri + musik free (3 Des). v2: dirender ulang dengan mesin berita.py (teks karaoke, angka berhitung, grafik peringkat, hujan bergerak) atas permintaan pengguna. v3: video latar Istimewa (sawah, sungai, jalan hujan) slowmo 2x + grading hangat. Tayang dikonfirmasi pengguna 4 Des (media_id belum terbaca karena cache Windsor).",
   "engine": "generator/berita.py (berita.json + words.json)",
-  "sent_at": "2026-12-03"
+  "sent_at": "2026-12-03",
+  "media_id": "17991095333886558",
+  "permalink": "https://www.instagram.com/reel/DgfdWMQBLef/",
+  "posted_at": "2026-12-03"
 }
