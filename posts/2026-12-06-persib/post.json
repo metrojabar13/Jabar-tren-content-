@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-06",
+  "format": "single",
+  "pillar": "olahraga",
+  "label": "Statistik Persebaya vs Persib",
+  "status": "draft",
+  "caption": "Sempat tertinggal, Persib balik menang 3-1 di kandang Persebaya, Barudak 💙\n\nPersebaya unggul lebih dulu lewat penalti Francisco Rivera menjelang turun minum (45+3'). Di babak kedua, Persib mencetak tiga gol: Gabriel Mutombo (48'), Balsa Sekulic (78'), dan Luka Menalo (81').\n\n📊 Statistik Persebaya vs Persib:\n📌 Penguasaan bola 42% : 58%\n📌 Tembakan 10 : 6, tepat sasaran 4 : 5\n📌 Umpan 302 : 420, akurasi 84% : 88%\n📌 Tendangan sudut 3 : 0\n📌 Pelanggaran 20 : 17, kartu kuning 4 : 4\n\nPersebaya lebih sering menembak, tapi Persib lebih efektif. Dari 6 tembakan, 5 tepat sasaran dan 3 jadi gol.\n\nHasil ini membawa Persib naik ke posisi 5 klasemen dengan 22 poin. Persebaya turun ke posisi 12 dengan 14 poin.\n\nBarudak, siapa man of the match versi kalian? Komen 👇\n\nSumber: detikSport, Bola.net, ANTARA, Okezone\n\n#jabartren #lebihtahujabar #persib #superleague #persibday",
+  "sources": [
+    "https://sport.detik.com/sepakbola/liga-indonesia/statistik-pertandingan-persebaya-surabaya-vs-persib-bandung-2026-2027",
+    "https://www.bola.net/indonesia/hasil-persebaya-vs-persib-epic-comeback-maung-bandung-di-kandang-buaya-215e81.html",
+    "https://jabar.antaranews.com/berita/723359/hasil--klasemen-persebaya-vs-persib-bandung-pangeran-biru-peringkat-5",
+    "https://jatim.antaranews.com/berita/1127811/persib-bungkam-tuan-rumah-persebaya-3-1",
+    "https://bola.okezone.com/read/2026/12/06/49/3258288/hasil-persebaya-surabaya-vs-persib-bandung-di-super-league-2026-2027-sempat-tertinggal-pangeran-biru-menang-3-1"
+  ],
+  "catatan": "Grafis buatan sendiri (make.py), tanpa logo klub. Angka dari cuplikan hasil pencarian. Menit penalti Rivera: 45+3 (ANTARA Jatim), Okezone menulis 45+2."
+}
