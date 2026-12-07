@@ -54,8 +54,9 @@
       "no": 8,
       "daerah": "Kab. Purwakarta",
       "ide": "Waduk Jatiluhur",
-      "done": false,
-      "tanggal": null
+      "done": true,
+      "tanggal": null,
+      "post": "posts/2026-12-05-kabkota"
     },
     {
       "no": 9,
