@@ -58,6 +58,16 @@
 .cmp2 .v{font:900 190px Barlow;font-style:italic;line-height:.95}
 .cmp2 .d{font:500 30px Inter;color:#dfe6f0;line-height:1.35}
 .li span{font-size:34px}
+.ph{position:absolute;right:0;top:0;width:700px;height:1060px;object-fit:cover;object-position:center top;-webkit-mask-image:linear-gradient(to left,#000 45%,transparent 100%),linear-gradient(to top,transparent 0,#000 30%);-webkit-mask-composite:source-in;mask-composite:intersect;opacity:.9}
+.s > .ph{position:absolute}
+#s1 h1,#s1 .lead,#s1 .st{text-shadow:0 4px 24px rgba(11,31,58,.9)}
+.two{display:grid;grid-template-columns:1fr 400px;gap:34px;margin-top:20px;align-items:start}
+.two .li{padding:22px 0}
+.two .li .n{width:70px;font-size:60px}
+.two .li b{font-size:44px}
+.two .li span{font-size:29px}
+.shot{width:400px;border-radius:14px;border:3px solid var(--line);display:block}
+.cap{font:500 22px Inter;color:var(--grey);margin-top:10px;line-height:1.3}
 .pc{display:grid;grid-template-columns:1fr 330px;gap:20px;align-items:center;padding:28px 0;border-bottom:2px solid var(--line)}
 .pc b{display:block;font:900 48px Barlow;font-style:italic;text-transform:uppercase;line-height:1}
 .pc span{font:500 29px Inter;color:var(--grey);line-height:1.35;display:block;margin-top:8px}
@@ -69,17 +79,19 @@ const T=6;
 const hd=(i,tag,red)=>`<div class="hd">${tag?`<span class="tag ${red?'r':''}">${tag}</span>`:'<span></span>'}<span class="pg">${String(i).padStart(2,'0')} / 0${T}</span></div>`;
 const foot=(src)=>`<div class="foot"><div class="src">${src}</div><img class="wm" src="../../brand/final/watermark.png"></div>`;
 const S=[
-[`${hd(1,'Apa kata aturan',true)}
+[`<img class="ph" src="foto/haye.jpg">${hd(1,'Apa kata aturan',true)}
  <h1>Kalau<br>terbukti,<br><span class="y">hukumannya<br>apa?</span></h1>
  <p class="lead" style="font-size:48px;margin-top:44px">Dugaan pemukulan pemain Persib usai laga Persebaya 1–3 Persib, Minggu 6/12 di GBT. <b class="y">Kami buka buku aturannya.</b></p>
  <div class="st">Status: belum ada putusan Komdis</div>`,
- 'Sumber: Kompas, detik, CNN Indonesia (6–7/12/2026)'],
+ 'Sumber: Kompas, detik, CNN Indonesia (6–7/12/2026). Foto: istimewa'],
 [`${hd(2,'Yang sudah diketahui')}
  <h2>Apa yang<br><span class="y">terjadi?</span></h2>
- <div class="li"><div class="n">01</div><div><b>Usai laga, di dalam stadion</b><span>Thom Haye mengaku dipukul dari belakang oleh "pemain nomor 40 Persebaya".</span></div></div>
+ <div class="two"><div>
+ <div class="li"><div class="n">01</div><div><b>Usai laga</b><span>Thom Haye mengaku dipukul dari belakang oleh "pemain nomor 40 Persebaya".</span></div></div>
  <div class="li"><div class="n">02</div><div><b>Tiga pemain Persib</b><span>Kiper Teja Paku Alam dan Fitrah Maulana juga disebut jadi korban.</span></div></div>
- <div class="li" style="border:0"><div class="n">03</div><div><b>Persebaya minta maaf</b><span>Klub mengakui satu pemain dan satu ofisial terlibat, dan menyiapkan sanksi internal.</span></div></div>`,
- 'Sumber: IG Story Thom Haye via Kompas; rilis Persebaya via Suara, Disway'],
+ <div class="li" style="border:0"><div class="n">03</div><div><b>Persebaya minta maaf</b><span>Klub mengakui satu pemain dan satu ofisial terlibat.</span></div></div>
+ </div><div><img class="shot" src="foto/pernyataan-id.jpg"><div class="cap">Pernyataan Thom Haye di IG Story, 6/12/2026</div></div></div>`,
+ 'Sumber: IG Story Thom Haye via Kompas; rilis Persebaya via Suara, Disway. Foto: istimewa'],
 [`${hd(3,'Kenapa nggak ada kartu?')}
  <h2>Wasit nggak lihat,<br><span class="y">Komdis yang turun</span></h2>
  <p class="lead" style="margin-top:24px">Kejadiannya setelah laga, di luar pengawasan wasit. Kasus begini masuk <b class="y">pasal 48A</b> Kode Disiplin PSSI: tingkah laku buruk yang luput dari perangkat pertandingan.</p>
