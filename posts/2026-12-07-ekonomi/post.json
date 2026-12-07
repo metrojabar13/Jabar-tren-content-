@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "format": "carousel",
+  "pillar": "ekonomi",
+  "label": "Data BPS vs dompet warga",
+  "status": "draft",
+  "caption": "Kata BPS ekonomi Jabar tumbuh 5,89%. Kata dompet, kok hidup makin berat? 🤔\n\nDua-duanya bisa benar, Barudak. Data BPS mengukur rata-rata, sedangkan yang kita rasakan adalah kondisi masing-masing rumah tangga. Ini 4 alasan kenapa angkanya terasa beda:\n\n1️⃣ Inflasi itu rata-rata ratusan barang. Inflasi tahunan Jabar November 2026 \"cuma\" 2,65%, tapi penyumbang utamanya justru barang yang dibeli tiap hari: bensin, beras, cabai rawit, minyak goreng. Deflasi 0,09% juga bukan berarti harga kembali murah.\n\n2️⃣ Ekonomi tumbuh, tapi tidak merata. Pada triwulan III 2026, belanja pemerintah tumbuh 28,34% dan akomodasi & makan minum 14,54%. Industri pengolahan tumbuh 4,98%.\n\n3️⃣ Persen turun, orangnya belum tentu berkurang. Pengangguran Jabar 6,67% (Agustus 2026), masih jauh di atas nasional 4,75%. Pada Mei 2026, persentasenya turun tapi jumlah penganggur bertambah sekitar 6 ribu orang jadi 1,79 juta.\n\n4️⃣ Daya beli itu harga dibanding penghasilan. Kalau gaji tidak ikut naik, dompet tetap terasa tipis meski harga berhenti naik.\n\nJadi, bukan berarti data BPS salah. Yang perlu kita kritisi adalah kebijakan yang cuma bersandar pada angka rata-rata dan lupa pada warga yang tertinggal.\n\nBarudak, ekonomi versi dompet kalian gimana? Komen 👇\n\nSumber: BPS Jabar (via detikJabar, kumparan, Pikiran Rakyat, Warta Ekonomi, Pojoksatu, Tribun Jabar), Fortune IDN, Katadata, GoodStats, Beritasatu, CNN Indonesia\n\n#jabartren #lebihtahujabar #ekonomijabar #dayabeli #bpsjabar",
+  "slides": [
+    "slide-01.jpg",
+    "slide-02.jpg",
+    "slide-03.jpg",
+    "slide-04.jpg",
+    "slide-05.jpg",
+    "slide-06.jpg"
+  ],
+  "sources": [
+    "https://kumparan.com/kumparanbisnis/ekonomi-jabar-triwulan-iii-2026-tumbuh-5-89-persen-lebih-tinggi-dibandingkan-nasional-28WEq4UxueC",
+    "https://www.detik.com/jabar/bisnis/d-8740884/bps-rilis-ekonomi-jabar-tumbuh-5-89-persen-kdm-soroti-pengangguran",
+    "https://bogor.pojoksatu.id/nasional/ekonomi-jawa-barat-tumbuh-5-89-persen-sektor-akomodasi-dan-makan-minum-tertinggi",
+    "https://wartaekonomi.co.id/read651778/jawa-barat-deflasi-009-persen-pada-november-2026-harga-pangan-jadi-penekan-inflasi",
+    "https://koran.pikiran-rakyat.com/ekonomi/pr-30310590390/jawa-barat-alami-deflasi-009-persen-pada-november-2026-inflasi-tahunan-melambat",
+    "https://kapol.id/angka-pengangguran-di-jawa-barat-turun-tipis-bps-jabar-catat-tpt-agustus-2026-sebesar-667-persen/",
+    "https://jabar.tribunnews.com/jabar-region/1180638/bps-catat-pengangguran-jawa-barat-meningkat-614-ribu-tembus-179-juta-orang",
+    "https://www.fortuneidn.com/news/provinsi-dengan-tingkat-pengangguran-tertinggi-2026-versi-bps-d7w02-00-lflgw-1qgths",
+    "https://katadata.co.id/amp/finansial/makro/6aec0ca522957/bps-catat-jumlah-orang-menganggur-di-ri-turun-jadi-7-38-juta-orang",
+    "https://goodstats.id/publication/keadaan-ketenagakerjaan-provinsi-jawa-barat-agustus-2026-hcSq0",
+    "https://www.beritasatu.com/bplus/2994037/ekonomi-naik-daya-beli-terjepit",
+    "https://www.cnnindonesia.com/ekonomi/20261104160434-537-1423292/jelang-akhir-tahun-ri-justru-deflasi-ada-apa-dengan-daya-beli",
+    "https://www.koranmanado.co.id/bps-deflasi-daya-beli-november"
+  ],
+  "catatan": "Grafis buatan sendiri. Angka dari cuplikan hasil pencarian. Jumlah 1,79 juta penganggur = data Mei 2026 (bukan Agustus). Kutipan Syafruddin Karimi via Koran Manado/CNN; Rahma Gafmi via Beritasatu."
+}
