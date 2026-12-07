@@ -30,4 +30,4 @@ Topik: dugaan pemukulan pemain Persib usai Persebaya 1-3 Persib, 6/12/2026, GBT.
 - Update konten begitu Komdis memutus.
 
 ## Cover
-- Split dua foto terpisah (Haye kiri, No. 40 kanan) dengan garis kuning dan badge VS, permintaan user untuk hook. Sengaja dipisah tegas: tidak ada foto mereka berdua bersama, jadi jangan dibuat seolah-olah satu foto kejadian.
+- Split dua foto terpisah (Haye kiri, No. 40 kanan) dengan garis kuning (badge VS dihapus atas permintaan user), permintaan user untuk hook. Foto No. 40 di cover beda dengan slide 3 (foto selebrasi, di-crop). Sengaja dipisah tegas: tidak ada foto mereka berdua bersama, jadi jangan dibuat seolah-olah satu foto kejadian.
