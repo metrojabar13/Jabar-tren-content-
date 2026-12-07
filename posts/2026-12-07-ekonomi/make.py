@@ -45,14 +45,14 @@ d.text((60,500),'KATA DOMPET:',font=font(F_BLACK,40),fill=RED)
 d.text((60,550),'Kok hidup',font=font(F_BLACK,86),fill=WH)
 d.text((60,646),'makin berat?',font=font(F_BLACK,86),fill=Y)
 card(d,800,300)
-y=para(d,80,830,'Dua-duanya bisa benar. Begini cara membaca data BPS supaya kita bisa kritis, tanpa asal menuduh.',font(F_SEMI,36),WH,maxw=W-160,lh=50)
-d.text((80,1040),'Geser untuk 4 alasannya  →',font=font(F_BLACK,32),fill=Y)
+y=para(d,80,830,'Rilis BPS Jabar membuat ekonomi terlihat baik-baik saja. Padahal angka rata-rata bisa menutupi warga yang makin terjepit.',font(F_SEMI,36),WH,maxw=W-160,lh=50)
+d.text((80,1040),'Ini 4 hal yang tak terlihat di rilis BPS  →',font=font(F_BLACK,32),fill=Y)
 src(d,'Data: BPS Jabar (rilis Nov–Des 2026)')
 im.save(OUT+'slide-01.jpg',quality=92)
 
 # 2 kata BPS
 im,d=base('KATA BPS JABAR',2)
-para(d,60,170,'Ini angka resminya',font(F_BLACK,56),WH)
+para(d,60,170,'Versi rilis BPS: semua tampak baik',font(F_BLACK,52),WH)
 stats=[('Pertumbuhan ekonomi','5,89%','Triwulan III 2026, di atas nasional (5,47%)',GRN),
        ('Inflasi tahunan','2,65%','November 2026. Bulanannya malah deflasi 0,09%',SKY),
        ('Pengangguran terbuka','6,67%','Agustus 2026, turun dari 6,77%',SKY),
@@ -121,7 +121,7 @@ d.text((80,y+28),'MEI 2026',font=font(F_BLACK,25),fill=Y)
 para(d,80,y+72,'Tingkat pengangguran turun ke 6,61%, tapi jumlah penganggur justru bertambah ±6 ribu orang jadi 1,79 juta.',font(F_SEMI,32),WH,maxw=W-160,lh=44)
 y+=300
 card(d,y,200,outline=True)
-para(d,80,y+30,'Penduduk bertambah, jadi persen bisa turun walau jumlah orangnya naik. Lihat juga 7,97% warga yang setengah menganggur.',font(F_MED,30),WH,maxw=W-160,lh=42)
+para(d,80,y+30,'Catatan: BPS menghitung orang "bekerja" bila bekerja minimal 1 jam seminggu. Masih ada 7,97% warga yang setengah menganggur.',font(F_MED,30),WH,maxw=W-160,lh=42)
 src(d,'Sumber: BPS via detikJabar, Tribun Jabar, Fortune IDN, Katadata, GoodStats')
 im.save(OUT+'slide-05.jpg',quality=92)
 
@@ -133,9 +133,9 @@ y+=50
 para(d,60,y,'"Daya beli melemah ketika pendapatan kehilangan kemampuan membeli, bukan ketika harga turun."',font(F_SEMI,30),Y,lh=42)
 d.text((60,y+134),'— Syafruddin Karimi, ekonom Universitas Andalas',font=font(F_MED,24),fill=GR)
 y+=230
-card(d,y,340)
-d.text((80,y+28),'JADI, DATA BPS SALAH?',font=font(F_BLACK,32),fill=Y)
-para(d,80,y+78,'Belum tentu. Data BPS mengukur rata-rata. Yang perlu kita kritisi: kebijakan yang cuma bersandar pada rata-rata dan lupa pada warga yang tertinggal.',font(F_SEMI,31),WH,maxw=W-160,lh=44)
+card(d,y,380)
+d.text((80,y+28),'YANG HARUS DIKRITISI',font=font(F_BLACK,32),fill=Y)
+para(d,80,y+78,'Rilis BPS menonjolkan angka rata-rata yang tampak bagus. Rilisnya juga perlu menyorot harga sembako, jumlah orang menganggur, dan kondisi warga berpenghasilan rendah. Pemerintah jangan klaim berhasil hanya dari rata-rata.',font(F_SEMI,31),WH,maxw=W-160,lh=44)
 f=font(F_SEMI,32); t='Barudak, ekonomi versi dompet kalian gimana?'
 d.text(((W-d.textlength(t,font=f))/2,H-150),t,font=f,fill=WH)
 src(d,'Sumber: CNN Indonesia, Koran Manado (Nov 2026)')
