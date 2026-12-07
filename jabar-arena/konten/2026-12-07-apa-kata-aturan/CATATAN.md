@@ -4,9 +4,9 @@ Topik: dugaan pemukulan pemain Persib usai Persebaya 1-3 Persib, 6/12/2026, GBT.
 
 ## Keputusan redaksi
 - TANPA jokes: isu kekerasan masuk aturan "skip isu sensitif" di STRATEGI-BRAND.md.
-- Nama pemain yang diduga TIDAK ditulis di grafis maupun caption. Thom Haye sendiri hanya menyebut nomor 40. Fokus ke aturan, bukan orang.
+- Nama dan foto pemain nomor 40 (Gledson Paixão) DIPASANG atas keputusan user (7/12), padahal Claude menyarankan jangan dulu. Penyeimbang: framing "media mengidentifikasi" + "masih dugaan", foto netral (bukan selebrasi), caption menyebut hak membela diri dan terbuka klarifikasi.
 - Semua kalimat pakai "mengaku", "disebut", "dugaan". Label "belum ada putusan Komdis" di cover.
-- Foto: dari user, disebut "istimewa". Dipakai: potret Thom Haye (cover) dan screenshot IG Story Haye (slide 2), kredit "Foto: istimewa". Foto pemain nomor 40 sengaja TIDAK dipakai: memasang wajahnya sama dengan menuduh orang sebelum Komdis memutus.
+- Foto: dari user, disebut "istimewa". Dipakai: potret Thom Haye (cover) dan screenshot IG Story Haye (slide 2), kredit "Foto: istimewa". Foto nomor 40 di slide 3 (keputusan user).
 
 ## Data dan sumber
 | Klaim | Sumber |

@@ -68,6 +68,11 @@
 .two .li span{font-size:29px}
 .shot{width:400px;border-radius:14px;border:3px solid var(--line);display:block}
 .cap{font:500 22px Inter;color:var(--grey);margin-top:10px;line-height:1.3}
+.p40{margin-top:30px;width:100%;height:470px;object-fit:cover;object-position:center 22%;border-radius:16px;border:3px solid var(--line);display:block}
+.bio{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.bio div{background:var(--navy2);border-radius:14px;padding:16px 18px}
+.bio .k{font:700 22px BarlowB;letter-spacing:2px;color:var(--grey);text-transform:uppercase}
+.bio .v{font:900 46px Barlow;font-style:italic;line-height:1.05;margin-top:4px}
 .pc{display:grid;grid-template-columns:1fr 330px;gap:20px;align-items:center;padding:28px 0;border-bottom:2px solid var(--line)}
 .pc b{display:block;font:900 48px Barlow;font-style:italic;text-transform:uppercase;line-height:1}
 .pc span{font:500 29px Inter;color:var(--grey);line-height:1.35;display:block;margin-top:8px}
@@ -75,7 +80,7 @@
 .pc .v small{display:block;font:700 26px BarlowB;font-style:normal;color:#dfe6f0;letter-spacing:1px;margin-top:6px}
 </style></head><body>
 <script>
-const T=6;
+const T=7;
 const hd=(i,tag,red)=>`<div class="hd">${tag?`<span class="tag ${red?'r':''}">${tag}</span>`:'<span></span>'}<span class="pg">${String(i).padStart(2,'0')} / 0${T}</span></div>`;
 const foot=(src)=>`<div class="foot"><div class="src">${src}</div><img class="wm" src="../../brand/final/watermark.png"></div>`;
 const S=[
@@ -92,7 +97,18 @@ const S=[
  <div class="li" style="border:0"><div class="n">03</div><div><b>Persebaya minta maaf</b><span>Klub mengakui satu pemain dan satu ofisial terlibat.</span></div></div>
  </div><div><img class="shot" src="foto/pernyataan-id.jpg"><div class="cap">Pernyataan Thom Haye di IG Story, 6/12/2026</div></div></div>`,
  'Sumber: IG Story Thom Haye via Kompas; rilis Persebaya via Suara, Disway. Foto: istimewa'],
-[`${hd(3,'Kenapa nggak ada kartu?')}
+[`${hd(3,'Siapa nomor 40?')}
+ <h2 style="font-size:96px">Gledson<br><span class="y">Paixão</span></h2>
+ <img class="p40" src="foto/no40.jpg">
+ <div class="bio">
+  <div><div class="k">Asal</div><div class="v">Brasil</div></div>
+  <div><div class="k">Usia</div><div class="v">31</div></div>
+  <div><div class="k">Posisi</div><div class="v">Gelandang</div></div>
+  <div><div class="k">Musim ini</div><div class="v">12 laga</div></div>
+ </div>
+ <p class="small" style="margin-top:22px;font-size:30px">Media mengidentifikasi pemain nomor 40 dari susunan pemain. Statusnya <b style="color:#fff">masih dugaan</b>: belum ada putusan Komdis.</p>`,
+ 'Sumber: persebaya.id, ILeague, Kompas, CNN Indonesia. Foto: istimewa'],
+[`${hd(4,'Kenapa nggak ada kartu?')}
  <h2>Wasit nggak lihat,<br><span class="y">Komdis yang turun</span></h2>
  <p class="lead" style="margin-top:24px">Kejadiannya setelah laga, di luar pengawasan wasit. Kasus begini masuk <b class="y">pasal 48A</b> Kode Disiplin PSSI: tingkah laku buruk yang luput dari perangkat pertandingan.</p>
  <div class="fl">
@@ -101,7 +117,7 @@ const S=[
   <div class="stp"><div class="n">3</div><div><b>Putusan</b><span>Sanksi untuk yang terbukti terlibat</span></div></div>
  </div>`,
  'Sumber: PSSI (Sekjen Yunus Nusi) via VIVA, CNN Indonesia; pasal via JawaPos'],
-[`${hd(4,'Ancaman sanksi',true)}
+[`${hd(5,'Ancaman sanksi',true)}
  <h2>Dari 2 laga<br><span class="y">sampai seumur hidup</span></h2>
  <div class="cmp2">
   <div><div class="k">Minimal · pasal 48A</div><div class="v y">2</div><div class="d">laga larangan main<br>+ denda min. Rp10 juta</div></div>
@@ -109,14 +125,14 @@ const S=[
  </div>
  <p class="lead" style="font-size:40px">Angka pastinya ditentukan Komdis setelah sidang. Ini ancaman, <b>bukan vonis.</b></p>`,
  'Sumber: Kode Disiplin PSSI via JawaPos, Solo Balapan, Lintas Priangan'],
-[`${hd(5,'Kasus sebelumnya')}
+[`${hd(6,'Kasus sebelumnya')}
  <h2>Pernah diputus<br><span class="y">berapa?</span></h2>
  <div class="pc"><div><b>EPA U-20 · Okt 2023</b><span>Pemain memukul lawan, dapat kartu merah langsung</span></div><div class="v">2 laga<small>+ denda Rp5 juta</small></div></div>
  <div class="pc"><div><b>Liga 3 Jatim · 2023</b><span>Pelanggaran pasal 48 jo. 48A</span></div><div class="v">6 laga<small>+ denda Rp10 juta</small></div></div>
  <div class="pc" style="border:0"><div><b>Liga 4 · Jan 2026</b><span>Tendangan kungfu ke lawan sampai cedera</span></div><div class="v rd">Seumur<br>hidup</div></div>
  <p class="small">Rentangnya lebar. Komdis menimbang berat ringan perbuatan.</p>`,
  'Sumber: Kumparan, Okezone (EPA U-20); JawaPos (Liga 3); Tirto, Lini Indonesia (Liga 4)'],
-[`${hd(6,'Selanjutnya')}
+[`${hd(7,'Selanjutnya')}
  <h2>Bukan cuma<br><span class="y">urusan Komdis</span></h2>
  <div class="li"><div class="n">01</div><div><b>Jalur hukum</b><span>Persib membuka kemungkinan lapor polisi. PSSI juga menyebut bisa diproses pidana.</span></div></div>
  <div class="li" style="border:0"><div class="n">02</div><div><b>Sanksi klub</b><span>Persebaya janji menghukum pihak internal yang terbukti terlibat.</span></div></div>
