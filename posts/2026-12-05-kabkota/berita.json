@@ -1,0 +1,172 @@
+{
+ "voiceover": "voiceover.mp3",
+ "words": "words.json",
+ "music": "../../aset/musik/lofi-hujan.mp3",
+ "music_vol": 0.14,
+ "scenes": [
+  {
+   "kicker": "SERI KAB/KOTA #8 · KAB. PURWAKARTA",
+   "title": "WADUK JATILUHUR",
+   "title_out": 99,
+   "text": "Barudak, **Purwakarta** punya bendungan ==terbesar== di _Indonesia._",
+   "bg": {
+    "video": "k-jat.mp4",
+    "start": 0,
+    "zoom": 0.04
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "kicker": "NAMA RESMINYA",
+   "text": "Namanya resmi **Bendungan Ir. H. Djuanda,** tapi kita kenal sebagai ==Waduk Jatiluhur.==",
+   "widget": {
+    "type": "namecard",
+    "name": "Ir. H. Djuanda",
+    "role": "nama resmi bendungan",
+    "in": "@djuanda",
+    "y": 1000
+   },
+   "bg": {
+    "video": "k-jat.mp4",
+    "start": 3.6,
+    "zoom": 0.04
+   },
+   "credit": "Sumber: Wikipedia, tirto.id · Video: Istimewa"
+  },
+  {
+   "kicker": "1957 – 1967",
+   "text": "Dibangun sejak tahun **1957,** diresmikan ==26 Agustus 1967.==",
+   "widget": {
+    "type": "counter",
+    "label": "Diresmikan",
+    "from": 1957,
+    "to": 1967,
+    "sep": "",
+    "sub": "26 Agustus 1967",
+    "count_at": "@diresmikan",
+    "count_dur": 2.2,
+    "in": 0.1,
+    "y": 1000
+   },
+   "bg": {
+    "video": "k-jat.mp4",
+    "start": 8.8,
+    "zoom": 0.04
+   },
+   "credit": "Sumber: KOMPAS.com, Pemkab Purwakarta · Video: Istimewa"
+  },
+  {
+   "kicker": "PENGORBANAN",
+   "text": "Demi waduk ini, ==14 desa== _ditenggelamkan._",
+   "widget": {
+    "type": "stat",
+    "label": "Desa ditenggelamkan",
+    "value": "14 desa",
+    "sub": "demi cadangan air Jawa Barat",
+    "in": "@desa",
+    "y": 1030
+   },
+   "bg": {
+    "video": "k-jat.mp4",
+    "start": 15.8,
+    "zoom": 0.04
+   },
+   "credit": "Sumber: Okezone · Video: Istimewa"
+  },
+  {
+   "kicker": "DALAM ANGKA",
+   "text": "Genangannya sekitar ==83 km persegi== dan PLTA-nya bertenaga **187,5 megawatt.**",
+   "widget": {
+    "type": "stat",
+    "label": "Luas genangan",
+    "value": "±83 km²",
+    "sub": "PLTA 187,5 MW · 6 turbin",
+    "in": "@83",
+    "y": 1030
+   },
+   "bg": {
+    "video": "k-jat.mp4",
+    "start": 18.6,
+    "zoom": 0.04
+   },
+   "credit": "Sumber: Wikipedia, tirto.id · Video: Istimewa"
+  },
+  {
+   "kicker": "SITU BULEUD",
+   "text": "Di tengah kota ada **Situ Buleud** dibangun tahun ==1830.==",
+   "widget": {
+    "type": "stat",
+    "label": "Situ Buleud dibangun",
+    "value": "1830",
+    "sub": "gagasan Bupati R.A. Suriawinata",
+    "in": "@1830",
+    "y": 1030
+   },
+   "bg": {
+    "video": "k-kota1.mp4",
+    "start": 0,
+    "zoom": 0.04
+   },
+   "credit": "Sumber: KOMPAS.com · Video: Istimewa"
+  },
+  {
+   "kicker": "KATANYA...",
+   "text": "Konon dulunya ==kubangan badak.==",
+   "stamp": {
+    "text": "KONON",
+    "at": "@badak",
+    "y": 1060,
+    "dx": 0
+   },
+   "bg": {
+    "video": "k-kota2.mp4",
+    "start": 2.5,
+    "zoom": 0.04
+   },
+   "credit": "Sumber: KOMPAS.com · Video: Istimewa"
+  },
+  {
+   "kicker": "OLEH-OLEH RASA",
+   "text": "Pulangnya jangan lupa ==sate maranggi.==",
+   "bg": {
+    "video": "k-sate.mp4",
+    "start": 0,
+    "zoom": 0.04
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "kicker": "GILIRAN KAMU",
+   "text": "Barudak, udah pernah ke ==Jatiluhur?== Tulis di **komentar!**",
+   "widget": {
+    "type": "chips",
+    "label": "JAWAB DI KOMEN",
+    "y": 1090,
+    "in": 0.1,
+    "items": [
+     {
+      "text": "Udah dong",
+      "at": "@udah"
+     },
+     {
+      "text": "Belum pernah",
+      "at": "@komentar"
+     }
+    ]
+   },
+   "bg": {
+    "video": "k-sate.mp4",
+    "start": 2.4,
+    "zoom": 0.04
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "type": "outro",
+   "headline": "Waduk Jatiluhur, bendungan terbesar di Indonesia",
+   "thumb": "cover.jpg",
+   "label": "KAB. PURWAKARTA",
+   "dur": 3.5
+  }
+ ]
+}
