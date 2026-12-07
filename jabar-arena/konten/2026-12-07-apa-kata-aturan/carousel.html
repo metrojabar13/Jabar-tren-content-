@@ -73,6 +73,28 @@
 .bio div{background:var(--navy2);border-radius:14px;padding:16px 18px}
 .bio .k{font:700 22px BarlowB;letter-spacing:2px;color:var(--grey);text-transform:uppercase}
 .bio .v{font:900 46px Barlow;font-style:italic;line-height:1.05;margin-top:4px}
+.vs{position:absolute !important;left:0;top:0;width:1080px;height:780px;display:grid;grid-template-columns:1fr 1fr;gap:10px;background:var(--yellow)}
+.vs img{width:100%;height:780px;object-fit:cover;display:block}
+.vs:after{content:"";position:absolute;left:0;right:0;bottom:0;height:380px;background:linear-gradient(to top,var(--navy) 8%,transparent)}
+.vs .nm{position:absolute;bottom:250px;z-index:2;font:700 30px BarlowB;letter-spacing:2px;text-transform:uppercase;background:rgba(11,31,58,.85);padding:8px 16px;border-radius:8px}
+.vs .nm.l{left:84px} .vs .nm.r{left:634px}
+.vs .nm small{color:var(--grey)}
+.vsb{position:absolute !important;left:490px;top:300px;width:100px;height:100px;border-radius:50%;background:var(--yellow);color:var(--navy);font:900 52px Barlow;font-style:italic;display:flex;align-items:center;justify-content:center;z-index:3;box-shadow:0 6px 30px rgba(0,0,0,.5)}
+#s1 .pg{background:rgba(11,31,58,.85);padding:6px 14px;border-radius:8px;color:#dfe6f0}
+#s1 h1{margin-top:590px;font-size:112px;line-height:.9}
+#s1 .lead{font-size:40px;margin-top:22px}
+#s1 .st{margin-top:22px}
+.qt{position:relative;margin-top:34px;background:var(--navy2);border-left:8px solid var(--yellow);border-radius:14px;padding:44px 40px 30px 40px}
+.qt:before{display:none;content:"\201C";position:absolute;left:22px;top:-46px;font:900 170px Barlow;color:var(--yellow);line-height:1}
+.qt p{font:600 40px Inter;line-height:1.42;color:#fff;font-style:italic}
+.qt p+p{margin-top:18px;color:var(--yellow)}
+.qt .by{margin-top:22px;font:700 28px BarlowB;letter-spacing:2px;color:var(--grey);text-transform:uppercase}
+#s2 .qt{margin-top:30px;padding:32px 36px 26px}
+#s2 .qt p{font-size:36px}
+#s2 .li{padding:20px 0}
+#s2 .li .n{font-size:58px;width:80px}
+#s2 .li b{font-size:44px}
+#s2 .li span{font-size:30px}
 .pc{display:grid;grid-template-columns:1fr 330px;gap:20px;align-items:center;padding:28px 0;border-bottom:2px solid var(--line)}
 .pc b{display:block;font:900 48px Barlow;font-style:italic;text-transform:uppercase;line-height:1}
 .pc span{font:500 29px Inter;color:var(--grey);line-height:1.35;display:block;margin-top:8px}
@@ -84,19 +106,23 @@ const T=7;
 const hd=(i,tag,red)=>`<div class="hd">${tag?`<span class="tag ${red?'r':''}">${tag}</span>`:'<span></span>'}<span class="pg">${String(i).padStart(2,'0')} / 0${T}</span></div>`;
 const foot=(src)=>`<div class="foot"><div class="src">${src}</div><img class="wm" src="../../brand/final/watermark.png"></div>`;
 const S=[
-[`<img class="ph" src="foto/haye.jpg">${hd(1,'Apa kata aturan',true)}
- <h1>Kalau<br>terbukti,<br><span class="y">hukumannya<br>apa?</span></h1>
- <p class="lead" style="font-size:48px;margin-top:44px">Dugaan pemukulan pemain Persib usai laga Persebaya 1–3 Persib, Minggu 6/12 di GBT. <b class="y">Kami buka buku aturannya.</b></p>
- <div class="st">Status: belum ada putusan Komdis</div>`,
+[`<div class="vs"><img src="foto/cover-haye.jpg"><img src="foto/cover-no40.jpg"><span class="nm l">Thom Haye <small>· Persib</small></span><span class="nm r">No. 40 <small>· Persebaya</small></span></div>
+ <div class="vsb">VS</div>
+ ${hd(1,'Apa kata aturan',true)}
+ <h1>Kalau terbukti,<br><span class="y">hukumannya apa?</span></h1>
+ <p class="lead">Dugaan pemukulan usai Persebaya 1–3 Persib, Minggu 6/12. <b class="y">Kami buka buku aturannya.</b></p>
+ <div class="st">Status: dugaan · belum ada putusan Komdis</div>`,
  'Sumber: Kompas, detik, CNN Indonesia (6–7/12/2026). Foto: istimewa'],
 [`${hd(2,'Yang sudah diketahui')}
  <h2>Apa yang<br><span class="y">terjadi?</span></h2>
- <div class="two"><div>
- <div class="li"><div class="n">01</div><div><b>Usai laga</b><span>Thom Haye mengaku dipukul dari belakang oleh "pemain nomor 40 Persebaya".</span></div></div>
- <div class="li"><div class="n">02</div><div><b>Tiga pemain Persib</b><span>Kiper Teja Paku Alam dan Fitrah Maulana juga disebut jadi korban.</span></div></div>
- <div class="li" style="border:0"><div class="n">03</div><div><b>Persebaya minta maaf</b><span>Klub mengakui satu pemain dan satu ofisial terlibat.</span></div></div>
- </div><div><img class="shot" src="foto/pernyataan-id.jpg"><div class="cap">Pernyataan Thom Haye di IG Story, 6/12/2026</div></div></div>`,
- 'Sumber: IG Story Thom Haye via Kompas; rilis Persebaya via Suara, Disway. Foto: istimewa'],
+ <div class="qt">
+  <p>“Setelah pertandingan hari ini, saat kami sudah di dalam, saya dipukul dari belakang oleh pemain nomor 40 Persebaya tanpa saya sadar bahwa hal itu akan terjadi.”</p>
+  <p>“Tidak ada tindakan yang lebih pengecut daripada menyerang seseorang dari belakang.”</p>
+  <div class="by">Thom Haye · IG Story, 6/12/2026</div>
+ </div>
+ <div class="li"><div class="n">01</div><div><b>Tiga pemain Persib</b><span>Kiper Teja Paku Alam dan Fitrah Maulana juga disebut jadi korban.</span></div></div>
+ <div class="li" style="border:0;padding-bottom:0"><div class="n">02</div><div><b>Persebaya minta maaf</b><span>Klub mengakui satu pemain dan satu ofisial terlibat.</span></div></div>`,
+ 'Sumber: IG Story Thom Haye via Kompas; rilis Persebaya via Suara, Disway'],
 [`${hd(3,'Siapa nomor 40?')}
  <h2 style="font-size:96px">Gledson<br><span class="y">Paixão</span></h2>
  <img class="p40" src="foto/no40.jpg">
