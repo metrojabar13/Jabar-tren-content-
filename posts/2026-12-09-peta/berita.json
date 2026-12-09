@@ -1,0 +1,121 @@
+{
+ "voiceover": "voiceover.mp3",
+ "words": "words.json",
+ "music": "../../aset/musik/lofi-hujan.mp3",
+ "music_vol": 0.12,
+ "scenes": [
+  {
+   "kicker": "KABAR BANDUNG · RABU, 9/12/2026",
+   "title": "LAPAK DIBONGKAR",
+   "title_out": 99,
+   "text": "Barudak, lapak pedagang **ikan hias** di kawasan ==Jalan Peta, Tegallega,== Bandung, dibongkar **Satpol PP Jawa Barat,** Rabu, 9 Desember.",
+   "bg": {
+    "video": "k-lapak.mp4",
+    "start": 0,
+    "zoom": 0.03
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "kicker": "ALASANNYA",
+   "text": "Penertiban ini untuk mengembalikan ==fungsi trotoar== bagi _pejalan kaki._",
+   "bg": {
+    "video": "k-lapak.mp4",
+    "start": 40,
+    "zoom": 0.03
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "kicker": "DI LOKASI",
+   "text": "==Alat berat== ikut _diturunkan._",
+   "bg": {
+    "video": "k-alat.mp4",
+    "start": 1.2,
+    "zoom": 0.03
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "kicker": "KATA PEDAGANG",
+   "text": "Sejumlah pedagang mengaku ==tidak mendapat sosialisasi.==",
+   "bg": {
+    "video": "k-warga.mp4",
+    "start": 0,
+    "zoom": 0.03
+   },
+   "credit": "Sumber: Radar Jabar · Video: Istimewa"
+  },
+  {
+   "kicker": "KATA PEDAGANG",
+   "text": "**Akuarium pecah,** dan ikan-ikan _mati._",
+   "bg": {
+    "video": "k-lapak.mp4",
+    "start": 2,
+    "zoom": 0.03
+   },
+   "credit": "Sumber: Radar Jabar · Video: Istimewa"
+  },
+  {
+   "kicker": "KATA KOORDINATOR PKL",
+   "text": "Sementara koordinator PKL menyebut, pedagang sudah ==tiga kali== menerima surat peringatan, tapi jadwal pembongkaran **tidak diberitahukan ulang.**",
+   "widget": {
+    "type": "stat",
+    "label": "Surat peringatan",
+    "value": "3 kali",
+    "sub": "jadwal bongkar tak diberitahu ulang",
+    "in": "@tiga",
+    "y": 1000
+   },
+   "bg": {
+    "video": "k-lapak.mp4",
+    "start": 28,
+    "zoom": 0.03
+   },
+   "credit": "Sumber: Radar Jabar · Video: Istimewa"
+  },
+  {
+   "kicker": "TUNTUTAN PEDAGANG",
+   "text": "Kini, pedagang meminta ==tempat pengganti== untuk _berjualan._",
+   "bg": {
+    "video": "k-lapak.mp4",
+    "start": 48,
+    "zoom": 0.03
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "kicker": "GILIRAN KAMU",
+   "text": "Barudak, menurut kalian, ==solusinya gimana?== **Komen!**",
+   "widget": {
+    "type": "chips",
+    "label": "MENURUT KAMU",
+    "y": 1090,
+    "in": 0.1,
+    "items": [
+     {
+      "text": "Relokasi dulu",
+      "at": "@solusinya"
+     },
+     {
+      "text": "Trotoar wajib bersih",
+      "at": "@komen"
+     }
+    ]
+   },
+   "bg": {
+    "video": "k-lapak.mp4",
+    "start": 18,
+    "zoom": 0.03
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "type": "outro",
+   "headline": "Lapak ikan hias Jalan Peta dibongkar Satpol PP Jabar",
+   "thumb": "cover.jpg",
+   "label": "KABAR BANDUNG",
+   "dur": 3.5
+  }
+ ]
+}
