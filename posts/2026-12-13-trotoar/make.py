@@ -3,7 +3,7 @@ from render import font, F_BLACK, F_BOLD, F_MED, F_SEMI, logo
 from PIL import Image, ImageDraw, ImageOps
 W,H=1080,1350; NAVY=(11,31,58); N2=(20,46,84); N3=(35,64,107); Y=(255,199,44); WH=(244,246,250)
 GR=(150,165,190); RED=(255,110,95); GRN=(70,200,140)
-D='posts/2026-12-13-trotoar/'; N=5
+D='posts/2026-12-13-trotoar/'; N=4
 def ph(name,w,h,cy=0.5):
     im=Image.open(D+name).convert('RGB')
     return ImageOps.fit(im,(w,h),Image.LANCZOS,centering=(0.5,cy))
@@ -42,10 +42,10 @@ grad(im,0,200,up=True); grad(im,560,820)
 d=ImageDraw.Draw(im); head(im,d,'BANDUNG',0)
 pill(d,40,600,'TENGAH KOTA',GRN,NAVY); pill(d,582,600,'PINGGIRAN',RED,NAVY)
 y=840
-d.text((56,y),'Trotoar Bandung:',font=font(F_BLACK,74),fill=WH); y+=88
-d.text((56,y),'Dua Wajah,',font=font(F_BLACK,74),fill=Y); y+=88
-d.text((56,y),'Satu Kota',font=font(F_BLACK,74),fill=Y); y+=110
-y=para(d,56,y,'Di pusat kota ada kursi taman dan ubin rapi. Di pinggiran, warga melangkah di ubin retak dan puing.',font(F_MED,30),(205,215,232),maxw=W-120)
+d.text((56,y),'Trotoar Bandung,',font=font(F_BLACK,74),fill=WH); y+=88
+d.text((56,y),'Beda Kawasan',font=font(F_BLACK,74),fill=Y); y+=88
+d.text((56,y),'Beda Nasib',font=font(F_BLACK,74),fill=Y); y+=110
+y=para(d,56,y,'Di pusat kota ada kursi taman. Di pinggiran, warga jalan di atas ubin retak dan puing.',font(F_MED,30),(205,215,232),maxw=W-120)
 d.text((56,H-110),'Geser untuk lihat bedanya & biayanya →',font=font(F_BOLD,26),fill=Y)
 foot(d,CRED); im.save(D+'slide-01.jpg',quality=92)
 
@@ -87,19 +87,9 @@ for big,t,s in cards:
     yy=para(d,400,y+28,t,font(F_SEMI,26),WH,maxw=W-460,lh=33)
     d.text((400,y+128),s,font=font(F_MED,20),fill=GR); y+=188
 para(d,56,y+8,'Anggaran infrastruktur jalan 2026 sekitar Rp300 miliar, tapi porsi khusus trotoar belum diumumkan ke publik.',font(F_MED,26),(205,215,232),maxw=W-120,lh=34)
+d.rounded_rectangle([40,1170,W-40,1262],22,fill=Y)
+t='Trotoar dekat rumahmu gimana, Barudak? Tulis di komentar!'; f=font(F_BLACK,29)
+d.text(((W-d.textlength(t,font=f))/2,1198),t,font=f,fill=NAVY)
 foot(d,'Sumber: BandungBergerak, Jabar Ekspres, Inilah Koran, LPSE, IDN Times'); im.save(D+'slide-04.jpg',quality=92)
 
-# 5 kritis
-im=Image.new('RGB',(W,H),NAVY); d=ImageDraw.Draw(im); head(im,d,'CATATAN KRITIS',5)
-d.text((56,150),'Yang harus dijawab',font=font(F_BLACK,58),fill=WH); d.text((56,222),'Pemkot Bandung',font=font(F_BLACK,58),fill=Y)
-pts=[('Pemerataan','Proyek 2026 banyak menyasar beautifikasi 17 ruas jalan. Kapan giliran trotoar di pinggiran?'),
-     ('Transparansi','Berapa total anggaran trotoar 2026? Rinciannya tersebar per paket di LPSE, belum ada ringkasan terbuka.'),
-     ('Kualitas','Januari 2026, media menyorot trotoar miliaran rupiah yang baru setahun sudah rusak. Siapa yang mengawasi?'),
-     ('Peringkat vs kenyataan','Bandung peringkat 42 kota ramah pejalan kaki dunia (How Walkable 2026), tapi warga pinggiran belum merasakannya.')]
-y=330
-for k,t in pts:
-    d.rounded_rectangle([40,y,W-40,y+188],24,fill=N2); d.rectangle([40,y+24,48,y+164],fill=Y)
-    d.text((76,y+22),k,font=font(F_BLACK,32),fill=Y); para(d,76,y+68,t,font(F_MED,27),WH,maxw=W-150,lh=35); y+=204
-d.text((56,y+10),'Trotoar di dekat rumahmu gimana, Barudak?',font=font(F_BOLD,28),fill=WH)
-foot(d,'Sumber: DSDABM, PRFM News, Harian Lentera Indonesia, detikJabar'); im.save(D+'slide-05.jpg',quality=92)
 print('ok')
