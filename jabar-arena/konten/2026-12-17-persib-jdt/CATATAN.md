@@ -14,7 +14,8 @@
 | Persib 3-1 Port FC (8/10, tandang), 6-0 Shan United (19/11), 0-3 Lion City (10/12) | CNN Indonesia, Bola.com, Kompas |
 | JDT 3-1 CAHN (comeback), 5-0 Shan United | MerahPutih, aseanfootball.org |
 | CEO JDT Luis Garcia: pemain muda/pelapis | Kompas (hanya ringkasan pencarian) |
-| 8 laga Desember, rotasi; Teja gegar otak ringan | VIVA |
+| 8 laga Desember, rotasi | VIVA |
+| Semua pemain tersedia termasuk Walsh dan Teja (update 16/12) | ANTARA, JawaPos |
 | Jadwal 10/12, 14/12, 17/12, 20/12 | Radar Tulungagung, Kompas |
 
 ## Belum terverifikasi

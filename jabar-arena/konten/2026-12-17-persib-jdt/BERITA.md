@@ -16,7 +16,7 @@ Total di ACC, Persib mencetak 9 gol dan kebobolan 4 dalam tiga laga.
 
 Laga melawan JDT jadi pertandingan ketiga Persib dalam delapan hari. Pelatih Igor Tolic menyebut timnya harus menjalani delapan laga kompetitif sepanjang Desember, sehingga rotasi pemain akan dilakukan. Susunan pemain dipastikan paling lambat Kamis pagi.
 
-Tolic juga menyoroti hilangnya konsentrasi dan kelelahan pemain setelah timnya kebobolan dua gol dari PSS. Kiper Teja Paku Alam mengalami gegar otak ringan dan menjalani CT scan di rumah sakit, sehingga ketersediaannya masih belum pasti.
+Tolic juga menyoroti hilangnya konsentrasi dan kelelahan pemain setelah timnya kebobolan dua gol dari PSS. Kabar baiknya, dalam konferensi pers Rabu (16/12), Tolic memastikan semua pemain tersedia, termasuk Sandy Walsh dan kiper Teja Paku Alam yang sebelumnya mengalami gegar otak ringan.
 
 Tiga hari setelah laga ini, Persib sudah ditunggu Arema FC di Super League, Minggu (20/12).
 
