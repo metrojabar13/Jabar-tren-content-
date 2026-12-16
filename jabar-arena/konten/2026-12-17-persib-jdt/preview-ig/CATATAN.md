@@ -13,3 +13,5 @@ Ini versi IG dari ../PREVIEW.md. Statemen JDT sengaja tidak dimasukkan karena wa
 | Pertemuan pertama | aseanfootball.org |
 
 **Joke:** "emas" masuk Google Trends Jabar 16/12. Joke-nya soal situasi (harga naik turun), tidak menyasar orang. Tidak ada odds.
+
+**Metricool:** dijadwalkan 17/12 11.30 WIB, id 470757189, uuid -3950210268473507814. Media dari commit 1d39927.
