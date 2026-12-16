@@ -20,3 +20,6 @@
 ## Belum terverifikasi
 - Hasil JDT ketiga tidak ketemu, jadi hanya 2 laga ditampilkan.
 - Aturan lolos fase grup beda antar-sumber: tidak ditulis.
+
+## Status
+- Dijadwalkan di Metricool: Rabu 16/12 18.30 WIB, carousel IG 6 slide, id 470661046.
