@@ -23,4 +23,4 @@
 - Aturan lolos fase grup beda antar-sumber: tidak ditulis.
 
 ## Status
-- Dijadwalkan di Metricool: Rabu 16/12 18.30 WIB, carousel IG 6 slide, id 470661046.
+- Dijadwalkan di Metricool: Rabu 16/12 18.30 WIB, carousel IG 6 slide, id 470661046 (diupdate 16/12 15.26: slide 5 + caption soal skuad lengkap, id baru 470753731).
