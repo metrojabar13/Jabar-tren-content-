@@ -1,0 +1,43 @@
+{
+ "judul": [
+  "Jalan Rumah Sakit Banjir,",
+  "Hindari Dulu!"
+ ],
+ "teks": [
+  "Jalan Rumah Sakit di Kota Bandung terendam banjir, Rabu (23/12/2026) sore.",
+  "Air yang menggenangi jalan terpantau cukup tinggi.",
+  "Pengendara motor sebaiknya cari jalur alternatif.",
+  "Barudak, gimana kondisi di sana sekarang? Kabari di komentar."
+ ],
+ "kredit": "Video: Netizen PRFM",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 3.5,
+   "dur": 3.65,
+   "pelan": 1.8,
+   "crop": "636:1130:42:150"
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 7.15,
+   "dur": 3.65,
+   "pelan": 1.8,
+   "crop": "636:1130:42:150"
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 10.8,
+   "dur": 3.65,
+   "pelan": 1.8,
+   "crop": "636:1130:42:150"
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 14.45,
+   "dur": 3.65,
+   "pelan": 1.8,
+   "crop": "636:1130:42:150"
+  }
+ ]
+}
