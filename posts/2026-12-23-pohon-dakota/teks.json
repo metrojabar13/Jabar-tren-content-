@@ -1,0 +1,41 @@
+{
+ "judul": [
+  "Pohon Besar Tumbang",
+  "di Jalan Dakota Bandung"
+ ],
+ "teks": [
+  "Pohon besar tumbang di depan Borma Dakota, Kota Bandung, Rabu (23/12/2026) sore.",
+  "Lokasinya di Jalan Dakota, Kelurahan Sukaraja, Kecamatan Cicendo.",
+  "Pohon menimpa pagar bangunan yang ada di seberang Borma Dakota.",
+  "Saat kejadian, hujan deras turun disertai angin kencang.",
+  "Belum diketahui ada tidaknya korban dalam peristiwa ini.",
+  "Barudak yang masih di jalan, hati-hati. Jangan berteduh di bawah pohon."
+ ],
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 1.2,
+   "dur": 3.65,
+   "pelan": 2.3
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 4.85,
+   "dur": 3.65,
+   "pelan": 2.3
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 8.5,
+   "dur": 3.65,
+   "pelan": 2.3
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 12.15,
+   "dur": 3.65,
+   "pelan": 2.3
+  }
+ ]
+}
