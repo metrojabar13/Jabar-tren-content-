@@ -1,0 +1,123 @@
+{
+ "voiceover": "voiceover.mp3",
+ "words": "words.json",
+ "music": "musik.wav",
+ "music_vol": 0.5,
+ "scenes": [
+  {
+   "kicker": "BANDUNG · SELASA, 22/12/2026",
+   "text": "Barudak, situasi sempat ==memanas!==",
+   "bg": {
+    "video": "k-hook.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Video: Istimewa",
+   "title": "MEMANAS!",
+   "title_out": 99
+  },
+  {
+   "kicker": "PHH MUSTOFA – CIMUNCANG",
+   "text": "Alat berat akhirnya ==meratakan== **puluhan bangunan liar** di Jalan PHH Mustofa, Cimuncang, Bandung.",
+   "bg": {
+    "video": "k-robohan.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "kicker": "JUMLAHNYA",
+   "text": "Selasa, 22 Desember, ==77 bangunan== jadi _sasaran._",
+   "bg": {
+    "video": "k-petugas.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Sumber: Koran Gala, Kapol.id · Video: Istimewa",
+   "widget": {
+    "type": "counter",
+    "label": "Bangunan jadi sasaran",
+    "to": 77,
+    "unit": "bangunan",
+    "in": 1.5,
+    "count_t": 1.6,
+    "count_dur": 0.9,
+    "y": 1040
+   }
+  },
+  {
+   "kicker": "BONGKAR SENDIRI",
+   "text": "**34** dibongkar sendiri oleh _pemiliknya._",
+   "bg": {
+    "video": "k-puing.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Sumber: Koran Gala, Kapol.id · Video: Istimewa"
+  },
+  {
+   "kicker": "BONGKAR PAKSA",
+   "text": "==43 lainnya,== dibongkar **paksa!**",
+   "bg": {
+    "video": "k-alat.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Sumber: Koran Gala, Kapol.id · Video: Istimewa",
+   "stamp": {
+    "text": "DIBONGKAR PAKSA",
+    "at": "@dibongkar",
+    "dx": 0,
+    "y": 1080
+   }
+  },
+  {
+   "kicker": "ALASANNYA",
+   "text": "Alasannya, bangunan berdiri di atas ==saluran air,== sehingga genangan _sulit surut._",
+   "bg": {
+    "video": "k-got.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Sumber: Radar Bandung · Video: Istimewa"
+  },
+  {
+   "kicker": "KATA PEMERINTAH",
+   "text": "Pemerintah menyebut, surat peringatan sudah diberikan sampai ==tiga kali.==",
+   "bg": {
+    "video": "k-aparat.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Sumber: Koran Manado · Video: Istimewa"
+  },
+  {
+   "kicker": "KELUHAN PEDAGANG",
+   "text": "Tapi pedagang mengeluh, ==tidak ada relokasi== maupun **bangunan pengganti.**",
+   "bg": {
+    "video": "k-lemari.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Sumber: Pikiran Rakyat · Video: Istimewa"
+  },
+  {
+   "kicker": "GILIRAN KAMU",
+   "text": "Menurut kalian, penertiban ini ==sudah adil belum?== **Komen!**",
+   "bg": {
+    "video": "k-debu.mp4",
+    "start": 0,
+    "zoom": 0.05
+   },
+   "credit": "Video: Istimewa"
+  },
+  {
+   "type": "outro",
+   "headline": "77 bangunan liar di PHH Mustofa–Cimuncang ditertibkan",
+   "thumb": "thumb.jpg",
+   "label": "BANDUNG",
+   "dur": 3
+  }
+ ]
+}
