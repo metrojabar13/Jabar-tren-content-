@@ -127,5 +127,7 @@ manusia (tanpa em dash beruntun atau frasa AI klise).
 4. Verifikasi: `get_data` fields `[media_id, media_type, timestamp, media_permalink]`,
    `date_preset: last_3dT`, `force_refresh: true`. Data bisa ter-cache ±1 jam; kalau belum
    muncul tapi respons posting berhasil, catat media_id dan bilang link menyusul.
+   Setelah timeout, cek `get_action_history` (connector `instagram`): tidak ter-cache dan memuat
+   `succeeded` per posting, biasanya muncul 1–2 menit kemudian.
 5. Update `post.json` (`status: posted`, `media_id`, `permalink`, `posted_at`), commit, lapor
    link ke pengguna, dan ingatkan pekerjaan yang masih menunggu.
