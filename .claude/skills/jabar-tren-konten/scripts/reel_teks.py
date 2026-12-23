@@ -13,6 +13,9 @@ teks.json:
            "delogo": "300:1090:122:38",               # x:y:w:h opsional, watermark kecil
            "pelan": 2}],                              # opsional, 2 = gerak lambat 2x
  "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru | semangat
+Opsional "suara_asli": true = satu klip utuh dengan suara aslinya, tanpa musik; waktu muncul tiap
+teks (detik) diisi di "teks_mulai": [28.8].
+Opsional "cover_dtk": detik yang dipakai untuk cover (bawaan 1.5).
 Opsional "judul_y": titik tengah kotak judul (bawaan 1190), geser kalau menutupi orangnya.
 Musik dipilih otomatis dari aset/musik/<suasana>-*.mp3, yang paling lama tidak dipakai, lalu
 dicatat di teks.json ("musik"). Isi "musik" sendiri untuk memaksa lagu tertentu.
@@ -188,10 +191,13 @@ def main():
     a = a.parse_args()
     cf = Path(a.config).resolve()
     c, folder = json.loads(cf.read_text()), cf.parent
-    c["musik"] = a.musik or (None if a.ganti_musik else c.get("musik")) or pilih_musik(c, cf)
-    cf.write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n")
-    musik = ROOT / c["musik"]
-    print("musik:", c["musik"])
+    asli = c.get("suara_asli")
+    if not asli:
+        c["musik"] = a.musik or (None if a.ganti_musik else c.get("musik")) or pilih_musik(c, cf)
+        cf.write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n")
+    k0 = c["klip"][0]
+    musik = folder / k0["src"] if asli else ROOT / c["musik"]
+    print("suara asli" if asli else f"musik: {c['musik']}")
     if a.ganti_musik:
         reel, baru = folder / "reel.mp4", folder / "k-baru.mp4"
         T = probe(reel)[2]
@@ -200,16 +206,17 @@ def main():
         baru.replace(reel)
         return
     n = len(c["teks"])
-    end = T0 + n * STEP
+    mulai = c["teks_mulai"] if asli else [T0 + k * STEP for k in range(n)]
+    end = float(k0["dur"]) if asli else T0 + n * STEP
     T = end + OUTRO
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
         lapisan(c, tmp)
-        latar(c, folder, tmp, end + .5)
+        latar(c, folder, tmp, end - 1 if asli else end + .5)
         ins = ["-i", tmp / "bg.mp4", "-i", tmp / "tetap.png"]
         fc, cur = [f"[0:v]tpad=stop_mode=clone:stop_duration={OUTRO + 1}[b]", "[b][1:v]overlay[v0]"], "v0"
         for i, (nm, s, e) in enumerate([("judul", 0, T0 - .3)] +
-                                       [(f"t{k}", T0 + k * STEP, T0 + k * STEP + DUR) for k in range(n)]):
+                                       [(f"t{k}", mulai[k], mulai[k] + DUR) for k in range(n)]):
             j = i + 2
             ins += ["-loop", 1, "-framerate", FPS, "-t", f"{e - s:.2f}", "-i", tmp / f"{nm}.png"]
             masuk = "" if nm == "judul" else "fade=in:d=0.4:alpha=1,"
@@ -217,14 +224,14 @@ def main():
                       f"setpts=PTS+{s:.2f}/TB[o{j}];[{cur}][o{j}]overlay=eof_action=pass[v{j}]")
             cur = f"v{j}"
         j = n + 3
-        ins += ["-loop", 1, "-framerate", FPS, "-t", OUTRO, "-i", tmp / "outro.png", "-stream_loop", -1, "-i", musik]
+        ins += ["-loop", 1, "-framerate", FPS, "-t", OUTRO, "-i", tmp / "outro.png", *(["-ss", k0.get("ss", 0)] if asli else ["-stream_loop", -1]), "-i", musik]
         fc.append(f"[{j}:v]format=rgba,fade=in:d=0.4:alpha=1,setpts=PTS+{end}/TB[z];[{cur}][z]overlay,format=yuv420p[v]")
         fc.append(f"[{j + 1}:a]{af(T)}[a]")
         ff(*ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{T:.2f}", "-r", FPS,
            "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-b:v", "2800k",
            "-maxrate", "3600k", "-bufsize", "7000k", "-g", 60, "-c:a", "aac", "-b:a", "128k", "-ac", 2,
            "-movflags", "+faststart", folder / "reel.mp4")
-    ff("-ss", 1.5, "-i", folder / "reel.mp4", "-frames:v", 1, "-q:v", 2, folder / "cover.jpg")
+    ff("-ss", c.get("cover_dtk", 1.5), "-i", folder / "reel.mp4", "-frames:v", 1, "-q:v", 2, folder / "cover.jpg")
     mb = (folder / "reel.mp4").stat().st_size / 1e6
     print(f"reel.mp4 {T:.1f} dtk, {mb:.1f} MB" + ("  PERINGATAN: di atas 20 MB, jsDelivr menolak" if mb > 20 else ""))
 

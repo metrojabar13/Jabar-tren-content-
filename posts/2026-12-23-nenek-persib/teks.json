@@ -1,0 +1,23 @@
+{
+ "judul": [
+  "Nenek Ini Dukung Persib",
+  "100.000 Persen!"
+ ],
+ "judul_y": 1290,
+ "teks": [
+  "Hasil laga bisa naik turun, tapi dukungan nenek tetap 100.000 persen!"
+ ],
+ "teks_mulai": [
+  28.8
+ ],
+ "suara_asli": true,
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 34
+  }
+ ],
+ "cover_dtk": 0.3
+}

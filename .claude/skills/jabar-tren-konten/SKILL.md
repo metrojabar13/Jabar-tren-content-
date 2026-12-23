@@ -98,7 +98,8 @@ komentar di kalimat terakhir. Judul/watermark lama di video dibuang dengan `crop
 `tegang` (bencana, penertiban, kriminal), `info` (kebijakan, layanan, ekonomi), `ceria` (guyonan,
 wisata, kuliner), `tenang` (duka), `haru` (kisah menyentuh, kebaikan warga), `semangat` (Persib, olahraga, prestasi). Skrip menggilir lagunya otomatis; `--ganti-musik`
 mengganti lagu tanpa render ulang. Tambah lagu lewat `aset/musik/buat_musik.py`, jangan unduh.
-Berita duka: tanpa joks, selalu `tenang`. Contoh jadi: `posts/2026-12-23-denda/`.
+Berita duka: tanpa joks, selalu `tenang`. Kalau suara di video itu isinya (orang bicara), pakai
+`"suara_asli": true`: suara asli utuh, tanpa musik. Contoh jadi: `posts/2026-12-23-denda/`.
 
 **Reel dengan voice over (hanya kalau diminta).** Pakai `generator/berita.py` (lihat PANDUAN.md). Voice over:
 Speko Cartesia "Andi" (`a053f6bc-7df4-40de-96d4-de026bc47ce8`, constraints tts `["cartesia"]`,
