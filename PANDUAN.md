@@ -1,5 +1,10 @@
 # Panduan konten harian @jabar_tren
 
+> **Berlaku sejak 23/12/2026 (permintaan pengguna):** semua video **tanpa voice over**, kecuali pengguna
+> memintanya secara eksplisit. Ini mengalahkan semua petunjuk voice over di bawah (cuaca, seri kab/kota,
+> slot malam); bagian itu hanya dipakai kalau suara diminta. Reel berita memakai gaya baku
+> `.claude/skills/jabar-tren-konten/scripts/reel_teks.py`.
+
 Strategi lengkap: dokumen "Strategi Konten Instagram @jabar_tren"
 (https://claude.ai/artifact/SLNSXvfiz6evUnXAY2sYbt). File ini adalah aturan kerja
 harian yang dipakai tugas terjadwal. Semua jam dalam WIB.
