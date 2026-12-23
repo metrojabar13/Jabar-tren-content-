@@ -12,7 +12,7 @@ teks.json:
            "crop": "518:920:101:360",                 # w:h:x:y opsional, buang judul/watermark lama
            "delogo": "300:1090:122:38",               # x:y:w:h opsional, watermark kecil
            "pelan": 2}],                              # opsional, 2 = gerak lambat 2x
- "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru
+ "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru | semangat
 Opsional "judul_y": titik tengah kotak judul (bawaan 1190), geser kalau menutupi orangnya.
 Musik dipilih otomatis dari aset/musik/<suasana>-*.mp3, yang paling lama tidak dipakai, lalu
 dicatat di teks.json ("musik"). Isi "musik" sendiri untuk memaksa lagu tertentu.

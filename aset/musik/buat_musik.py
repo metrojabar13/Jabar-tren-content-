@@ -20,7 +20,14 @@ LAGU = {
     "tenang-2": ("tenang", 72, 50, [(0, 1), (-4, 0), (3, 0), (-2, 0)], 8),
     "haru-1": ("haru", 68, 48, [(0, 0), (7, 0), (-3, 1), (5, 0)], 9),
     "haru-2": ("haru", 74, 46, [(-3, 1), (5, 0), (0, 0), (7, 0)], 10),
+    "semangat-1": ("semangat", 128, 48, [(0, 0), (7, 0), (-3, 1), (5, 0)], 11),
+    "semangat-2": ("semangat", 132, 45, [(5, 0), (7, 0), (0, 0), (-3, 1)], 12),
 }
+# melodi semangat: (ketukan, jarak dari dasar), nadanya ada di akor tiap bar
+SEMANGAT = {11: [[(0, 12), (.75, 16), (1.5, 19), (2.5, 16), (3, 19)], [(0, 19), (.75, 14), (1.5, 19), (2.5, 23), (3, 19)],
+                 [(0, 21), (.75, 16), (1.5, 21), (2.5, 24), (3, 21)], [(0, 21), (.75, 17), (1.5, 21), (2, 24), (3, 21)]],
+            12: [[(0, 17), (.5, 17), (1, 21), (2, 24), (3, 21)], [(0, 19), (.5, 19), (1, 23), (2, 26), (3, 23)],
+                 [(0, 24), (.5, 24), (1, 19), (2, 16), (3, 19)], [(0, 21), (.5, 21), (1, 24), (2, 21), (3, 16)]]}
 # melodi haru: (ketukan, jarak dari dasar, lama), nadanya ada di akor tiap bar
 HARU = {9: [[(0, 16, 2), (2, 19, 2)], [(0, 14, 3), (3, 11, 1)], [(0, 12, 2), (2, 16, 2)], [(0, 17, 2), (2, 12, 2)]],
         10: [[(0, 12, 1.5), (1.5, 16, 2.5)], [(0, 17, 2), (2, 21, 2)], [(0, 19, 3), (3, 16, 1)], [(0, 14, 4)]]}
@@ -126,6 +133,23 @@ def buat(nama):
                     taruh(K["tepuk"], t0 + s * b, .6)
                 for s in range(8):
                     taruh(K["hat"], t0 + s * b / 2, .4 if s % 2 else .2, .3)
+        elif sua == "semangat":
+            for c in ch:
+                taruh(nada(ak + 12 + c, bar + .3, "pad"), t0, .35, (c - 3) / 8)
+                for s in (0, .75, 1.5, 2.5, 3.25):
+                    taruh(nada(ak + 12 + c, .5, "petik"), t0 + s * b, .3, -.35)
+            for s in range(8):
+                taruh(nada(ak + (12 if s % 2 else 0), b * .45, "bas"), t0 + s * b / 2, .6)
+            for s, c in SEMANGAT[seed][i % 4]:
+                taruh(nada(dasar + 12 + c, .8, "piano"), t0 + s * b, .5, .2)
+                taruh(nada(dasar + 24 + c, .5, "marimba"), t0 + s * b, .35, .35)
+            for s in range(4):
+                taruh(K["kick"], t0 + s * b, .9)
+                taruh(K["hat"], t0 + (s + .5) * b, .6, .3)
+            # tepuk tangan ala tribun: dua-empat, lalu isian di akhir tiap 4 bar
+            for s in (1, 3) if i % 4 != 3 else (1, 2, 2.5, 3, 3.25, 3.5, 3.75):
+                taruh(K["tepuk"], t0 + s * b, .8, .1)
+                taruh(K["tepuk"], t0 + s * b + .013, .5, -.4)
         elif sua == "haru":
             g = .3 + .3 * min(1, i / 6)  # gesekan makin penuh
             for c in ch:
