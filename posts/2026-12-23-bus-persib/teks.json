@@ -1,0 +1,41 @@
+{
+ "judul": [
+  "Bus Persib",
+  "Terobos Banjir Gedebage"
+ ],
+ "judul_y": 1400,
+ "teks": [
+  "Bus rombongan Persib melintasi banjir di simpang Gedebage, Derwati, Kota Bandung.",
+  "Petugas terlihat mengatur lalu lintas di tengah genangan.",
+  "Barudak, ada yang lihat langsung? Cerita di komentar!"
+ ],
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 5.5,
+   "dur": 3.3,
+   "pelan": 1.5
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 8.8,
+   "dur": 3.3,
+   "pelan": 1.5
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 12.1,
+   "dur": 3.3,
+   "pelan": 1.5
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 15.4,
+   "dur": 3.3,
+   "pelan": 1.5
+  }
+ ],
+ "suasana": "tegang",
+ "musik": "aset/musik/tegang-2.mp3"
+}
