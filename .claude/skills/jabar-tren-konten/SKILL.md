@@ -1,6 +1,6 @@
 ---
 name: jabar-tren-konten
-description: Alur kerja lengkap konten Instagram @jabar_tren (media info Jawa Barat) di repo jabar-tren-content-: grafis single post berita, carousel infografis, beri judul/caption ke video kiriman, reel berita dengan voice over, sampai posting lewat Windsor.ai dan verifikasi. Pakai skill ini setiap kali pengguna minta "buatkan grafis/single post/carousel/infografis/reel/judul video/caption" untuk @jabar_tren, mengirim foto atau video "sumber istimewa", menulis "gas tayangkan"/"setuju"/"tayangkan", atau minta riset data Jabar untuk konten, walaupun tidak menyebut nama skill ini.
+description: Alur kerja lengkap konten Instagram @jabar_tren (media info Jawa Barat) di repo jabar-tren-content-: grafis single post berita, carousel infografis, beri judul/caption ke video kiriman, reel berita teks bergantian di atas video penuh (gaya baku), sampai posting lewat Windsor.ai dan verifikasi. Pakai skill ini setiap kali pengguna minta "buatkan grafis/single post/carousel/infografis/reel/judul video/caption" untuk @jabar_tren, mengirim foto atau video "sumber istimewa", menulis "gas tayangkan"/"setuju"/"tayangkan", atau minta riset data Jabar untuk konten, walaupun tidak menyebut nama skill ini.
 ---
 
 # Konten @jabar_tren
@@ -35,6 +35,8 @@ Saat ini **posting otomatis dijeda**: kerjakan hanya yang diminta pengguna.
 8. **Privasi:** jangan kirim nama, email, atau detail proyek pengguna ke layanan luar.
 9. **Guyonan** (kalau diminta): arahkan ke situasinya, bukan ke fisik, pakaian, gender, atau
    kondisi ekonomi orangnya. Pernyataan pejabat tetap ditulis lurus.
+10. **Tanpa voice over** di semua video, termasuk cuaca, kecuali pengguna memintanya secara
+    eksplisit. Pakai teks di layar dan musik latar.
 
 ## Gaya visual
 
@@ -81,7 +83,20 @@ Skrip otomatis memilih tata letak (video 9:16 → judul di atas video; selain it
 atas/bawah), encode aman IG, dan membuat `cover.jpg`. Jangan menulis lokasi/waktu yang tidak
 terlihat di video atau tidak disebut pengguna; tanyakan kalau perlu.
 
-**Reel berita dengan narasi.** Pakai `generator/berita.py` (lihat PANDUAN.md). Voice over:
+**Reel berita (gaya baku, disetujui pengguna 23/12/2026).** Default untuk semua reel berita dari
+video kiriman: video satu layar penuh, kotak judul navy di 4 detik pertama, lalu kalimat pendek
+bergantian di bawah (±4 detik, fade), kredit kiri atas, logo kanan atas, penutup logo. Musik
+latar saja, **tanpa voice over** dan tanpa panel teks setengah layar. Tulis `teks.json` (format di
+docstring skrip), lalu:
+```bash
+python3 .claude/skills/jabar-tren-konten/scripts/reel_teks.py posts/<folder>/teks.json
+```
+5–8 kalimat, satu fakta per kalimat, maksimal 4 baris; joks (kalau diminta) setelah fakta, ajakan
+komentar di kalimat terakhir. Judul/watermark lama di video dibuang dengan `crop` (utama) atau
+`delogo` (kecil), dan kredit pemiliknya tetap ditulis. Lihat lembar kontak sebelum dikirim.
+Berita duka: tanpa joks, pilih musik yang tenang. Contoh jadi: `posts/2026-12-23-denda/`.
+
+**Reel dengan voice over (hanya kalau diminta).** Pakai `generator/berita.py` (lihat PANDUAN.md). Voice over:
 Speko Cartesia "Andi" (`a053f6bc-7df4-40de-96d4-de026bc47ce8`, constraints tts `["cartesia"]`,
 language `id`); cuaca pakai Siti. Kredit ElevenLabs hampir habis — hindari. Panggil sintesis
 sekali saja; kalau output terlalu besar, ambil `audio_base64` dari file tool-results dengan Python.
