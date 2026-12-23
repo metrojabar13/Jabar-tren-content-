@@ -1,0 +1,150 @@
+#!/usr/bin/env python3
+"""Backsound buatan sendiri (bebas hak cipta) per suasana. Pakai: python3 buat_musik.py [nama ...]"""
+import subprocess
+import sys
+from pathlib import Path
+
+import numpy as np
+
+R = 44100
+D = Path(__file__).parent
+# nama: (suasana, bpm, nada dasar midi, progresi [(offset, minor?)], seed)
+LAGU = {
+    "tegang-1": ("tegang", 100, 45, [(0, 1), (0, 1), (-4, 0), (-2, 0)], 1),
+    "tegang-2": ("tegang", 112, 50, [(0, 1), (3, 0), (-4, 0), (-5, 1)], 2),
+    "info-1": ("info", 108, 48, [(0, 0), (-3, 1), (5, 0), (7, 0)], 3),
+    "info-2": ("info", 118, 45, [(0, 1), (-4, 0), (3, 0), (-2, 0)], 4),
+    "ceria-1": ("ceria", 116, 48, [(0, 0), (5, 0), (7, 0), (0, 0)], 5),
+    "ceria-2": ("ceria", 126, 43, [(0, 0), (-3, 1), (5, 0), (7, 0)], 6),
+    "tenang-1": ("tenang", 66, 48, [(-3, 1), (5, 0), (0, 0), (7, 0)], 7),
+    "tenang-2": ("tenang", 72, 50, [(0, 1), (-4, 0), (3, 0), (-2, 0)], 8),
+}
+
+
+def hz(m):
+    return 440 * 2 ** ((m - 69) / 12)
+
+
+def nada(m, d, jenis):
+    t = np.arange(int(d * R)) / R
+    f = hz(m)
+    if jenis == "pad":
+        x = sum(np.sin(2 * np.pi * f * dt * k * t + k) / k ** 1.7 for k in range(1, 7) for dt in (.997, 1, 1.004))
+        e = np.minimum(1, t / .5) * np.minimum(1, (d - t) / .6)
+        return x * e * .1
+    if jenis == "piano":
+        x = sum(np.sin(2 * np.pi * f * k * (1 + .0004 * k * k) * t) / k ** 1.4 * np.exp(-t * (1.1 + .7 * k)) for k in range(1, 8))
+    elif jenis == "petik":
+        x = sum(np.sin(2 * np.pi * f * k * t) / k ** 1.1 * np.exp(-t * (5 + 2.2 * k)) for k in range(1, 9))
+    elif jenis == "marimba":
+        x = np.sin(2 * np.pi * f * t) * np.exp(-t * 7) + .3 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 22)
+    else:  # bas
+        x = sum(np.sin(2 * np.pi * f * k * t) / k ** 1.6 for k in range(1, 5)) * np.exp(-t * 2.5)
+    return x * np.minimum(1, t / .004) * np.clip((d - t) / .03, 0, 1) * .5
+
+
+def drum(jenis, rng):
+    t = np.arange(int(.35 * R)) / R
+    n = rng.standard_normal(len(t))
+    if jenis == "kick":
+        return np.sin(2 * np.pi * (48 * t + 5 * (1 - np.exp(-t * 28)))) * np.exp(-t * 13)
+    if jenis == "hat":
+        return np.diff(n, prepend=0) * np.exp(-t * 70) * .22
+    if jenis == "tik":
+        return np.sin(2 * np.pi * 2100 * t) * np.exp(-t * 130) * .4
+    e = sum(np.where(t >= o, np.exp(-np.clip(t - o, 0, None) * 38), 0) for o in (0, .012, .024))  # tepuk
+    return np.diff(n, prepend=0) * e * .28
+
+
+def buat(nama):
+    sua, bpm, dasar, prog, seed = LAGU[nama]
+    rng = np.random.default_rng(seed)
+    b = 60 / bpm
+    bar = 4 * b
+    nbar = int(np.ceil(44 / bar / 4)) * 4
+    N = int(nbar * bar * R)
+    kiri, kanan = np.zeros(N), np.zeros(N)
+
+    def taruh(x, t, g, pan=0.0):
+        idx = (int(t * R) + np.arange(len(x))) % N  # melingkar, jadi sambungannya mulus
+        kiri[idx] += x * g * (1 - pan) ** .5
+        kanan[idx] += x * g * (1 + pan) ** .5
+
+    K = {k: drum(k, rng) for k in ("kick", "hat", "tik", "tepuk")}
+    for i in range(nbar):
+        t0 = i * bar
+        off, mn = prog[i % 4]
+        ak = dasar + off
+        ch = [0, 3 if mn else 4, 7]
+        penuh = i >= 2 and i % 8 != 7
+        if sua == "tegang":
+            for c in ch:
+                taruh(nada(ak + 12 + c, bar + .5, "pad"), t0, .55, (c - 3) / 8)
+            for s in range(8):
+                taruh(nada(ak - 5 if s == 7 and i % 2 else ak, b * .48, "bas"), t0 + s * b / 2, .5 if s % 4 else .75)
+            for s in (0, .5, 2, 2.5) if penuh else (0, 2):
+                taruh(K["kick"], t0 + s * b, .8)
+            for s in range(16 if penuh else 0):
+                taruh(K["tik"], t0 + s * b / 4, .1 + .1 * (s % 4 == 0), .5 * (-1) ** s)
+            if i % 4 == 3:
+                for s, c in enumerate((12, 15 if mn else 16, 19)):
+                    taruh(nada(ak + 12 + c, 2, "piano"), t0 + (1 + s) * b, .3, .3)
+        elif sua == "info":
+            for c in ch:
+                taruh(nada(ak + 12 + c, bar + .4, "pad"), t0, .3, (c - 3) / 8)
+            pola = [0, 2, 1, 2, 0, 2, 1, 2] if seed % 2 else [0, 1, 2, 1, 2, 1, 0, 1]
+            for s, k in enumerate(pola):
+                taruh(nada(ak + 24 + ch[k] + (12 if s == 4 and i % 2 else 0), .6, "marimba"), t0 + s * b / 2, .42, .4 * (-1) ** s)
+            for s in (0, 1.5, 2, 3.5):
+                taruh(nada(ak, b * .8, "bas"), t0 + s * b, .6)
+            if penuh:
+                for s in (0, 2, 2.5):
+                    taruh(K["kick"], t0 + s * b, .7)
+                for s in (1, 3):
+                    taruh(K["tepuk"], t0 + s * b, .5)
+                for s in range(8):
+                    taruh(K["hat"], t0 + s * b / 2, .5, .3)
+        elif sua == "ceria":
+            for s in (.5, 1.5, 2.5, 3.5):
+                for j, c in enumerate(ch):
+                    taruh(nada(ak + 12 + c, .4, "petik"), t0 + s * b + j * .012, .36, -.3)
+            for s, c in ((0, 0), (1, 7), (2, 0), (3, 7)):
+                taruh(nada(ak - (5 if c else 0), b * .6, "bas"), t0 + s * b, .65)
+            mel = rng.choice([12, 14, 16, 19, 21], 6)
+            for s, c in zip((0, .75, 1.5, 2, 2.75, 3.5), mel):
+                if i % 4 != 3 or s < 2:
+                    taruh(nada(dasar + 12 + int(c), .7, "marimba"), t0 + s * b, .5, .35)
+            if penuh:
+                for s in (0, 2):
+                    taruh(K["kick"], t0 + s * b, .65)
+                for s in (1, 3):
+                    taruh(K["tepuk"], t0 + s * b, .6)
+                for s in range(8):
+                    taruh(K["hat"], t0 + s * b / 2, .4 if s % 2 else .2, .3)
+        else:
+            for c in ch:
+                taruh(nada(ak + 12 + c, bar + .8, "pad"), t0, .5, (c - 3) / 8)
+            taruh(nada(ak, 3, "piano"), t0, .55)
+            urut = [0, 7, 12, 12 + ch[1], 19, 12] if i % 2 else [0, 7, 12 + ch[1], 12, 7]
+            for s, c in enumerate(urut):
+                taruh(nada(ak + 12 + c, 2.6, "piano"), t0 + s * b * .66 + rng.uniform(0, .02), .36, .25)
+    x = np.stack([kiri, kanan], 1)
+    # gema ringan, melingkar
+    y = x.copy()
+    for dt, g in ((.041, .25), (.097, .2), (.173, .15), (.29, .1), (.47, .06)):
+        y += g * np.roll(x[:, ::-1], int(dt * R), 0)
+    # redam nada tinggi supaya teks/video tetap utama
+    F = np.fft.rfft(y, axis=0)
+    f = np.fft.rfftfreq(N, 1 / R)
+    F *= (1 / (1 + (f / 7000) ** 4))[:, None] * (f > 32)[:, None]
+    y = np.tanh(np.fft.irfft(F, N, axis=0) / 1.6)
+    y *= .89 / np.abs(y).max()
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", str(R), "-ac", "2", "-i", "-", "-af",
+                    "loudnorm=I=-16:TP=-1.5", "-ar", "44100", "-b:a", "160k", str(D / f"{nama}.mp3")],
+                   input=(y * 32767).astype("<i2").tobytes(), check=True)
+    print(f"{nama}: {N / R:.1f} dtk")
+
+
+if __name__ == "__main__":
+    for n in sys.argv[1:] or LAGU:
+        buat(n)

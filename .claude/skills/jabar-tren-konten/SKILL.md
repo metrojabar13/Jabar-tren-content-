@@ -94,7 +94,11 @@ python3 .claude/skills/jabar-tren-konten/scripts/reel_teks.py posts/<folder>/tek
 5–8 kalimat, satu fakta per kalimat, maksimal 4 baris; joks (kalau diminta) setelah fakta, ajakan
 komentar di kalimat terakhir. Judul/watermark lama di video dibuang dengan `crop` (utama) atau
 `delogo` (kecil), dan kredit pemiliknya tetap ditulis. Lihat lembar kontak sebelum dikirim.
-Berita duka: tanpa joks, pilih musik yang tenang. Contoh jadi: `posts/2026-12-23-denda/`.
+**Musik harus bervariasi** (permintaan pengguna): isi `suasana` di `teks.json` sesuai isi berita:
+`tegang` (bencana, penertiban, kriminal), `info` (kebijakan, layanan, ekonomi), `ceria` (guyonan,
+wisata, kuliner), `tenang` (duka, kemanusiaan). Skrip menggilir lagunya otomatis; `--ganti-musik`
+mengganti lagu tanpa render ulang. Tambah lagu lewat `aset/musik/buat_musik.py`, jangan unduh.
+Berita duka: tanpa joks, selalu `tenang`. Contoh jadi: `posts/2026-12-23-denda/`.
 
 **Reel dengan voice over (hanya kalau diminta).** Pakai `generator/berita.py` (lihat PANDUAN.md). Voice over:
 Speko Cartesia "Andi" (`a053f6bc-7df4-40de-96d4-de026bc47ce8`, constraints tts `["cartesia"]`,

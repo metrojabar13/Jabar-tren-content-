@@ -12,7 +12,10 @@ teks.json:
            "crop": "518:920:101:360",                 # w:h:x:y opsional, buang judul/watermark lama
            "delogo": "300:1090:122:38",               # x:y:w:h opsional, watermark kecil
            "pelan": 2}],                              # opsional, 2 = gerak lambat 2x
- "musik": "aset/musik/lofi-hujan.mp3"}                # opsional, relatif ke root repo
+ "suasana": "tegang"}                                  # tegang | info | ceria | tenang
+Musik dipilih otomatis dari aset/musik/<suasana>-*.mp3, yang paling lama tidak dipakai, lalu
+dicatat di teks.json ("musik"). Isi "musik" sendiri untuk memaksa lagu tertentu.
+Ganti musik saja tanpa render ulang: --ganti-musik [--musik aset/musik/info-1.mp3]
 Klip tegak mengisi layar; klip mendatar ditaruh di tengah dengan latar blur.
 Klip diputar bergantian dan diulang sampai semua teks selesai.
 """
@@ -158,14 +161,43 @@ def latar(c, folder, tmp, butuh):
     ff("-f", "concat", "-i", tmp / "l", "-c", "copy", tmp / "bg.mp4")
 
 
+def pilih_musik(c, cf):
+    """Lagu sesuai suasana yang paling lama tidak dipakai di posts/*/teks.json."""
+    sua = c.get("suasana", "info")
+    calon = sorted(p.name for p in (ROOT / "aset/musik").glob(f"{sua}-*.mp3"))
+    if not calon:
+        sys.exit(f"Tidak ada musik untuk suasana '{sua}' di aset/musik")
+    pakai = {}
+    for i, p in enumerate(sorted(ROOT.glob("posts/*/teks.json"), key=lambda p: p.stat().st_mtime)):
+        if p.resolve() != cf:
+            pakai[Path(json.loads(p.read_text()).get("musik", "")).name] = i
+    lama = Path(c.get("musik", "")).name
+    return "aset/musik/" + min(calon, key=lambda n: (n == lama, pakai.get(n, -1), n))
+
+
+def af(T):
+    return f"loudnorm=I=-15:TP=-1.5,aresample=48000,afade=t=in:d=0.4,afade=t=out:st={T - 2:.2f}:d=2"
+
+
 def main():
     a = argparse.ArgumentParser()
     a.add_argument("config")
     a.add_argument("--musik")
+    a.add_argument("--ganti-musik", action="store_true", help="ganti audio reel.mp4 yang sudah ada")
     a = a.parse_args()
     cf = Path(a.config).resolve()
     c, folder = json.loads(cf.read_text()), cf.parent
-    musik = ROOT / (a.musik or c.get("musik", "aset/musik/lofi-hujan.mp3"))
+    c["musik"] = a.musik or (None if a.ganti_musik else c.get("musik")) or pilih_musik(c, cf)
+    cf.write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n")
+    musik = ROOT / c["musik"]
+    print("musik:", c["musik"])
+    if a.ganti_musik:
+        reel, baru = folder / "reel.mp4", folder / "k-baru.mp4"
+        T = probe(reel)[2]
+        ff("-i", reel, "-stream_loop", -1, "-i", musik, "-map", "0:v", "-map", "1:a", "-af", af(T), "-t", f"{T:.2f}",
+           "-c:v", "copy", "-c:a", "aac", "-b:a", "128k", "-ac", 2, "-movflags", "+faststart", baru)
+        baru.replace(reel)
+        return
     n = len(c["teks"])
     end = T0 + n * STEP
     T = end + OUTRO
@@ -186,7 +218,7 @@ def main():
         j = n + 3
         ins += ["-loop", 1, "-framerate", FPS, "-t", OUTRO, "-i", tmp / "outro.png", "-stream_loop", -1, "-i", musik]
         fc.append(f"[{j}:v]format=rgba,fade=in:d=0.4:alpha=1,setpts=PTS+{end}/TB[z];[{cur}][z]overlay,format=yuv420p[v]")
-        fc.append(f"[{j + 1}:a]loudnorm=I=-15:TP=-1.5,aresample=48000,afade=t=in:d=0.4,afade=t=out:st={T - 2}:d=2[a]")
+        fc.append(f"[{j + 1}:a]{af(T)}[a]")
         ff(*ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{T:.2f}", "-r", FPS,
            "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-b:v", "2800k",
            "-maxrate", "3600k", "-bufsize", "7000k", "-g", 60, "-c:a", "aac", "-b:a", "128k", "-ac", 2,
