@@ -12,7 +12,8 @@ teks.json:
            "crop": "518:920:101:360",                 # w:h:x:y opsional, buang judul/watermark lama
            "delogo": "300:1090:122:38",               # x:y:w:h opsional, watermark kecil
            "pelan": 2}],                              # opsional, 2 = gerak lambat 2x
- "suasana": "tegang"}                                  # tegang | info | ceria | tenang
+ "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru
+Opsional "judul_y": titik tengah kotak judul (bawaan 1190), geser kalau menutupi orangnya.
 Musik dipilih otomatis dari aset/musik/<suasana>-*.mp3, yang paling lama tidak dipakai, lalu
 dicatat di teks.json ("musik"). Isi "musik" sendiri untuk memaksa lagu tertentu.
 Ganti musik saja tanpa render ulang: --ganti-musik [--musik aset/musik/info-1.mp3]
@@ -96,7 +97,7 @@ def lapisan(c, tmp):
     w, h = max(UKUR.textlength(t, font=f) for t in J) + 90, lh * len(J) + 32
     im = kosong()
     d = ImageDraw.Draw(im)
-    y = 1190 - h / 2
+    y = c.get("judul_y", 1190) - h / 2
     d.rounded_rectangle([(W - w) / 2, y, (W + w) / 2, y + h], 22, fill=NAVY + (255,))
     for i, t in enumerate(J):
         d.text((W / 2, y + 16 + lh * (i + .5)), t, font=f, anchor="mm",

@@ -18,7 +18,12 @@ LAGU = {
     "ceria-2": ("ceria", 126, 43, [(0, 0), (-3, 1), (5, 0), (7, 0)], 6),
     "tenang-1": ("tenang", 66, 48, [(-3, 1), (5, 0), (0, 0), (7, 0)], 7),
     "tenang-2": ("tenang", 72, 50, [(0, 1), (-4, 0), (3, 0), (-2, 0)], 8),
+    "haru-1": ("haru", 68, 48, [(0, 0), (7, 0), (-3, 1), (5, 0)], 9),
+    "haru-2": ("haru", 74, 46, [(-3, 1), (5, 0), (0, 0), (7, 0)], 10),
 }
+# melodi haru: (ketukan, jarak dari dasar, lama), nadanya ada di akor tiap bar
+HARU = {9: [[(0, 16, 2), (2, 19, 2)], [(0, 14, 3), (3, 11, 1)], [(0, 12, 2), (2, 16, 2)], [(0, 17, 2), (2, 12, 2)]],
+        10: [[(0, 12, 1.5), (1.5, 16, 2.5)], [(0, 17, 2), (2, 21, 2)], [(0, 19, 3), (3, 16, 1)], [(0, 14, 4)]]}
 
 
 def hz(m):
@@ -121,6 +126,17 @@ def buat(nama):
                     taruh(K["tepuk"], t0 + s * b, .6)
                 for s in range(8):
                     taruh(K["hat"], t0 + s * b / 2, .4 if s % 2 else .2, .3)
+        elif sua == "haru":
+            g = .3 + .3 * min(1, i / 6)  # gesekan makin penuh
+            for c in ch:
+                taruh(nada(ak + 12 + c, bar + .9, "pad"), t0, g, (c - 3) / 8)
+            taruh(nada(ak, 3.5, "piano"), t0, .6)
+            for s, k in enumerate((0, 1, 2, 1, 0, 1, 2, 1)):
+                taruh(nada(ak + 12 + ch[k], 1.8, "piano"), t0 + s * b / 2 + rng.uniform(0, .015), .2, -.25)
+            for s, c, l in HARU[seed][i % 4]:
+                taruh(nada(dasar + 12 + c, l * b + 1.5, "piano"), t0 + s * b, .62, .15)
+                if i >= 4:
+                    taruh(nada(dasar + c, l * b + .5, "pad"), t0 + s * b, .45, .3)
         else:
             for c in ch:
                 taruh(nada(ak + 12 + c, bar + .8, "pad"), t0, .5, (c - 3) / 8)

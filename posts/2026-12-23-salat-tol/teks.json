@@ -1,0 +1,46 @@
+{
+ "judul": [
+  "Macet di Tol Bandung,",
+  "Sopir Ini Salat di Atas Truk"
+ ],
+ "judul_y": 1400,
+ "teks": [
+  "Momen ini terekam di tol dari arah Cileunyi menuju Pasteur, Selasa (22/12/2026).",
+  "Di tengah kemacetan, sopir truk ini menepi untuk salat Magrib.",
+  "Perekam video, @tita_rridwan, mengaku salut dengan sopir tersebut.",
+  "Barudak, doakan perjalanannya lancar dan selamat, ya."
+ ],
+ "kredit": "Video: @tita_rridwan",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 2.2,
+   "dur": 3.9,
+   "pelan": 1.65,
+   "crop": "550:978:13:0"
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 6.1,
+   "dur": 3.9,
+   "pelan": 1.65,
+   "crop": "550:978:13:0"
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 10,
+   "dur": 3.9,
+   "pelan": 1.65,
+   "crop": "550:978:13:0"
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 16.9,
+   "dur": 3.1,
+   "pelan": 1.65,
+   "crop": "550:978:13:0"
+  }
+ ],
+ "suasana": "haru",
+ "musik": "aset/musik/haru-1.mp3"
+}
