@@ -13,8 +13,10 @@ teks.json:
            "delogo": "300:1090:122:38",               # x:y:w:h opsional, watermark kecil
            "pelan": 2}],                              # opsional, 2 = gerak lambat 2x
  "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru | semangat
-Opsional "suara_asli": true = satu klip utuh dengan suara aslinya, tanpa musik; waktu muncul tiap
-teks (detik) diisi di "teks_mulai": [28.8].
+Opsional "suara_asli": true = klip diputar urut sekali dengan suara aslinya (isi "dur" tiap klip); waktu
+muncul tiap teks (detik) diisi di "teks_mulai": [28.8]. Tambah "musik_latar": true untuk musik pelan
+di bawah suara asli, otomatis mengecil saat ada yang bicara (lagu sesuai "suasana").
+Opsional "gamma" di klip: 1.2-1.4 untuk mencerahkan video malam.
 Opsional "cover_dtk": detik yang dipakai untuk cover (bawaan 1.5).
 Opsional "judul_y": titik tengah kotak judul (bawaan 1190), geser kalau menutupi orangnya.
 Musik dipilih otomatis dari aset/musik/<suasana>-*.mp3, yang paling lama tidak dipakai, lalu
@@ -144,6 +146,8 @@ def latar(c, folder, tmp, butuh):
         if k.get("crop"):
             v.append("crop=" + k["crop"])
             w, h = map(int, k["crop"].split(":")[:2])
+        if k.get("gamma"):
+            v.append(f"eq=gamma={k['gamma']}")
         p = float(k.get("pelan", 1))
         if p > 1:
             v += [f"minterpolate=fps={int(FPS * p)}:mi_mode=mci:me_mode=bidir:vsbmc=0", f"setpts={p}*PTS"]
@@ -192,12 +196,11 @@ def main():
     cf = Path(a.config).resolve()
     c, folder = json.loads(cf.read_text()), cf.parent
     asli = c.get("suara_asli")
-    if not asli:
+    if not asli or c.get("musik_latar"):
         c["musik"] = a.musik or (None if a.ganti_musik else c.get("musik")) or pilih_musik(c, cf)
         cf.write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n")
-    k0 = c["klip"][0]
-    musik = folder / k0["src"] if asli else ROOT / c["musik"]
-    print("suara asli" if asli else f"musik: {c['musik']}")
+    musik = ROOT / c["musik"] if c.get("musik") else None
+    print("suara asli;" if asli else "", "musik:", c.get("musik"))
     if a.ganti_musik:
         reel, baru = folder / "reel.mp4", folder / "k-baru.mp4"
         T = probe(reel)[2]
@@ -207,7 +210,7 @@ def main():
         return
     n = len(c["teks"])
     mulai = c["teks_mulai"] if asli else [T0 + k * STEP for k in range(n)]
-    end = float(k0["dur"]) if asli else T0 + n * STEP
+    end = sum(float(k["dur"]) for k in c["klip"]) if asli else T0 + n * STEP
     T = end + OUTRO
     with tempfile.TemporaryDirectory() as t:
         tmp = Path(t)
@@ -224,9 +227,27 @@ def main():
                       f"setpts=PTS+{s:.2f}/TB[o{j}];[{cur}][o{j}]overlay=eof_action=pass[v{j}]")
             cur = f"v{j}"
         j = n + 3
-        ins += ["-loop", 1, "-framerate", FPS, "-t", OUTRO, "-i", tmp / "outro.png", *(["-ss", k0.get("ss", 0)] if asli else ["-stream_loop", -1]), "-i", musik]
+        ins += ["-loop", 1, "-framerate", FPS, "-t", OUTRO, "-i", tmp / "outro.png", ]
+        suara, latarm = None, None
+        if asli:
+            for i, k in enumerate(c["klip"]):  # suara tiap klip, disambung sama persis dengan gambarnya
+                ff("-ss", k.get("ss", 0), "-t", k["dur"], "-i", folder / k["src"], "-vn", "-ar", 48000, "-ac", 2,
+                   "-af", f"apad=whole_dur={k['dur']},afade=t=in:d=0.03,afade=t=out:st={k['dur'] - .03}:d=0.03",
+                   "-t", k["dur"], tmp / f"a{i}.wav")
+            (tmp / "la").write_text("".join(f"file a{i}.wav\n" for i in range(len(c["klip"]))))
+            ff("-f", "concat", "-i", tmp / "la", "-af", f"apad=whole_dur={T}", tmp / "a.wav")
+            suara = tmp / "a.wav"
+            ins += ["-i", suara]
+        if musik:
+            ins += ["-stream_loop", -1, "-i", musik]
         fc.append(f"[{j}:v]format=rgba,fade=in:d=0.4:alpha=1,setpts=PTS+{end}/TB[z];[{cur}][z]overlay,format=yuv420p[v]")
-        fc.append(f"[{j + 1}:a]{af(T)}[a]")
+        if suara and musik:
+            fc.append(f"[{j + 1}:a]loudnorm=I=-15:TP=-1.5,aresample=48000,asplit[s1][s2];"
+                      f"[{j + 2}:a]aresample=48000,volume=-9dB,atrim=0:{T}[m];"
+                      "[m][s2]sidechaincompress=threshold=0.05:ratio=4:attack=60:release=700[m2];"
+                      f"[s1][m2]amix=inputs=2:normalize=0,alimiter=limit=0.8:level=false,afade=t=out:st={T - 2:.2f}:d=2[a]")
+        else:
+            fc.append(f"[{j + 1}:a]{af(T)}[a]")
         ff(*ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{T:.2f}", "-r", FPS,
            "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-b:v", "2800k",
            "-maxrate", "3600k", "-bufsize", "7000k", "-g", 60, "-c:a", "aac", "-b:a", "128k", "-ac", 2,
