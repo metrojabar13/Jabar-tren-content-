@@ -22,7 +22,14 @@ LAGU = {
     "haru-2": ("haru", 74, 46, [(-3, 1), (5, 0), (0, 0), (7, 0)], 10),
     "semangat-1": ("semangat", 128, 48, [(0, 0), (7, 0), (-3, 1), (5, 0)], 11),
     "semangat-2": ("semangat", 132, 45, [(5, 0), (7, 0), (0, 0), (-3, 1)], 12),
+    "satir-1": ("satir", 104, 48, [(0, 0), (0, 0), (7, 0), (0, 0)], 13),
+    "satir-2": ("satir", 116, 46, [(0, 0), (5, 0), (7, 0), (0, 0)], 14),
 }
+# melodi satir: gaya sirkus/liburan yang jenaka, dengan nada kromatik "terpeleset"; (ketukan, jarak dari dasar)
+SATIR = {13: [[(0, 19), (.5, 18), (1, 19), (2, 16), (3, 12)], [(0, 16), (.5, 15), (1, 16), (2, 12), (3, 7)],
+              [(0, 14), (.5, 13), (1, 14), (1.5, 17), (2, 19), (3, 23)], []],
+         14: [[(0, 12), (.5, 16), (1, 19), (1.5, 18), (2, 19), (3, 16)], [(0, 17), (.5, 21), (1, 24), (1.5, 23), (2, 24), (3, 21)],
+              [(0, 23), (.5, 22), (1, 23), (2, 19), (3, 17)], []]}
 # melodi semangat: (ketukan, jarak dari dasar), nadanya ada di akor tiap bar
 SEMANGAT = {11: [[(0, 12), (.75, 16), (1.5, 19), (2.5, 16), (3, 19)], [(0, 19), (.75, 14), (1.5, 19), (2.5, 23), (3, 19)],
                  [(0, 21), (.75, 16), (1.5, 21), (2.5, 24), (3, 21)], [(0, 21), (.75, 17), (1.5, 21), (2, 24), (3, 21)]],
@@ -50,6 +57,12 @@ def nada(m, d, jenis):
         x = sum(np.sin(2 * np.pi * f * k * t) / k ** 1.1 * np.exp(-t * (5 + 2.2 * k)) for k in range(1, 9))
     elif jenis == "marimba":
         x = np.sin(2 * np.pi * f * t) * np.exp(-t * 7) + .3 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 22)
+    elif jenis == "trombon":  # "wah-wah" melorot
+        g = f * 2 ** (-(t / d) ** 2 * 1.2 / 12) * (1 + .006 * np.sin(2 * np.pi * 5.5 * t))
+        p = 2 * np.pi * np.cumsum(g) / R
+        buka = .35 + .65 * np.sin(np.pi * np.minimum(1, t / d)) ** 2
+        x = sum(np.sin(k * p) / k * buka ** (k - 1) for k in range(1, 9))
+        return x * np.minimum(1, t / .04) * np.clip((d - t) / .08, 0, 1) * .3
     else:  # bas
         x = sum(np.sin(2 * np.pi * f * k * t) / k ** 1.6 for k in range(1, 5)) * np.exp(-t * 2.5)
     return x * np.minimum(1, t / .004) * np.clip((d - t) / .03, 0, 1) * .5
@@ -150,6 +163,21 @@ def buat(nama):
             for s in (1, 3) if i % 4 != 3 else (1, 2, 2.5, 3, 3.25, 3.5, 3.75):
                 taruh(K["tepuk"], t0 + s * b, .8, .1)
                 taruh(K["tepuk"], t0 + s * b + .013, .5, -.4)
+        elif sua == "satir":
+            for s, c in ((0, 0), (2, -5)):  # um-pah tuba
+                taruh(nada(ak + c - (0 if ak + c < 50 else 12), b * .8, "bas"), t0 + s * b, .9)
+            for s in (1, 3):
+                for c in ch:
+                    taruh(nada(ak + 12 + c, .25, "petik"), t0 + s * b, .4, -.3)
+                taruh(K["tepuk"], t0 + s * b, .22, .2)
+            for s in range(4):
+                taruh(K["tik"], t0 + (s + .5) * b, .22, .4)
+            for s, c in SATIR[seed][i % 4]:
+                taruh(nada(dasar + 12 + c, .4, "petik"), t0 + s * b, .62, .15)
+                taruh(nada(dasar + 24 + c, .4, "marimba"), t0 + s * b, .45, .35)
+            if i % 4 == 3:  # wah, wah, wah, waaah
+                for s, c, l in ((0, 7, .8), (1, 6, .8), (2, 5, .8), (3, 4, 1.0)):
+                    taruh(nada(dasar + 12 + c, l * b, "trombon"), t0 + s * b, .75, -.1)
         elif sua == "haru":
             g = .3 + .3 * min(1, i / 6)  # gesekan makin penuh
             for c in ch:

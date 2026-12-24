@@ -1,0 +1,22 @@
+{
+ "judul": [
+  "Lokasi Ini Bisa Jadi Rekomendasi",
+  "Liburan Akhir Tahun",
+  "di Bandung Selatan ya, Warganet"
+ ],
+ "judul_y": 520,
+ "suasana": "satir",
+ "kredit": "Video: Istimewa",
+ "teks": [
+  "Wisata air depan Ria Busana, Dayeuhkolot. Gratis, tanpa tiket!",
+  "Ada parkir motor tepi air. Jam buka: sampai airnya surut.",
+  "Bercandanya cukup. Per 20 Desember, BPBD mencatat 5.083 warga Dayeuhkolot terdampak banjir.",
+  "Warga butuh solusi, bukan wisata air tiap musim hujan. Setuju, Barudak?"
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4"
+  }
+ ],
+ "musik": "aset/musik/satir-1.mp3"
+}

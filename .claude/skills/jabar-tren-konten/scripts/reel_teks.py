@@ -12,7 +12,7 @@ teks.json:
            "crop": "518:920:101:360",                 # w:h:x:y opsional, buang judul/watermark lama
            "delogo": "300:1090:122:38",               # x:y:w:h opsional, watermark kecil
            "pelan": 2}],                              # opsional, 2 = gerak lambat 2x
- "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru | semangat
+ "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru | semangat | satir
 Opsional "suara_asli": true = klip diputar urut sekali dengan suara aslinya (isi "dur" tiap klip); waktu
 muncul tiap teks (detik) diisi di "teks_mulai": [28.8]. Tambah "musik_latar": true untuk musik pelan
 di bawah suara asli, otomatis mengecil saat ada yang bicara (lagu sesuai "suasana").
