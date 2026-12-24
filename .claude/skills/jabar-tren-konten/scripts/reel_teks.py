@@ -18,6 +18,7 @@ muncul tiap teks (detik) diisi di "teks_mulai": [28.8]. Tambah "musik_latar": tr
 di bawah suara asli, otomatis mengecil saat ada yang bicara (lagu sesuai "suasana").
 Kalau rekamannya bising tanpa ucapan jelas, tambah "musik_db": 0 (musik setara suara asli).
 "judul_tetap": true = kotak judul tampil sepanjang video (mis. untuk menutup judul akun lain).
+"judul_sampai": 12.9 = kotak judul tampil sampai detik itu; "judul_min": [980, 350] = ukuran minimalnya.
 Opsional "gamma" di klip: 1.2-1.4 untuk mencerahkan video malam.
 Opsional "cover_dtk": detik yang dipakai untuk cover (bawaan 1.5).
 Opsional "judul_y": titik tengah kotak judul (bawaan 1190), geser kalau menutupi orangnya.
@@ -102,12 +103,14 @@ def lapisan(c, tmp):
         sz -= 2
     f, lh = font(F_BLACK, sz), int(sz * 1.4)
     w, h = max(UKUR.textlength(t, font=f) for t in J) + 90, lh * len(J) + 32
+    if c.get("judul_min"):  # ukuran minimal kotak, untuk menutup judul lama
+        w, h = max(w, c["judul_min"][0]), max(h, c["judul_min"][1])
     im = kosong()
     d = ImageDraw.Draw(im)
     y = c.get("judul_y", 1190) - h / 2
     d.rounded_rectangle([(W - w) / 2, y, (W + w) / 2, y + h], 22, fill=NAVY + (255,))
     for i, t in enumerate(J):
-        d.text((W / 2, y + 16 + lh * (i + .5)), t, font=f, anchor="mm",
+        d.text((W / 2, y + h / 2 + lh * (i + .5 - len(J) / 2)), t, font=f, anchor="mm",
                fill=YEL if i == len(J) - 1 and i else WHITE)
     im.save(tmp / "judul.png")
 
@@ -220,7 +223,7 @@ def main():
         latar(c, folder, tmp, end - 1 if asli else end + .5)
         ins = ["-i", tmp / "bg.mp4", "-i", tmp / "tetap.png"]
         fc, cur = [f"[0:v]tpad=stop_mode=clone:stop_duration={OUTRO + 1}[b]", "[b][1:v]overlay[v0]"], "v0"
-        for i, (nm, s, e) in enumerate([("judul", 0, end + 1.2 if c.get("judul_tetap") else T0 - .3)] +
+        for i, (nm, s, e) in enumerate([("judul", 0, end + 1.2 if c.get("judul_tetap") else c.get("judul_sampai", T0 - .3))] +
                                        [(f"t{k}", mulai[k], mulai[k] + DUR) for k in range(n)]):
             j = i + 2
             ins += ["-loop", 1, "-framerate", FPS, "-t", f"{e - s:.2f}", "-i", tmp / f"{nm}.png"]
@@ -255,9 +258,10 @@ def main():
                       f"[s1][m2]amix=inputs=2:normalize=0,alimiter=limit=0.8:level=false,afade=t=out:st={T - 2:.2f}:d=2[a]")
         else:
             fc.append(f"[{j + 1}:a]{af(T)}[a]")
+        vb = int(min(2800, 18.5 * 8000 / T - 150))  # video panjang: jaga berkas di bawah 20 MB
         ff(*ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{T:.2f}", "-r", FPS,
-           "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-b:v", "2800k",
-           "-maxrate", "3600k", "-bufsize", "7000k", "-g", 60, "-c:a", "aac", "-b:a", "128k", "-ac", 2,
+           "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-b:v", f"{vb}k",
+           "-maxrate", f"{int(vb * 1.28)}k", "-bufsize", f"{int(vb * 2.5)}k", "-g", 60, "-c:a", "aac", "-b:a", "128k", "-ac", 2,
            "-movflags", "+faststart", folder / "reel.mp4")
     ff("-ss", c.get("cover_dtk", 1.5), "-i", folder / "reel.mp4", "-frames:v", 1, "-q:v", 2, folder / "cover.jpg")
     mb = (folder / "reel.mp4").stat().st_size / 1e6
