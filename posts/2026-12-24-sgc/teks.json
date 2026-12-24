@@ -1,0 +1,35 @@
+{
+ "judul": [
+  "Ibu dan Anak Jatuh di Jalan",
+  "Berlubang, Sampai Kapan?"
+ ],
+ "judul_y": 514,
+ "judul_tetap": true,
+ "suasana": "tegang",
+ "cover_dtk": 2.4,
+ "suara_asli": true,
+ "musik_latar": true,
+ "musik_db": 0,
+ "kredit": "Video: Kiriman Warga",
+ "teks": [
+  "Motor seorang ibu jatuh di Jalan Kapten Sumantri, dekat Pasar SGC, Cikarang.",
+  "Menurut warga, lubang besar di jalan ini tertutup genangan air.",
+  "Untungnya, warga sekitar langsung turun menolong.",
+  "Pemkab Bekasi menyiapkan Rp3,5 miliar dari APBD 2027 untuk jalan dan drainase.",
+  "Jangan tunggu ada korban lagi. Barudak, hati-hati kalau lewat sini!"
+ ],
+ "teks_mulai": [
+  1.2,
+  6.1,
+  11.0,
+  15.9,
+  20.9
+ ],
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "dur": 26.05
+  }
+ ],
+ "musik": "aset/musik/tegang-2.mp3"
+}

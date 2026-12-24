@@ -16,6 +16,8 @@ teks.json:
 Opsional "suara_asli": true = klip diputar urut sekali dengan suara aslinya (isi "dur" tiap klip); waktu
 muncul tiap teks (detik) diisi di "teks_mulai": [28.8]. Tambah "musik_latar": true untuk musik pelan
 di bawah suara asli, otomatis mengecil saat ada yang bicara (lagu sesuai "suasana").
+Kalau rekamannya bising tanpa ucapan jelas, tambah "musik_db": 0 (musik setara suara asli).
+"judul_tetap": true = kotak judul tampil sepanjang video (mis. untuk menutup judul akun lain).
 Opsional "gamma" di klip: 1.2-1.4 untuk mencerahkan video malam.
 Opsional "cover_dtk": detik yang dipakai untuk cover (bawaan 1.5).
 Opsional "judul_y": titik tengah kotak judul (bawaan 1190), geser kalau menutupi orangnya.
@@ -218,7 +220,7 @@ def main():
         latar(c, folder, tmp, end - 1 if asli else end + .5)
         ins = ["-i", tmp / "bg.mp4", "-i", tmp / "tetap.png"]
         fc, cur = [f"[0:v]tpad=stop_mode=clone:stop_duration={OUTRO + 1}[b]", "[b][1:v]overlay[v0]"], "v0"
-        for i, (nm, s, e) in enumerate([("judul", 0, T0 - .3)] +
+        for i, (nm, s, e) in enumerate([("judul", 0, end + 1.2 if c.get("judul_tetap") else T0 - .3)] +
                                        [(f"t{k}", mulai[k], mulai[k] + DUR) for k in range(n)]):
             j = i + 2
             ins += ["-loop", 1, "-framerate", FPS, "-t", f"{e - s:.2f}", "-i", tmp / f"{nm}.png"]
@@ -241,7 +243,12 @@ def main():
         if musik:
             ins += ["-stream_loop", -1, "-i", musik]
         fc.append(f"[{j}:v]format=rgba,fade=in:d=0.4:alpha=1,setpts=PTS+{end}/TB[z];[{cur}][z]overlay,format=yuv420p[v]")
-        if suara and musik:
+        if suara and musik and "musik_db" in c:  # rekaman bising tanpa ucapan: musik tidak dikecilkan otomatis
+            fc.append(f"[{j + 1}:a]loudnorm=I=-18:TP=-2,aresample=48000[s1];"
+                      f"[{j + 2}:a]loudnorm=I=-16:TP=-2,aresample=48000,volume={c['musik_db']}dB,atrim=0:{T},"
+                      f"afade=t=in:d=0.5[m];[s1][m]amix=inputs=2:normalize=0,alimiter=limit=0.8:level=false,"
+                      f"afade=t=out:st={T - 2:.2f}:d=2[a]")
+        elif suara and musik:
             fc.append(f"[{j + 1}:a]loudnorm=I=-15:TP=-1.5,aresample=48000,asplit[s1][s2];"
                       f"[{j + 2}:a]aresample=48000,volume=-9dB,atrim=0:{T}[m];"
                       "[m][s2]sidechaincompress=threshold=0.05:ratio=4:attack=60:release=700[m2];"
