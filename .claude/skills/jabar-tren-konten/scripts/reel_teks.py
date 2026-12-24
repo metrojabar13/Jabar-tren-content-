@@ -14,7 +14,7 @@ teks.json:
            "pelan": 2}],                              # opsional, 2 = gerak lambat 2x
  "suasana": "tegang"}                                  # tegang | info | ceria | tenang | haru | semangat | satir
 Opsional "suara_asli": true = klip diputar urut sekali dengan suara aslinya (isi "dur" tiap klip); waktu
-muncul tiap teks (detik) diisi di "teks_mulai": [28.8]. Tambah "musik_latar": true untuk musik pelan
+muncul tiap teks (detik) diisi di "teks_mulai": [28.8]. "teks_lama": [5] = lama tampil tiap teks (detik), untuk subtitle. Tambah "musik_latar": true untuk musik pelan
 di bawah suara asli, otomatis mengecil saat ada yang bicara (lagu sesuai "suasana").
 Kalau rekamannya bising tanpa ucapan jelas, tambah "musik_db": 0 (musik setara suara asli).
 "judul_tetap": true = kotak judul tampil sepanjang video (mis. untuk menutup judul akun lain).
@@ -224,7 +224,7 @@ def main():
         ins = ["-i", tmp / "bg.mp4", "-i", tmp / "tetap.png"]
         fc, cur = [f"[0:v]tpad=stop_mode=clone:stop_duration={OUTRO + 1}[b]", "[b][1:v]overlay[v0]"], "v0"
         for i, (nm, s, e) in enumerate([("judul", 0, end + 1.2 if c.get("judul_tetap") else c.get("judul_sampai", T0 - .3))] +
-                                       [(f"t{k}", mulai[k], mulai[k] + DUR) for k in range(n)]):
+                                       [(f"t{k}", mulai[k], mulai[k] + (c["teks_lama"][k] if c.get("teks_lama") else DUR)) for k in range(n)]):
             j = i + 2
             ins += ["-loop", 1, "-framerate", FPS, "-t", f"{e - s:.2f}", "-i", tmp / f"{nm}.png"]
             masuk = "" if nm == "judul" else "fade=in:d=0.4:alpha=1,"

@@ -1,0 +1,42 @@
+{
+ "judul": [
+  "Kena Pungli di Jawa Barat?",
+  "KDM: Hubungi 110!"
+ ],
+ "judul_y": 510,
+ "judul_tetap": true,
+ "cover_dtk": 4,
+ "suara_asli": true,
+ "kredit": "Video: Istimewa",
+ "teks": [
+  "\"Kita selalu mengeluarkan surat edaran larangan bagi siapa pun untuk meminta dan memberi.\"",
+  "\"Jadi, meminta tidak boleh, memberi pun tidak boleh. Dua-duanya tidak boleh.\"",
+  "\"Dan apalagi di kegiatan Natalan.\"",
+  "\"Biasanya kan THR waktu Lebaran, waktu Natalan sekarang ada THR lagi.\"",
+  "\"Apabila ada paksaan, silakan hubungi 110 Polda Jabar, nanti datang ke lokasi.\"",
+  "\"Ini cara kita hari ini memberantas pungli di Jawa Barat.\""
+ ],
+ "teks_mulai": [
+  0.8,
+  8.1,
+  15.4,
+  20.7,
+  26.5,
+  36.2
+ ],
+ "teks_lama": [
+  7.0,
+  6.9,
+  4.8,
+  5.3,
+  9.4,
+  4.4
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 8.15,
+   "dur": 40.8
+  }
+ ]
+}
