@@ -1,0 +1,33 @@
+{
+ "judul": [
+  "Asia Afrika Malam Ini,",
+  "Warga Bandung Pada ke Mana?"
+ ],
+ "judul_y": 495,
+ "judul_tetap": true,
+ "judul_min": [
+  520,
+  180
+ ],
+ "cover_dtk": 12.2,
+ "suara_asli": true,
+ "kredit": "Video: Threads/infitttnity",
+ "teks": [
+  "Kamis malam (24/12), Jalan Asia Afrika Bandung ramai kendaraan dan pejalan kaki.",
+  "Warga Bandung ikut macet-macetan juga, atau pilih rebahan di rumah?",
+  "Semua liburan ke Braga dan Asia Afrika.",
+  "Enggak ada yang tertarik liburan ke \"wisata air\" Bandung Selatan, Barudak?"
+ ],
+ "teks_mulai": [
+  0.6,
+  5.6,
+  10.8,
+  16.2
+ ],
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "dur": 21.2
+  }
+ ]
+}
