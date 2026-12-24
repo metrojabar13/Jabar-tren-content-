@@ -1,0 +1,24 @@
+{
+ "judul": [
+  "Mau ke Sukabumi?",
+  "Tol Bocimi Seksi 3 Dibuka",
+  "Gratis Selama Libur Nataru!"
+ ],
+ "judul_y": 520,
+ "suasana": "info",
+ "kredit": "Video: Threads/chaa.zve",
+ "teks": [
+  "Jalur fungsional Parungkuda-Sukabumi Barat dibuka 24 Desember 2026 sampai 5 Januari 2027.",
+  "Bukanya setiap hari, pukul 07.00 sampai 17.00 WIB.",
+  "Panjangnya hampir 14 km dan gratis. Tarif tol hanya sampai Seksi 2.",
+  "Khusus kendaraan kecil, tinggi maksimum 2,1 meter. Kecepatan maksimum 40 km/jam.",
+  "Arahnya bisa berubah sesuai arahan polisi. Cek dulu sebelum berangkat ya, Barudak!"
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 7.5
+  }
+ ],
+ "musik": "aset/musik/info-1.mp3"
+}
