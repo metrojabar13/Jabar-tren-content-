@@ -1,0 +1,30 @@
+{
+ "judul": [
+  "Momen Mobil Mewah KDM",
+  "Terobos Banjir di Rancamanyar"
+ ],
+ "judul_y": 520,
+ "cover_dtk": 2,
+ "suara_asli": true,
+ "kredit": "Video: @info.rancamanyar",
+ "teks": [
+  "Kamis (24/12) sekitar pukul 10.00 WIB, Dedi Mulyadi melintas di Jalan Seketi, Cilebak, Rancamanyar.",
+  "Sebelumnya, ia meninjau tumpukan sampah yang viral di Sungai Citepus.",
+  "KDM menduga sampah itu berasal dari sejumlah wilayah di Kota Bandung.",
+  "Warga di pinggir jalan langsung menyapa, \"Pak Dedi!\"",
+  "KDM sudah lihat sendiri banjirnya. Semoga segera ada solusi ya, Barudak!"
+ ],
+ "teks_mulai": [
+  4.3,
+  10.8,
+  17.3,
+  26.8,
+  33.8
+ ],
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "dur": 39.5
+  }
+ ]
+}
