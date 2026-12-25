@@ -1,0 +1,34 @@
+{
+ "judul": [
+  "Ada Apa di TSM Malam Ini?",
+  "Antrean Motor Mengular!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 3.4,
+ "suara_asli": true,
+ "kredit": "Video: Threads/rerexz_",
+ "teks": [
+  "Pintu masuk TSM Bandung, Jumat malam, 25 Desember 2026.",
+  "“Wah, sampai ujung sana!”",
+  "Ada yang lagi ikut antre? Mau ke acara apa, Barudak?"
+ ],
+ "teks_mulai": [
+  0.3,
+  4.1,
+  6.9
+ ],
+ "teks_lama": [
+  3.6,
+  2.6,
+  3.7
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 10.8,
+   "gamma": 1.15
+  }
+ ]
+}
