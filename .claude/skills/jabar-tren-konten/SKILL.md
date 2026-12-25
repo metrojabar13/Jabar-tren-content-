@@ -51,6 +51,11 @@ Saat ini **posting otomatis dijeda**: kerjakan hanya yang diminta pengguna.
 - Selalu render lalu **lihat hasilnya** (Read gambar / lembar kontak). Perbaiki teks yang
   keluar batas, tumpang tindih, atau ruang kosong besar sebelum dikirim.
 
+- **Single post foto + kotak judul** (gaya yang diminta pengguna 25 Des 2026): `scripts/foto_judul.py
+  posts/<folder>/foto.json`, 1 foto penuh atau 2 foto bertumpuk, kotak judul di tengah dengan bayangan
+  geser, logo di bawah kotak, kredit kiri atas. Judul 2-4 kata huruf besar, sub maks 2 baris.
+  Baku navy + bayangan kuning; `"warna": "kuning"` untuk varian. Contoh di `aset/contoh-foto-judul/`.
+
 ## Folder & file
 
 `posts/YYYY-MM-DD-<topik>/` berisi `make.py` (skrip PIL), gambar `slide-0N.jpg` atau `reel.mp4`
