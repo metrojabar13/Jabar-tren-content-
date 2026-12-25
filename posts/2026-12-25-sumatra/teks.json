@@ -1,0 +1,33 @@
+{
+ "judul": [
+  "Awas, Pohon Besar Tumbang",
+  "di Jalan Sumatra Bandung!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 1.2,
+ "suara_asli": true,
+ "kredit": "Video: Netizen PRFM/Teh Sansan",
+ "teks": [
+  "Jumat (25/12) pukul 17.35 WIB, tepatnya di depan Bodypack.",
+  "Saat direkam, pohon belum dievakuasi dan lalu lintas padat.",
+  "Cari jalur lain dulu dan tetap hati-hati, Barudak!"
+ ],
+ "teks_mulai": [
+  0.3,
+  3.8,
+  7.1
+ ],
+ "teks_lama": [
+  3.3,
+  3.2,
+  2.9
+ ],
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "ss": 2.17,
+   "dur": 10.0
+  }
+ ]
+}
