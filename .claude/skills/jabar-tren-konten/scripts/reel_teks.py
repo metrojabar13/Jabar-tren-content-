@@ -201,7 +201,7 @@ def main():
     cf = Path(a.config).resolve()
     c, folder = json.loads(cf.read_text()), cf.parent
     asli = c.get("suara_asli")
-    if not asli or c.get("musik_latar"):
+    if not asli or c.get("musik_latar") or a.ganti_musik:
         c["musik"] = a.musik or (None if a.ganti_musik else c.get("musik")) or pilih_musik(c, cf)
         cf.write_text(json.dumps(c, ensure_ascii=False, indent=1) + "\n")
     musik = ROOT / c["musik"] if c.get("musik") else None

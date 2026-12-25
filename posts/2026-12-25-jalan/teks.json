@@ -1,0 +1,44 @@
+{
+ "judul": [
+  "Jalan Swasta vs Jalan Negeri,",
+  "Kelihatan Bedanya?"
+ ],
+ "judul_y": 442,
+ "judul_tetap": true,
+ "judul_min": [
+  760,
+  184
+ ],
+ "cover_dtk": 15.8,
+ "suara_asli": true,
+ "suasana": "satir",
+ "kredit": "Video: @infogedebage360",
+ "teks": [
+  "Ini jalan yang dikelola swasta. Mulus, hijau, lampunya nyala.",
+  "Marka jelas, genangan enggak kelihatan.",
+  "Kalau ini jalan negeri. Jalannya ada, cuma lagi di bawah air.",
+  "Pengendara motor sampai harus turun dan mendorong.",
+  "Mau bandingin apa lagi? PJU? Coba komen, Barudak!"
+ ],
+ "teks_mulai": [
+  0.6,
+  5.0,
+  8.8,
+  13.7,
+  17.5
+ ],
+ "teks_lama": [
+  4.2,
+  3.4,
+  4.6,
+  3.7,
+  3.6
+ ],
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "dur": 21.2
+  }
+ ],
+ "musik": "aset/musik/satir-2.mp3"
+}
