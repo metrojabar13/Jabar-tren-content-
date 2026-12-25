@@ -54,7 +54,7 @@ Saat ini **posting otomatis dijeda**: kerjakan hanya yang diminta pengguna.
 - **Single post foto + kotak judul** (gaya yang diminta pengguna 25 Des 2026): `scripts/foto_judul.py
   posts/<folder>/foto.json`, 1 foto penuh atau 2 foto bertumpuk, kotak judul di tengah dengan bayangan
   geser, logo di bawah kotak, kredit kiri atas. Judul 2-4 kata huruf besar, sub maks 2 baris.
-  Baku navy + bayangan kuning; `"warna": "kuning"` untuk varian. Contoh di `aset/contoh-foto-judul/`.
+  **Selalu navy + bayangan kuning** (dipilih pengguna); kuning hanya kalau diminta. Contoh di `aset/contoh-foto-judul/`.
 
 ## Folder & file
 
