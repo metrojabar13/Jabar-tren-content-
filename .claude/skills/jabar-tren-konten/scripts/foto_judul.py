@@ -8,7 +8,7 @@ Pakai: foto_judul.py posts/<folder>/foto.json   -> slide-01.jpg (1080x1350)
  "foto": [{"src": "a.jpg", "fokus": [0.5, 0.4], "zoom": 1.0}, {"src": "b.jpg"}],
  "kredit": "Foto: Istimewa",
  "warna": "navy",                          # navy (baku) | kuning
- "judul_y": 675,                           # titik tengah kotak; baku 675 (2 foto) / 1110 (1 foto)
+ "judul_y": 675,                           # titik tengah kotak; baku 675 (2 foto) / 1035 (1 foto)
  "keluar": "slide-01.jpg"
 }
 fokus = titik foto yang harus tetap terlihat (0-1 dari kiri, 0-1 dari atas).
@@ -73,7 +73,7 @@ def buat(c, root):
         print("PERINGATAN sub lebih dari 2 baris, ringkas")
     tj, ts = round(uj * .98), round(us * 1.24)
     t = 30 + tj + 10 + ts * len(sub) + 20
-    y0 = round(c.get("judul_y", 675 if len(fs) > 1 else 1110) - t / 2)
+    y0 = round(c.get("judul_y", 675 if len(fs) > 1 else 1035) - t / 2)
     d.rectangle((MX + 14, y0 + 14, W - MX + 14, y0 + t + 14), fill=bayang)
     d.rectangle((MX, y0, W - MX, y0 + t), fill=isi)
     d.text((MX + PAD, y0 + 30 + tj / 2), c["judul"], font=font(F_BLACK, uj), fill=cj, anchor="lm")
