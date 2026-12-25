@@ -1,0 +1,43 @@
+{
+ "judul": [
+  "Cari Jalur Alternatif Lembang?",
+  "Dago Giri Juga Padat!"
+ ],
+ "judul_y": 446,
+ "judul_tetap": true,
+ "judul_min": [
+  860,
+  170
+ ],
+ "cover_dtk": 8,
+ "suara_asli": true,
+ "kredit": "Video: Kiriman Warga",
+ "teks": [
+  "Ini pengkolan Sukaresmi, jalur alternatif Dago Giri.",
+  "Arah Lembang padat merayap, arah Kota Bandung agak tersendat.",
+  "Mobil putih arah Lembang, mobil boks arah Bandung.",
+  "Libur Natal, jalur alternatif pun ikut penuh.",
+  "Masih mau ke Lembang? Cek lalu lintas dulu, Barudak!"
+ ],
+ "teks_mulai": [
+  0.5,
+  11.8,
+  20.6,
+  33.0,
+  38.8
+ ],
+ "teks_lama": [
+  5.2,
+  7.8,
+  4.2,
+  5.2,
+  6.0
+ ],
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "ss": 0.6,
+   "dur": 45.2
+  }
+ ]
+}
