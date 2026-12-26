@@ -1,0 +1,76 @@
+{
+ "judul": [
+  "Lautan Manusia di TSM,",
+  "Demi Nonton Alkateri!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 2.2,
+ "suara_asli": true,
+ "musik_latar": true,
+ "suasana": "semangat",
+ "kredit": "Video: Istimewa",
+ "teks": [
+  "Jumat (25/12), antrean pengunjung memenuhi beberapa lantai TSM.",
+  "“Benar-benar lautan manusia!”",
+  "“Di sini aja sampai ditahan.”",
+  "Mereka antre ke FLEXCON 2026, yang malam itu menampilkan Alkateri.",
+  "Alkateri itu band indie pop Bandung. Namanya diambil dari Jalan Alkateri.",
+  "FLEXCON masih ada sampai Minggu (27/12). Masuk gratis, daftar di flexcon.asia.",
+  "Di dalam juga padat, penonton sampai duduk lesehan di lantai.",
+  "Barudak, semalam ikut antre? Berhasil masuk enggak?"
+ ],
+ "teks_mulai": [
+  0.3,
+  6.2,
+  9.9,
+  13.1,
+  18.1,
+  22.9,
+  29.1,
+  34.0
+ ],
+ "teks_lama": [
+  5.4,
+  3.2,
+  2.8,
+  4.6,
+  4.5,
+  5.8,
+  4.6,
+  3.8
+ ],
+ "klip": [
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 12.8
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 5.0
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 4.8
+  },
+  {
+   "src": "k-4.mp4",
+   "ss": 0,
+   "dur": 6.2
+  },
+  {
+   "src": "k-5.mp4",
+   "ss": 0,
+   "dur": 5.0
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 12.4,
+   "dur": 4.2
+  }
+ ],
+ "musik": "aset/musik/semangat-2.mp3"
+}
