@@ -1,0 +1,76 @@
+{
+ "judul": [
+  "Mau ke Ciwidey? Siap-siap,",
+  "Pohon Tumbang Tutup Jalan!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 1.6,
+ "suara_asli": true,
+ "musik_latar": true,
+ "suasana": "info",
+ "kredit": "Video: Istimewa",
+ "teks": [
+  "Pohon tumbang di Jalan Ciwidey, Kabupaten Bandung, Sabtu (26/12).",
+  "Bus, truk, sampai mobil pribadi tertahan. Antreannya mengular.",
+  "“Ada pohon tumbang, Guys.”",
+  "“Gimana ya ini teh?”",
+  "Hujan turun, jalan licin, banyak ranting di aspal.",
+  "“Tadi ya, motor tuh tiasa lewat, Bu?”",
+  "“Oh ya, motor tiasa.” Artinya, motor masih bisa lewat.",
+  "Barudak yang di Ciwidey, sudah bisa lewat belum?"
+ ],
+ "teks_mulai": [
+  0.2,
+  4.0,
+  9.2,
+  15.4,
+  17.5,
+  25.1,
+  28.2,
+  31.6
+ ],
+ "teks_lama": [
+  3.7,
+  4.7,
+  5.0,
+  1.9,
+  5.6,
+  3.0,
+  3.1,
+  3.8
+ ],
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 2.2
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 3.9,
+   "dur": 6.6
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 2.6,
+   "dur": 8.4
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 47.8,
+   "dur": 7.4
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 75.2,
+   "dur": 6.8
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 11.6,
+   "dur": 3.9
+  }
+ ],
+ "musik": "aset/musik/info-2.mp3"
+}
