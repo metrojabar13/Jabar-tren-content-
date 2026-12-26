@@ -1,0 +1,51 @@
+{
+ "judul": [
+  "Konsernya di Dalam GBK,",
+  "Pecahnya sampai ke Luar!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 1.0,
+ "suasana": "semangat",
+ "kredit": "Video: detikcom, JKT Guide",
+ "teks": [
+  "Hari pertama konser BTS di GBK, Jakarta, Sabtu (26/12).",
+  "ARMY yang di luar stadion nggak kalah heboh.",
+  "Ada yang ikut nyanyi, ada yang mengibarkan bendera.",
+  "Hari ini, Minggu (27/12), lanjut Day 2 mulai pukul 19.00 WIB.",
+  "Day 2 bakal seheboh apa? Tulis di komentar, Barudak!"
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0.9,
+   "dur": 2.2
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 2.7
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 4.5
+  },
+  {
+   "src": "k-4.mp4",
+   "ss": 0,
+   "dur": 3.9
+  },
+  {
+   "src": "k-5.mp4",
+   "ss": 0,
+   "dur": 3.9
+  },
+  {
+   "src": "k-6.mp4",
+   "ss": 0,
+   "dur": 4.3
+  }
+ ],
+ "musik": "aset/musik/semangat-1.mp3"
+}
