@@ -1,0 +1,60 @@
+{
+ "judul": [
+  "Tiket VIP BTS Rp4,5 Juta,",
+  "Sedekat Ini ke Panggung!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 1.0,
+ "suara_asli": true,
+ "musik_latar": true,
+ "suasana": "ceria",
+ "kredit": "Video: Threads",
+ "teks": [
+  "Begini kursi VIP konser BTS di Stadion Utama GBK, Jakarta.",
+  "“Ini kita di VIP A 53 dan 54.”",
+  "“Sedekat ini, Guys. Sedekat ini.”",
+  "Harga resmi VIP Rp4,5 juta, termurah Rp1,8 juta. Belum termasuk pajak.",
+  "Ada juga jasa titip barang konser. Helm, ransel, atau jaket Rp30 ribu.",
+  "Barudak, segini worth it atau mending nonton dari rumah?"
+ ],
+ "teks_mulai": [
+  0.2,
+  4.4,
+  7.4,
+  12.0,
+  16.9,
+  21.7
+ ],
+ "teks_lama": [
+  4.0,
+  2.9,
+  4.3,
+  4.7,
+  4.6,
+  3.4
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 11.8
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 4.9
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 4.8
+  },
+  {
+   "src": "k-4.mp4",
+   "ss": 0,
+   "dur": 3.6
+  }
+ ],
+ "musik": "aset/musik/ceria-2.mp3"
+}
