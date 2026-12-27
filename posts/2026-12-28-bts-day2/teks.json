@@ -1,0 +1,58 @@
+{
+ "judul": [
+  "PoV Bubaran BTS Day 2,",
+  "Simpan Tenaga buat Day 3"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 1.0,
+ "suasana": "semangat",
+ "suara_asli": true,
+ "kredit": "Video: Istimewa, @yoyoonie_, @edbertdarmawan",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 18.6
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 6.0
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 5.0
+  },
+  {
+   "src": "k-4.mp4",
+   "ss": 0,
+   "dur": 5.7
+  }
+ ],
+ "teks": [
+  "Suasana bubaran konser BTS Day 2 di GBK, Jakarta, Minggu malam (27/12).",
+  "Motor, mobil, sampai ojol numpuk di jalan.",
+  "Masih ada Day 3, Selasa (29/12) pukul 19.00 WIB.",
+  "Kalau yang ini bubaran Day 1, Sabtu malam (26/12).",
+  "Day 1 dan Day 2 sama-sama padat.",
+  "Simpan tenaga buat Day 3 ya, ARMY!"
+ ],
+ "teks_mulai": [
+  0.3,
+  6.4,
+  12.4,
+  18.7,
+  24.7,
+  30.0
+ ],
+ "teks_lama": [
+  5.6,
+  5.4,
+  5.8,
+  5.8,
+  5.0,
+  5.0
+ ]
+}
