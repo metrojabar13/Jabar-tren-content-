@@ -1,0 +1,21 @@
+{
+ "judul": "TROTOAR KOK BEDA?",
+ "sub": "Atas di Dago, bawah di Buahbatu. Padahal sama-sama Kota Bandung",
+ "foto": [
+  {
+   "src": "foto-1.jpg",
+   "fokus": [
+    0.5,
+    0.74
+   ]
+  },
+  {
+   "src": "foto-2.jpg",
+   "fokus": [
+    0.5,
+    0.42
+   ]
+  }
+ ],
+ "kredit": "Foto: Istimewa"
+}
