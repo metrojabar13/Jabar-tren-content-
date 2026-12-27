@@ -1,0 +1,46 @@
+{
+ "judul": [
+  "Awas Terlindas!",
+  "Baut Cone Dishub Nongol",
+  "di Jalan Pajajaran"
+ ],
+ "judul_y": 525,
+ "judul_tetap": true,
+ "cover_dtk": 10.2,
+ "suasana": "info",
+ "suara_asli": true,
+ "kredit": "Video: Threads @walter.id",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 39.9
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 2.1
+  }
+ ],
+ "teks": [
+  "Baut penahan traffic cone ditanam langsung ke aspal.",
+  "Sebagian cone lepas, bautnya jadi menonjol di jalan.",
+  "Kata perekam, cone ini lepas karena talinya ketarik motor.",
+  "Dikhawatirkan terlindas motor atau mobil.",
+  "Yang lewat Jalan Pajajaran, hati-hati di tepi jalan."
+ ],
+ "teks_mulai": [
+  4.8,
+  10.6,
+  16.5,
+  23.5,
+  34.5
+ ],
+ "teks_lama": [
+  5.0,
+  5.0,
+  5.5,
+  5.0,
+  5.0
+ ]
+}
