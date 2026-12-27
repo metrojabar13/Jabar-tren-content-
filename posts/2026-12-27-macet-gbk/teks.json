@@ -1,0 +1,37 @@
+{
+ "judul": [
+  "Konser BTS Bubar,",
+  "GBK Jadi Lautan Kendaraan!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 1.0,
+ "suasana": "tegang",
+ "suara_asli": true,
+ "kredit": "Video: Warganet",
+ "teks": [
+  "“Sehat-sehat, jangan kena macet dah,” kata perekam video ini.",
+  "Begini jalanan sekitar GBK, Jakarta, setelah konser hari pertama.",
+  "Kendaraan hanya bisa melaju sekitar 5-10 km per jam.",
+  "Konser masih ada malam ini dan Selasa (29/12)."
+ ],
+ "teks_mulai": [
+  2.6,
+  8.0,
+  12.8,
+  17.2
+ ],
+ "teks_lama": [
+  5.1,
+  4.5,
+  4.1,
+  4.4
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 21.9
+  }
+ ]
+}
