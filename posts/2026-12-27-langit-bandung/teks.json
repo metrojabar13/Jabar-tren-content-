@@ -1,20 +1,14 @@
 {
  "judul": [
-  "Langit Bandung Lagi Cantik,",
-  "Sayangnya Besok Senin!"
+  "Langit Bandung Minggu Sore,",
+  "Jangan Lupa Besok Senin"
  ],
  "judul_y": 470,
  "judul_tetap": true,
  "cover_dtk": 4.5,
  "suasana": "tenang",
  "kredit": "Video/foto: Istimewa",
- "teks": [
-  "Jingga dan merah muda di atas Jembatan Pasupati.",
-  "Pelan-pelan aja lihatnya, mumpung masih Minggu.",
-  "Pesawat aja lewat dulu buat ikut menikmati.",
-  "Tapi ingat, besok Senin. Alarm sudah dipasang?",
-  "Kirim ke teman yang belum siap ketemu Senin."
- ],
+ "teks": [],
  "klip": [
   {
    "src": "k-1.mp4",
@@ -42,5 +36,7 @@
    "dur": 4.9
   }
  ],
- "musik": "aset/musik/tenang-2.mp3"
+ "musik": "aset/musik/tenang-2.mp3",
+ "teks_mulai": [],
+ "suara_asli": true
 }
