@@ -1,0 +1,35 @@
+{
+ "judul": [
+  "Tol Arah Jakarta",
+  "Sudah Mulai Padat"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 1.0,
+ "suasana": "info",
+ "kredit": "Video/foto: Istimewa",
+ "teks": [
+  "Kondisi tol arah Jakarta, Minggu sore (27/12).",
+  "Hari ini diprediksi jadi puncak arus balik libur Natal.",
+  "Contraflow Tol Japek KM 70 sampai KM 47 dijadwalkan sampai pukul 24.00 WIB.",
+  "Yang mau balik ke Jakarta, hati-hati di jalan."
+ ],
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 6.7
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 5.9
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 5.9
+  }
+ ],
+ "musik": "aset/musik/info-2.mp3"
+}
