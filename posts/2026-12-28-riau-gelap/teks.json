@@ -25,5 +25,15 @@
   "Lampu jalan di beberapa titik tampak tidak menyala.",
   "Ada yang lewat sana juga? Kabari di komentar."
  ],
- "musik": "aset/musik/tegang-1.mp3"
+ "suara_asli": true,
+ "teks_mulai": [
+  0.4,
+  5.2,
+  11.0
+ ],
+ "teks_lama": [
+  4.5,
+  5.4,
+  5.5
+ ]
 }
