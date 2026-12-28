@@ -1,0 +1,50 @@
+{
+ "judul": [
+  "BNNP Jabar Sita Sabu",
+  "Senilai Rp5,31 Miliar,",
+  "23 Tersangka Diamankan"
+ ],
+ "judul_y": 800,
+ "judul_tetap": true,
+ "cover_dtk": 10.6,
+ "suasana": "tegang",
+ "kredit": "Video: Jabar Tren",
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 6.2
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 4.5,
+   "dur": 7.5
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 19.6,
+   "dur": 5.6
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 1,
+   "dur": 14.5
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 12,
+   "dur": 6.2
+  }
+ ],
+ "teks": [
+  "Sepanjang 2026, BNNP Jabar dan jajaran mengungkap 11 kasus narkotika.",
+  "Sabu yang disita 5.180,53 gram, ditaksir senilai Rp5,31 miliar.",
+  "Ada juga ganja 1.864 gram dan 50 cartridge etomidate.",
+  "Salah satu kasus menonjol: jaringan internasional yang melibatkan warga negara Iran.",
+  "Dua orang jadi tersangka. WN Iran berinisial STR masih buron.",
+  "Dari 25.314 orang yang dites urine, 51 orang positif dan dirujuk ke rehabilitasi.",
+  "BNNP memperkirakan sekitar 37.000 jiwa terselamatkan.",
+  "Tahu ada peredaran narkoba? Lapor ke BNN di nomor 184."
+ ],
+ "musik": "aset/musik/tegang-2.mp3"
+}
