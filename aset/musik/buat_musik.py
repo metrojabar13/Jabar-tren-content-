@@ -13,6 +13,7 @@ LAGU = {
     "tegang-1": ("tegang", 100, 45, [(0, 1), (0, 1), (-4, 0), (-2, 0)], 1),
     "tegang-2": ("tegang", 112, 50, [(0, 1), (3, 0), (-4, 0), (-5, 1)], 2),
     "tegang-3": ("kriminal", 96, 38, [(0, 1), (0, 1), (1, 0), (-1, 1)], 15),  # ala liputan investigasi
+    "tegang-4": ("dramatis", 116, 36, [(0, 1), (-4, 0), (1, 0), (-1, 1)], 16),  # ala trailer film
     "info-1": ("info", 108, 48, [(0, 0), (-3, 1), (5, 0), (7, 0)], 3),
     "info-2": ("info", 118, 45, [(0, 1), (-4, 0), (3, 0), (-2, 0)], 4),
     "ceria-1": ("ceria", 116, 48, [(0, 0), (5, 0), (7, 0), (0, 0)], 5),
@@ -64,6 +65,16 @@ def nada(m, d, jenis):
     elif jenis == "dengung":  # nada rendah yang bergerak pelan
         x = sum(np.sin(2 * np.pi * f * k * dt * t) / k ** 1.1 * (.6 + .4 * np.sin(2 * np.pi * .4 * t + k)) for k in range(1, 9) for dt in (.995, 1.005))
         return x * np.minimum(1, t / .3) * np.clip((d - t) / .4, 0, 1) * .16
+    elif jenis == "terompet":  # "braam": tiup rendah besar, membuka lalu mereda
+        x = np.zeros(len(t))
+        for dt in (.993, 1, 1.007):
+            for k in range(1, 22):
+                x += np.sin(2 * np.pi * f * k * dt * t + k * dt) / k ** .75 * np.exp(-k * (.05 + .16 * np.clip(t - .15, 0, None) / d * 2))
+        x = np.tanh(x * .55)
+        return x * np.minimum(1, t / .05) * np.clip((d - t) / d, 0, 1) ** 1.3 * .5
+    elif jenis == "tremolo":  # senar tinggi bergetar
+        x = sum(np.sin(2 * np.pi * f * k * dt * t + k) / k ** 1.2 for k in range(1, 7) for dt in (.997, 1.003))
+        return x * (.55 + .45 * np.sin(2 * np.pi * 13 * t)) * np.minimum(1, t / (d * .8)) * np.clip((d - t) / .1, 0, 1) * .12
     elif jenis == "trombon":  # "wah-wah" melorot
         g = f * 2 ** (-(t / d) ** 2 * 1.2 / 12) * (1 + .006 * np.sin(2 * np.pi * 5.5 * t))
         p = 2 * np.pi * np.cumsum(g) / R
@@ -84,6 +95,10 @@ def drum(jenis, rng):
         t = np.arange(int(1.8 * R)) / R
         n = np.convolve(rng.standard_normal(len(t)), np.ones(60) / 60, "same")
         return np.sin(2 * np.pi * (42 * t + 6 * (1 - np.exp(-t * 18)))) * np.exp(-t * 3) + n * 3 * np.exp(-t * 7)
+    if jenis == "taiko":
+        t = np.arange(int(.7 * R)) / R
+        n = np.convolve(rng.standard_normal(len(t)), np.ones(14) / 14, "same")
+        return np.sin(2 * np.pi * (72 * t + 4 * (1 - np.exp(-t * 30)))) * np.exp(-t * 7) + n * 1.6 * np.exp(-t * 35)
     if jenis == "naik":  # desis yang makin keras menuju hentakan
         t = np.arange(int(2.4 * R)) / R
         return np.diff(rng.standard_normal(len(t)), prepend=0) * (t / 2.4) ** 3 * np.clip((2.4 - t) / .03, 0, 1) * .3
@@ -109,7 +124,7 @@ def buat(nama):
         kiri[idx] += x * g * (1 - pan) ** .5
         kanan[idx] += x * g * (1 + pan) ** .5
 
-    K = {k: drum(k, rng) for k in ("kick", "hat", "tik", "tepuk") + (("dentum", "naik") if sua == "kriminal" else ())}
+    K = {k: drum(k, rng) for k in ("kick", "hat", "tik", "tepuk") + (("dentum", "naik", "taiko") if sua in ("kriminal", "dramatis") else ())}
     for i in range(nbar):
         t0 = i * bar
         off, mn = prog[i % 4]
@@ -148,6 +163,27 @@ def buat(nama):
                     taruh(nada(dasar + 24 + c, 2.2, "piano"), t0, .38, .2)
             if i % 4 == 3:
                 taruh(K["naik"], t0 + bar - 2.4, .8)
+        elif sua == "dramatis":
+            kuat = min(1, .7 + i * .05)
+            # braam di tiap bar genap, dengan kuint dan nada sumbang
+            if i % 2 == 0:
+                for c, g in ((0, 1), (12, .8), (19, .45), (13, .25 if i % 4 == 2 else 0)):
+                    taruh(nada(ak + c, bar * 1.7, "terompet"), t0, .62 * g, (c - 9) / 40)
+                taruh(K["dentum"], t0, 1.1)
+            for c in ch:
+                taruh(nada(ak + 24 + c, bar + .3, "pad"), t0, .35, (c - 3) / 8)
+            # senar 16-an, naik setengah nada di ujung
+            for s in range(16):
+                c = (0, 12, 0, 7, 0, 12, 0, ch[1], 0, 12, 0, 7, 12, ch[1] + 12, 13, 12)[s]
+                taruh(nada(ak + 24 + c, .24, "gesek"), t0 + s * b / 4, kuat * (.6 if s % 4 == 0 else .36), -.3 + .6 * (s % 2))
+            # taiko berpacu, isian rapat tiap akhir 4 bar
+            pola = (0, .75, 1.5, 2, 2.75, 3.5) if i % 4 != 3 else (0, .5, 1, 1.5, 2, 2.25, 2.5, 2.75, 3, 3.25, 3.5, 3.75)
+            for j, s in enumerate(pola):
+                taruh(K["taiko"], t0 + s * b, (.85 if s in (0, 2) else .5) * (1 if i % 4 != 3 else .55 + .04 * j), .25 * (-1) ** j)
+            if i % 4 == 3:
+                taruh(K["naik"], t0 + max(0, bar - 2.4), 1.0)
+                for c in (24, 25):
+                    taruh(nada(dasar + 24 + c, bar, "tremolo"), t0, .7, .2)
         elif sua == "info":
             for c in ch:
                 taruh(nada(ak + 12 + c, bar + .4, "pad"), t0, .3, (c - 3) / 8)

@@ -102,7 +102,8 @@ komentar di kalimat terakhir. Judul/watermark lama di video dibuang dengan `crop
 **Musik harus bervariasi** (permintaan pengguna): isi `suasana` di `teks.json` sesuai isi berita:
 `tegang` (bencana, penertiban, kriminal), `info` (kebijakan, layanan, ekonomi), `ceria` (guyonan,
 wisata, kuliner), `tenang` (duka), `haru` (kisah menyentuh, kebaikan warga), `semangat` (Persib, olahraga, prestasi), `satir` (sindiran jenaka). Skrip menggilir lagunya otomatis; `--ganti-musik`
-mengganti lagu tanpa render ulang. Tambah lagu lewat `aset/musik/buat_musik.py`, jangan unduh.
+mengganti lagu tanpa render ulang. Untuk suasana tegang, pakai `tegang-3` (investigasi) atau `tegang-4` (dramatis): pengguna menilai `tegang-2` kurang tegang.
+Tambah lagu lewat `aset/musik/buat_musik.py`, jangan unduh.
 Berita duka: tanpa joks, selalu `tenang`. Kalau suara di video itu isinya (orang bicara), pakai
 `"suara_asli": true`: suara asli utuh, tanpa musik. Contoh jadi: `posts/2026-12-23-denda/`.
 
