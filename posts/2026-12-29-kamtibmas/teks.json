@@ -1,12 +1,13 @@
 {
  "judul": [
-  "Gangguan Keamanan di Bandung",
-  "Turun 23,4 Persen, Terasa?"
+  "Sepanjang 2026,",
+  "Gangguan Keamanan",
+  "Turun 23 Persen"
  ],
- "judul_y": 470,
+ "judul_y": 525,
  "judul_tetap": true,
  "cover_dtk": 2.2,
- "suasana": "info",
+ "suasana": "tegang",
  "kredit": "Video: Istimewa",
  "klip": [
   {
@@ -41,7 +42,7 @@
   "Tahun 2025 ada 4.282 kejadian. Artinya, turun 1.001 kejadian.",
   "Data ini dirilis Selasa (29/12/2026), bersamaan dengan pemusnahan barang bukti kejahatan.",
   "Yang dimusnahkan antara lain ribuan botol miras dan ratusan knalpot brong.",
-  "Menurut Barudak, Bandung sekarang terasa lebih aman nggak?"
+  "Menurut Barudak, sekarang Bandung terasa lebih aman nggak?"
  ],
- "musik": "aset/musik/info-1.mp3"
+ "musik": "aset/musik/tegang-4.mp3"
 }
