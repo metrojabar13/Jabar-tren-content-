@@ -14,6 +14,7 @@ LAGU = {
     "tegang-2": ("tegang", 112, 50, [(0, 1), (3, 0), (-4, 0), (-5, 1)], 2),
     "tegang-3": ("kriminal", 96, 38, [(0, 1), (0, 1), (1, 0), (-1, 1)], 15),  # ala liputan investigasi
     "tegang-4": ("dramatis", 116, 36, [(0, 1), (-4, 0), (1, 0), (-1, 1)], 16),  # ala trailer film
+    "alam-1": ("alam", 88, 50, [(0, 0), (2, 0), (-3, 1), (-5, 0)], 17),  # takjub, ala dokumenter alam
     "info-1": ("info", 108, 48, [(0, 0), (-3, 1), (5, 0), (7, 0)], 3),
     "info-2": ("info", 118, 45, [(0, 1), (-4, 0), (3, 0), (-2, 0)], 4),
     "ceria-1": ("ceria", 116, 48, [(0, 0), (5, 0), (7, 0), (0, 0)], 5),
@@ -40,6 +41,9 @@ SEMANGAT = {11: [[(0, 12), (.75, 16), (1.5, 19), (2.5, 16), (3, 19)], [(0, 19), 
 # melodi haru: (ketukan, jarak dari dasar, lama), nadanya ada di akor tiap bar
 HARU = {9: [[(0, 16, 2), (2, 19, 2)], [(0, 14, 3), (3, 11, 1)], [(0, 12, 2), (2, 16, 2)], [(0, 17, 2), (2, 12, 2)]],
         10: [[(0, 12, 1.5), (1.5, 16, 2.5)], [(0, 17, 2), (2, 21, 2)], [(0, 19, 3), (3, 16, 1)], [(0, 14, 4)]]}
+
+# melodi alam: tiup lembut bernada panjang; (ketukan, jarak dari dasar, lama), nadanya ada di akor tiap bar
+ALAM = [[(0, 7, 3), (3, 12, 1)], [(0, 14, 2.5), (2.5, 18, 1.5)], [(0, 16, 3), (3, 12, 1)], [(0, 14, 2), (2, 11, 2)]]
 
 
 def hz(m):
@@ -124,7 +128,7 @@ def buat(nama):
         kiri[idx] += x * g * (1 - pan) ** .5
         kanan[idx] += x * g * (1 + pan) ** .5
 
-    K = {k: drum(k, rng) for k in ("kick", "hat", "tik", "tepuk") + (("dentum", "naik", "taiko") if sua in ("kriminal", "dramatis") else ())}
+    K = {k: drum(k, rng) for k in ("kick", "hat", "tik", "tepuk") + (("dentum", "naik", "taiko") if sua in ("kriminal", "dramatis", "alam") else ())}
     for i in range(nbar):
         t0 = i * bar
         off, mn = prog[i % 4]
@@ -184,6 +188,27 @@ def buat(nama):
                 taruh(K["naik"], t0 + max(0, bar - 2.4), 1.0)
                 for c in (24, 25):
                     taruh(nada(dasar + 24 + c, bar, "tremolo"), t0, .7, .2)
+        elif sua == "alam":
+            g = min(1, .5 + i * .12)  # mekar pelan-pelan, penuh di bar ke-5
+            for c in ch + [12]:
+                taruh(nada(ak + 12 + c, bar + .9, "pad"), t0, .6 * g, (c - 5) / 10)
+            taruh(nada(ak - 12, bar + .5, "dengung"), t0, .55 * g)
+            # harpa mengalir naik-turun dua oktaf
+            naik = [0, ch[1], 7, 12, 12 + ch[1], 19, 24, 24 + ch[1]]
+            for s, c in enumerate(naik + naik[-2:0:-1] + [ch[1], 7]):
+                taruh(nada(ak + 12 + c, 1.3, "piano"), t0 + s * b / 4, .2 + .1 * (s % 4 == 0), -.45 + .9 * (s % 8) / 7)
+            for s, c in ((.5, 24), (1.75, 31), (3, 24 + ch[1])):  # kilau embun
+                taruh(nada(ak + 12 + c, .8, "marimba"), t0 + s * b, .16, .5)
+            if i >= 2:
+                for s, c, l in ALAM[i % 4]:
+                    for ok, v in ((12, .85), (0, .5)):
+                        taruh(nada(dasar + ok + c, l * b + .7, "pad"), t0 + s * b, v * g, .1)
+            if i % 4 == 0:
+                taruh(K["dentum"], t0, .6 * g)
+            for s, v in ((0, .5), (1.5, .28), (2, .4), (3.5, .28)) if i >= 2 else ():
+                taruh(K["taiko"], t0 + s * b, v * g, .2 * (-1) ** int(s))
+            if i % 4 == 3:
+                taruh(K["naik"], t0 + bar - 2.4, .4)
         elif sua == "info":
             for c in ch:
                 taruh(nada(ak + 12 + c, bar + .4, "pad"), t0, .3, (c - 3) / 8)
