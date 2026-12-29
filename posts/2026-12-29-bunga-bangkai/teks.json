@@ -1,0 +1,49 @@
+{
+ "judul": [
+  "Tingginya 2,5 Meter!",
+  "Bunga Bangkai di Tahura",
+  "Sebentar Lagi Mekar"
+ ],
+ "judul_y": 525,
+ "cover_dtk": 2,
+ "suasana": "ceria",
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "ss": 3.9,
+   "dur": 9.6
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 9.4,
+   "dur": 2.7,
+   "pelan": 1.75
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 6.4,
+   "pelan": 1.1
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 1.6,
+   "pelan": 1.3
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 3.9
+  }
+ ],
+ "teks": [
+  "Bunga bangkai raksasa di Tahura Djuanda, Bandung, kini tingginya sekitar 250–255 cm.",
+  "Padahal Kamis (24/12/2026), tingginya masih 219 cm.",
+  "Bunga ini diprediksi mekar menjelang pergantian tahun atau awal Januari 2027.",
+  "Kalau sudah mekar, paling lama hanya sekitar tiga hari.",
+  "Barudak mau lihat langsung atau takut sama baunya?"
+ ],
+ "musik": "aset/musik/ceria-1.mp3"
+}
