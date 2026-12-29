@@ -1,0 +1,60 @@
+{
+ "judul": [
+  "Stiker Dishub Nggak Mempan?",
+  "Mobil Berjejer di Diponegoro"
+ ],
+ "judul_y": 470,
+ "cover_dtk": 2.9,
+ "suasana": "tegang",
+ "kredit": "Video: Jabar Tren",
+ "klip": [
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 1.4,
+   "pelan": 3
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 4.4
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 0.65,
+   "pelan": 3.5
+  },
+  {
+   "src": "k-4.mp4",
+   "ss": 0,
+   "dur": 0.55,
+   "pelan": 3.5
+  },
+  {
+   "src": "k-5.mp4",
+   "ss": 0,
+   "dur": 5.7
+  },
+  {
+   "src": "k-6.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "pelan": 1.6
+  },
+  {
+   "src": "k-7.mp4",
+   "ss": 0,
+   "dur": 6.6
+  }
+ ],
+ "teks": [
+  "Begini kondisi bahu Jalan Diponegoro, Kota Bandung, Selasa (29/12/2026).",
+  "Beberapa mobil sudah dipasangi stiker \"Parkir Liar\" oleh Dishub.",
+  "Tapi masih banyak mobil lain yang tetap parkir, belum dipasangi stiker.",
+  "Padahal ada rambu dilarang parkir di jalan ini.",
+  "Saat direkam, petugas Dishub tidak tampak di sekitar lokasi.",
+  "Menurut Barudak, cukup pakai stiker atau langsung derek?"
+ ],
+ "musik": "aset/musik/tegang-2.mp3"
+}
