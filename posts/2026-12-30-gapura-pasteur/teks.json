@@ -1,0 +1,55 @@
+{
+ "judul": [
+  "Targetnya Akhir Desember,",
+  "Gapura Pasteur Masih Begini"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 2,
+ "suasana": "info",
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 5
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 5.5
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 5.5
+  },
+  {
+   "src": "k-4.mp4",
+   "ss": 0,
+   "dur": 6.5
+  }
+ ],
+ "teks": [
+  "Begini kondisi terbaru gapura mirip candi di Simpang Pasteur, Bandung.",
+  "Namanya Gapura Mendak Waluya. Ada dua yang sedang dibangun Pemprov Jabar.",
+  "Targetnya rampung akhir Desember 2026, tapi masih berupa rangka dan terpal.",
+  "Pemprov menyebut gapura ini jadi penanda pintu masuk ibu kota provinsi.",
+  "Setuju nggak, Barudak, ada gapura candi di Pasteur?"
+ ],
+ "suara_asli": true,
+ "teks_mulai": [
+  0.4,
+  5.1,
+  9.6,
+  14.1,
+  18.4
+ ],
+ "teks_lama": [
+  4.5,
+  4.3,
+  4.3,
+  4.1,
+  4.0
+ ]
+}
