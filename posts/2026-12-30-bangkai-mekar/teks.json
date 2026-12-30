@@ -1,0 +1,39 @@
+{
+ "judul": [
+  "Bunga Bangkai Tahura Mekar!",
+  "Buruan Sebelum Layu"
+ ],
+ "judul_y": 445,
+ "cover_dtk": 2,
+ "suasana": "alam",
+ "kredit": "Video: @tahuradjuanda.official",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 30.6,
+   "dur": 7.6
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 8.5
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 13,
+   "dur": 3.5
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 24,
+   "dur": 4
+  }
+ ],
+ "teks": [
+  "Bunga bangkai raksasa di Tahura Ir. H. Djuanda, Bandung, akhirnya mekar.",
+  "Mekarnya Selasa (29/12/2026) malam. Ini penampakannya Rabu (30/12) pagi.",
+  "Jangan lama-lama. Pada 2024, bunga di Tahura hanya mekar sempurna 2–3 hari.",
+  "Barudak mau ke sana bareng siapa? Tag orangnya!"
+ ],
+ "musik": "aset/musik/alam-2.mp3"
+}
