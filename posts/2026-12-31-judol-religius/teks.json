@@ -1,0 +1,38 @@
+{
+ "judul": [
+  "KDM: Jangan Klaim",
+  "Jabar Provinsi Religius,",
+  "Pemain Judolnya Terbanyak!"
+ ],
+ "judul_y": 508,
+ "judul_tetap": true,
+ "cover_dtk": 20,
+ "suasana": "tegang",
+ "kredit": "Video: Istimewa",
+ "suara_asli": true,
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 35.6
+  }
+ ],
+ "teks": [
+  "“… provinsi religius, karena faktanya rakyat Jawa Barat itu",
+  "adalah pelanggan pinjol dan pelanggan judol.”",
+  "“Kenapa rankingnya tertinggi? Penduduknya paling banyak.”",
+  "“Yang kedua, kenapa nilai-nilai religiusitas, agama, itu tidak menjadi kesadaran?”"
+ ],
+ "teks_mulai": [
+  0,
+  5.25,
+  9.4,
+  16.8
+ ],
+ "teks_lama": [
+  5.2,
+  4.0,
+  7.1,
+  7.2
+ ]
+}
