@@ -1,0 +1,58 @@
+{
+ "judul": [
+  "Tahun Baruan di Gedung Sate?",
+  "Nggak Ada Acara Khusus!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 12.5,
+ "suasana": "info",
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 49.45
+  }
+ ],
+ "teks": [
+  "Wartawan: Malam pergantian tahun ada acara di sekitar Gedung Sate atau Gasibu?",
+  "“Untuk di area Gedung Sate, Gasibu, sementara",
+  "belum ada rencana untuk adanya kembang api yang lain.”",
+  "“Tapi yang pasti, Pemprov Jabar ingin",
+  "berbagi kebahagiaan dengan seluruh warga Jawa Barat.”",
+  "“Memang kita saat ini sedang cuaca, sedang hujan,",
+  "dan mengharapkan juga bisa berbagi bersama keluarga masing-masing,",
+  "tidak terlalu euforia,",
+  "tapi tetap kita bisa mensyukuri apa yang sudah dicapai.”",
+  "Gedung Sate dan Gasibu belum dipastikan dibuka untuk umum.",
+  "Barudak malam tahun baruan mau ke mana?"
+ ],
+ "suara_asli": true,
+ "teks_mulai": [
+  0.1,
+  7.8,
+  10.3,
+  14.9,
+  20.4,
+  24.9,
+  30,
+  33.4,
+  36.2,
+  40.8,
+  45.2
+ ],
+ "teks_lama": [
+  7.5,
+  2.4,
+  4.5,
+  5.4,
+  4.3,
+  5,
+  3.3,
+  2.7,
+  4.2,
+  4.3,
+  4.1
+ ]
+}

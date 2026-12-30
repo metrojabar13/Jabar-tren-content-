@@ -260,7 +260,9 @@ def main():
             fc.append(f"[{j + 1}:a]{af(T)}[a]")
         vb = int(min(2800, 18.5 * 8000 / T - 150))  # video panjang: jaga berkas di bawah 20 MB
         ff(*ins, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]", "-t", f"{T:.2f}", "-r", FPS,
-           "-c:v", "libx264", "-profile:v", "high", "-level", "4.1", "-preset", "veryfast", "-b:v", f"{vb}k",
+           "-c:v", "libx264", "-profile:v", "high", "-level", "4.1",
+           # label warna wajib terisi: reel tanpa label pernah ditolak Instagram
+           "-bsf:v", "h264_metadata=colour_primaries=1:transfer_characteristics=1:matrix_coefficients=1:video_full_range_flag=0", "-preset", "veryfast", "-b:v", f"{vb}k",
            "-maxrate", f"{int(vb * 1.28)}k", "-bufsize", f"{int(vb * 2.5)}k", "-g", 60, "-c:a", "aac", "-b:a", "128k", "-ac", 2,
            "-movflags", "+faststart", folder / "reel.mp4")
     ff("-ss", c.get("cover_dtk", 1.5), "-i", folder / "reel.mp4", "-frames:v", 1, "-q:v", 2, folder / "cover.jpg")
