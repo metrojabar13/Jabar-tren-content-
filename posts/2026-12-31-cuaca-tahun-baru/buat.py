@@ -11,7 +11,16 @@ h=lambda j:[v["nama"] for v in V if "Hujan" in v["jam"][j]["cuaca"]]
 A=[h(j) for j in J];c=[len(a) for a in A]
 def ikon(d,x,y,w,s=1.0):
     if "Cerah" in w:  # bulan sabit
-        d.ellipse((x+2*s,y-28*s,x+28*s,y-2*s),fill=Y);d.ellipse((x+11*s,y-33*s,x+35*s,y-9*s),fill=N)
+        from math import cos,sin,atan2,pi
+        (ax,ay,r),(bx,by,q)=(17,-15,14),(9,-20,12)
+        o=[(ax+r*cos(t*pi/180),ay+r*sin(t*pi/180)) for t in range(-150,210,3)]
+        o=[z for z in o if (z[0]-bx)**2+(z[1]-by)**2>=q*q]
+        u=[(bx+q*cos(t*pi/180),by+q*sin(t*pi/180)) for t in range(-150,210,3)]
+        u=[z for z in u if (z[0]-ax)**2+(z[1]-ay)**2<=r*r]
+        c0=(ax-bx,ay-by);k0=atan2(c0[1],c0[0])
+        w0=lambda z,cx,cy:(atan2(z[1]-cy,z[0]-cx)-k0+pi)%(2*pi)
+        o.sort(key=lambda z:w0(z,ax,ay));u.sort(key=lambda z:-w0(z,bx,by))
+        d.polygon([(x+z[0]*s,y+z[1]*s) for z in o+u],fill=Y)
     k=W if "Hujan" not in w else (165,185,210)
     d.ellipse((x-22*s,y-12*s,x+2*s,y+10*s),fill=k);d.ellipse((x-12*s,y-22*s,x+14*s,y+8*s),fill=k);d.ellipse((x+2*s,y-12*s,x+24*s,y+10*s),fill=k);d.rounded_rectangle((x-20*s,y-2*s,x+22*s,y+10*s),6*s,fill=k)
     if "Hujan" in w:
