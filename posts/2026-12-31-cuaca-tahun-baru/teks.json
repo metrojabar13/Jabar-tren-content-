@@ -1,0 +1,40 @@
+{
+ "judul": [
+  "Malam Tahun Baru di Jabar,",
+  "Hujan atau Cerah?"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 2.5,
+ "suasana": "ceria",
+ "kredit": "Video: Istimewa | Data: BMKG",
+ "suara_asli": true,
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 34
+  }
+ ],
+ "teks": [
+  "Sore masih hujan, tapi menjelang tengah malam diprakirakan reda.",
+  "Sore hari, sebagian besar daerah diprakirakan hujan.",
+  "Yang masih hujan: Kuningan, Kabupaten Cirebon, Majalengka, Sumedang, Indramayu, dan Kota Cirebon.",
+  "Menjelang tengah malam, seluruh daerah berawan atau cerah berawan.",
+  "Prakiraan bisa berubah. Tetap bawa payung atau jas hujan, ya. Barudak tahun baruan di mana?"
+ ],
+ "teks_mulai": [
+  0.6,
+  5.1,
+  9.6,
+  14.6,
+  29.6
+ ],
+ "teks_lama": [
+  4.3,
+  4.2,
+  4.7,
+  4.7,
+  4.4
+ ]
+}
