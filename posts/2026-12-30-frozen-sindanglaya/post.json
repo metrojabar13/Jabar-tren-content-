@@ -1,8 +1,11 @@
 {
   "type": "reel",
-  "status": "draft",
+  "status": "posted",
   "files": [
     "reel.mp4"
   ],
-  "caption": "Jalan AH Nasution, Sindanglaya, Kota Bandung, macet, Rabu (30/12/2026). Ternyata ada antrean di toko frozen food, mungkin pada mau nyetok buat tahun baruan 😄\n\nBarudak tim bakar-bakar atau tim goreng nugget? 👇\n\nVideo: Istimewa\n\n#jabartren #lebihtahujabar #Sindanglaya #MacetBandung #TahunBaru2027"
+  "caption": "Jalan AH Nasution, Sindanglaya, Kota Bandung, macet, Rabu (30/12/2026). Ternyata ada antrean di toko frozen food, mungkin pada mau nyetok buat tahun baruan 😄\n\nBarudak tim bakar-bakar atau tim goreng nugget? 👇\n\nVideo: Istimewa\n\n#jabartren #lebihtahujabar #Sindanglaya #MacetBandung #TahunBaru2027",
+  "media_id": "18130514800930223",
+  "posted_at": "2026-12-30",
+  "note": "Percobaan pertama ditolak Instagram (container ERROR); berhasil setelah label warna bt709 dilengkapi"
 }
