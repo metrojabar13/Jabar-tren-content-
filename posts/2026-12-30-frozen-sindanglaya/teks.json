@@ -1,0 +1,52 @@
+{
+ "judul": [
+  "Dikira Ada Apa, Ternyata",
+  "Antre Frozen Food!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 20.9,
+ "suasana": "info",
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 5
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0.6,
+   "dur": 4.4
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 7.6
+  },
+  {
+   "src": "k-4.mp4",
+   "ss": 0,
+   "dur": 7.6
+  }
+ ],
+ "teks": [
+  "Jalan AH Nasution, Sindanglaya, Kota Bandung, macet, Rabu (30/12/2026).",
+  "Angkot, mobil, dan motor jalan merayap.",
+  "Ternyata ada antrean di toko frozen food. Motor pun berjejer di pinggir jalan.",
+  "Yang antre banyak yang pakai jaket ojol. Mungkin pada nyetok buat tahun baruan?"
+ ],
+ "suara_asli": true,
+ "teks_mulai": [
+  0.4,
+  5.2,
+  9.7,
+  17.2
+ ],
+ "teks_lama": [
+  4.6,
+  4.2,
+  6.6,
+  7.0
+ ]
+}
