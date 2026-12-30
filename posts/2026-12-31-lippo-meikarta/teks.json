@@ -1,0 +1,49 @@
+{
+ "judul": [
+  "“Ini Republik Indonesia,",
+  "Bukan Republik Lippo!”"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 28.5,
+ "suasana": "tegang",
+ "kredit": "Video: TVR Parlemen / RMTV",
+ "suara_asli": true,
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 59.4
+  }
+ ],
+ "teks": [
+  "“Ya, saya dengar: ‘Oh, kita bisa atur polisi, kita bisa atur jaksa, kita bisa atur hakim.’",
+  "Makanya Bapak berani menuntut orang-orang itu.”",
+  "“Bahkan di tuntutan Bapak, harta bergerak dan tidak bergerak orang-orang itu mau disita di pengadilan.”",
+  "“Orang yang menuntut haknya Bapak zalimi.”",
+  "“Kalau nggak DPR turun, nggak mungkin Bapak cabut.”",
+  "“Ini Republik Indonesia, bukan Republik Lippo.”",
+  "“Nggak ada yang bisa ngatur-ngatur republik ini.”",
+  "“Ya, kita apresiasi, cabut. Tapi kita ingin menyelesaikannya tuntas, Pak.”"
+ ],
+ "teks_mulai": [
+  0,
+  8.7,
+  12.1,
+  20.0,
+  24.1,
+  27.5,
+  31.1,
+  37.3
+ ],
+ "teks_lama": [
+  8.6,
+  3.3,
+  7.8,
+  4.0,
+  3.3,
+  3.5,
+  6.1,
+  5.7
+ ]
+}
