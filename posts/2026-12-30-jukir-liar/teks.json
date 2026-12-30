@@ -1,0 +1,65 @@
+{
+ "judul": [
+  "Kepergok Lagi Markirin,",
+  "3 Jukir Liar Diciduk!"
+ ],
+ "judul_y": 470,
+ "judul_tetap": true,
+ "cover_dtk": 11.2,
+ "suasana": "tegang",
+ "kredit": "Video: Dishub Kota Bandung",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 21.9
+  },
+  {
+   "src": "k-2.mp4",
+   "ss": 0,
+   "dur": 10.3
+  },
+  {
+   "src": "k-3.mp4",
+   "ss": 0,
+   "dur": 10
+  }
+ ],
+ "teks": [
+  "Petugas gabungan menertibkan jukir liar di Kota Bandung, Rabu (30/12/2026).",
+  "3 jukir diamankan saat memarkirkan kendaraan di lokasi parkir tidak resmi.",
+  "Penertiban ini untuk mengantisipasi jukir liar yang menggetok tarif parkir.",
+  "Sebelumnya, 14 jukir liar ditertibkan pada 18–29 Desember.",
+  "Jalan Cibadak: “Ini kan yang diizinkan sama perwalnya sebelah kanan.”",
+  "“Ya, nah ini kan tidak boleh.”",
+  "“Ini nggak boleh.”",
+  "“Satu jalur sebelah kanan semua.”",
+  "Jalan Otista: “Tidak boleh parkir di trotoar.”",
+  "Barudak pernah digetok tarif parkir? Di mana dan berapa?"
+ ],
+ "suara_asli": true,
+ "teks_mulai": [
+  0.3,
+  5.4,
+  11.6,
+  16,
+  22,
+  25,
+  28.8,
+  30.4,
+  32.3,
+  36.3
+ ],
+ "teks_lama": [
+  5,
+  5.2,
+  4.4,
+  5.6,
+  2.8,
+  3.7,
+  1.5,
+  1.7,
+  2.8,
+  5.7
+ ]
+}
