@@ -1,0 +1,40 @@
+{
+ "judul": [
+  "Kabel di Gegerkalong",
+  "Terbakar Hebat,",
+  "Pengendara Tetap Melintas!"
+ ],
+ "judul_y": 1190,
+ "cover_dtk": 2.6,
+ "suasana": "tegang",
+ "kredit": "Video: Netizen PRFM",
+ "suara_asli": true,
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 41.9
+  }
+ ],
+ "teks": [
+  "Kebakaran terjadi di Jalan Gegerkalong Hilir, Kota Bandung, Kamis (31/12/2026) sekitar pukul 05.00 WIB.",
+  "Lokasinya tepat di depan Masjid Al-Hidayah, saat kendaraan masih melintas.",
+  "Petugas pemadam kebakaran tiba dan langsung menyemprotkan air.",
+  "Api sudah berhasil dipadamkan dan situasi terkendali.",
+  "Barudak ada yang lewat sini tadi subuh?"
+ ],
+ "teks_mulai": [
+  4.4,
+  9.2,
+  21,
+  36.2,
+  39.2
+ ],
+ "teks_lama": [
+  4.6,
+  4.6,
+  6,
+  2.9,
+  2.6
+ ]
+}
