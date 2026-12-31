@@ -1,0 +1,55 @@
+{
+ "judul": [
+  "Gapura Candi Dikritik,",
+  "KDM: Kenapa Baliho",
+  "Tidak Diprotes?"
+ ],
+ "judul_y": 1010,
+ "cover_dtk": 2.5,
+ "suasana": "info",
+ "kredit": "Video: Istimewa",
+ "suara_asli": true,
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 61.9
+  }
+ ],
+ "teks": [
+  "“Bangunan liar terbangun di mana-mana, kok tidak ada yang komplain?”",
+  "“Kenapa ketika Candi Bentar mulai dibangun dan jadi ikonik, malah ribut?”",
+  "Menurut KDM, Candi Bentar adalah penerjemahan Gedung Sate sebagai pusat pemerintahan Jawa Barat.",
+  "“Itu memiliki makna bagi kehidupan dan mengingatkan kita pada sejarah.”",
+  "“Punya landasan, berangkat dari sejarah Gedung Sate. Ya, kenapa tidak?”",
+  "“Pemprov melayani kepentingan rakyat, kemudian membangun gapura, ya enggak ada masalah.”",
+  "“Gapura dibangun, rakyat jalannya bagus.”",
+  "“Ayo buka anggarannya. Bagi saya enggak ada soal.”",
+  "“Bukan untuk kepentingan diri saya, tapi untuk kepentingan masyarakat.”",
+  "Namun, KDM mengaku tidak tahu total anggaran gapura se-Jabar. Barudak setuju dengan penjelasannya?"
+ ],
+ "teks_mulai": [
+  4.4,
+  10.8,
+  16.9,
+  24.9,
+  31.1,
+  37.1,
+  43.1,
+  47.4,
+  51.9,
+  56.1
+ ],
+ "teks_lama": [
+  6.2,
+  5.8,
+  7.7,
+  6.0,
+  5.7,
+  5.8,
+  4.0,
+  4.3,
+  3.8,
+  5.6
+ ]
+}
