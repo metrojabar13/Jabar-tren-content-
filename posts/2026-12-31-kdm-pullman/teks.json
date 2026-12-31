@@ -1,0 +1,43 @@
+{
+ "judul": [
+  "KDM Singgung Pullman",
+  "di Depan Gedung Sate:",
+  "Kok Enggak Ada yang Ribut?"
+ ],
+ "judul_y": 1480,
+ "cover_dtk": 2.5,
+ "suasana": "info",
+ "kredit": "Video: Istimewa",
+ "suara_asli": true,
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 38.35
+  }
+ ],
+ "teks": [
+  "“Di depan gedung heritage, pusat pemerintahan, tidak boleh ada bangunan lebih tinggi.”",
+  "“Di depan Gedung Pakuan dulu ada hotel bertingkat, kok enggak ada yang komplain?”",
+  "“Ada yang lebih besar yang bisa kita bicarakan.”",
+  "“Sampah di setiap sudut menumpuk sampai ke sungai, kok adem aja?”",
+  "“Kenapa kalau menyangkut sejarah, kebangsaan, kebudayaan, kita ribut?”",
+  "Menurut Barudak, mana yang lebih penting dibahas: gapura, hotel, atau sampah?"
+ ],
+ "teks_mulai": [
+  5.6,
+  12.4,
+  18.95,
+  21.9,
+  26.7,
+  33.1
+ ],
+ "teks_lama": [
+  6.3,
+  6.3,
+  2.75,
+  4.6,
+  6.0,
+  5.1
+ ]
+}
