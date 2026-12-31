@@ -1,0 +1,45 @@
+{
+ "judul": [
+  "KDM: Tarik Uang Parkir",
+  "di Jalan Provinsi",
+  "Sama Saja Pungli"
+ ],
+ "judul_y": 520,
+ "cover_dtk": 2,
+ "suasana": "info",
+ "kredit": "Dok: Dishub Bandung, Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4"
+  },
+  {
+   "src": "k-2.mp4"
+  },
+  {
+   "src": "k-3.mp4"
+  },
+  {
+   "src": "k-4.mp4"
+  },
+  {
+   "src": "k-5.mp4"
+  },
+  {
+   "src": "k-6.mp4"
+  },
+  {
+   "src": "k-7.mp4"
+  },
+  {
+   "src": "k-8.mp4"
+  }
+ ],
+ "teks": [
+  "Beda lagi di Otista: parkir tepi jalannya sudah dihapus sejak 19 Desember.",
+  "Tapi garis parkirnya masih terlihat jelas, 25 dan 26 Desember.",
+  "Di Cibadak, parkir masih boleh, asal di sisi kanan jalan.",
+  "Warga jadi bingung: ikut larangannya atau ikut garisnya?",
+  "Barudak, pernah parkir di garis resmi tapi malah ditegur?"
+ ],
+ "musik": "aset/musik/info-1.mp3"
+}
