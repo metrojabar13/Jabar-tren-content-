@@ -1,0 +1,47 @@
+{
+ "judul": [
+  "Wabah Jukir Sampai Garut,",
+  "Satu Toko Dijaga",
+  "Tiga Jukir Sekaligus!"
+ ],
+ "judul_y": 1500,
+ "cover_dtk": 1.6,
+ "suasana": "satir",
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 1.0,
+   "dur": 1.65,
+   "pelan": 2.4
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 3.6,
+   "dur": 7.2,
+   "pelan": 1.9
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 7.4,
+   "dur": 3.4,
+   "pelan": 2.2,
+   "crop": "450:800:0:330"
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 2.6,
+   "pelan": 2.4
+  }
+ ],
+ "teks": [
+  "Video warganet ini merekam suasana parkir di depan sebuah toko di Garut.",
+  "Ada tiga orang berompi oranye yang mengatur parkir di satu toko yang sama.",
+  "Belum diketahui, ketiganya jukir resmi atau ilegal.",
+  "Dishub Garut menertibkan parkir liar secara bertahap sejak Agustus 2026.",
+  "Warga diminta memastikan dapat karcis retribusi resmi saat parkir.",
+  "Barudak Garut, di mana lagi satu tempat dijaga jukir sebanyak ini?"
+ ],
+ "musik": "aset/musik/satir-1.mp3"
+}
