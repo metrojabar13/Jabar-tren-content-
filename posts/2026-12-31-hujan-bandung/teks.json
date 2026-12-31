@@ -5,18 +5,29 @@
  ],
  "judul_y": 1420,
  "cover_dtk": 2,
- "suasana": "satir",
  "kredit": "Video: Berita Kota Bandung",
  "klip": [
   {
    "src": "k-raw.mp4",
+   "ss": 0,
+   "dur": 16.3,
    "delogo": "280:1036:162:26"
   }
  ],
  "teks": [
   "Nu geus dandan, sabar heula nya. Jas hujan ulah poho.",
-  "Kabar baiknya, BMKG memprakirakan Bandung berawan sampai tengah malam nanti.",
+  "Kabar baiknya, BMKG memprakirakan Bandung berawan sampai tengah malam.",
   "Jadi kumaha, Barudak? Tetep kaluar atawa sare wae?"
  ],
- "musik": "aset/musik/satir-2.mp3"
+ "suara_asli": true,
+ "teks_mulai": [
+  4.2,
+  8.1,
+  12.3
+ ],
+ "teks_lama": [
+  3.8,
+  4.1,
+  3.8
+ ]
 }
