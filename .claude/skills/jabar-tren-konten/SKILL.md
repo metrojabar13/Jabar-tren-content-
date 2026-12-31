@@ -101,7 +101,7 @@ komentar di kalimat terakhir. Judul/watermark lama di video dibuang dengan `crop
 `delogo` (kecil), dan kredit pemiliknya tetap ditulis. Lihat lembar kontak sebelum dikirim.
 **Musik harus bervariasi** (permintaan pengguna): isi `suasana` di `teks.json` sesuai isi berita:
 `tegang` (bencana, penertiban, kriminal), `info` (kebijakan, layanan, ekonomi), `ceria` (guyonan,
-wisata, kuliner), `tenang` (duka), `haru` (kisah menyentuh, kebaikan warga), `alam` (tumbuhan, satwa, pemandangan; takjub ala dokumenter), `semangat` (Persib, olahraga, prestasi), `satir` (sindiran jenaka). Skrip menggilir lagunya otomatis; `--ganti-musik`
+wisata, kuliner), `tenang` (duka), `haru` (kisah menyentuh, kebaikan warga), `alam` (tumbuhan, satwa, pemandangan; takjub ala dokumenter), `semangat` (Persib, olahraga, prestasi), `satir` (sindiran jenaka), `sunda` (budaya dan acara khas Sunda; buatan `buat_sunda.py`). Skrip menggilir lagunya otomatis; `--ganti-musik`
 mengganti lagu tanpa render ulang. Untuk suasana tegang, pakai `tegang-3` (investigasi) atau `tegang-4` (dramatis): pengguna menilai `tegang-2` kurang tegang.
 Tambah lagu lewat `aset/musik/buat_musik.py`, jangan unduh.
 Berita duka: tanpa joks, selalu `tenang`. Kalau suara di video itu isinya (orang bicara), pakai
