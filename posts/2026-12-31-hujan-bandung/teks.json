@@ -1,0 +1,22 @@
+{
+ "judul": [
+  "Teu Jadi Tahun Baru Teh,",
+  "di Bandung Kalah Hujan!"
+ ],
+ "judul_y": 1420,
+ "cover_dtk": 2,
+ "suasana": "satir",
+ "kredit": "Video: Berita Kota Bandung",
+ "klip": [
+  {
+   "src": "k-raw.mp4",
+   "delogo": "280:1036:162:26"
+  }
+ ],
+ "teks": [
+  "Nu geus dandan, sabar heula nya. Jas hujan ulah poho.",
+  "Kabar baiknya, BMKG memprakirakan Bandung berawan sampai tengah malam nanti.",
+  "Jadi kumaha, Barudak? Tetep kaluar atawa sare wae?"
+ ],
+ "musik": "aset/musik/satir-2.mp3"
+}
