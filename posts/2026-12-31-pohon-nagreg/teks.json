@@ -1,0 +1,45 @@
+{
+ "judul": [
+  "Awas Lewat Nagreg!",
+  "Pohon Tumbang",
+  "Melintang di Jalan"
+ ],
+ "judul_y": 1420,
+ "cover_dtk": 2.0,
+ "suasana": "tegang",
+ "kredit": "Video: Info Nagreg",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 6.0,
+   "dur": 4.1,
+   "pelan": 1.6
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 3.2,
+   "pelan": 2
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 4.6,
+   "dur": 5.5,
+   "pelan": 1.9
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 3.2,
+   "pelan": 1.6
+  }
+ ],
+ "teks": [
+  "Pohon tumbang di depan Garuda Mas Textile, Nagreg, sore ini (31/12/2026).",
+  "Kejadiannya setelah hujan disertai angin kencang.",
+  "Dahannya terlihat mengenai satu mobil. Belum ada info soal korban.",
+  "Petugas dan warga sudah di lokasi. Kurangi kecepatan saat melintas.",
+  "Barudak yang baru lewat Nagreg, gimana kondisi jalannya sekarang?"
+ ],
+ "musik": "aset/musik/tegang-2.mp3"
+}
