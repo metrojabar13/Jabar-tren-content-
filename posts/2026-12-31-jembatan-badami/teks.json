@@ -1,0 +1,66 @@
+{
+ "judul": [
+  "Bukan di Gedung Sate,",
+  "KDM Tahun Baruan",
+  "di Jembatan Badami Karawang"
+ ],
+ "suasana": "ceria",
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-raw.mp4",
+   "ss": 102.4,
+   "dur": 4.0
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 42.5,
+   "dur": 4.5
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 76.0,
+   "dur": 4.5
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 0.2,
+   "dur": 2.3
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 10.0,
+   "dur": 2.2
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 62.5,
+   "dur": 4.5
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 86.2,
+   "dur": 4.5
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 32.0,
+   "dur": 4.5
+  },
+  {
+   "src": "k-raw.mp4",
+   "ss": 94.4,
+   "dur": 4.5
+  }
+ ],
+ "teks": [
+  "Jembatan Badami di Karawang Barat dijadwalkan diresmikan Gubernur Dedi Mulyadi pukul 24.00 nanti malam.",
+  "Panggung bambu bertuliskan “Mapag Taun Anyar 2027” sudah disiapkan di lokasi.",
+  "Pagar jembatannya pakai bata merah, trotoarnya dilengkapi jalur pemandu.",
+  "Nilai kontrak pelebaran jembatan ini sekitar Rp43,3 miliar dari APBD Jabar 2026.",
+  "Jembatan ini jadi akses menuju Gerbang Tol Karawang Barat.",
+  "Mau ke sana? Rekayasa lalu lintas dimulai pukul 17.00 WIB.",
+  "Barudak Karawang, malam ini mau tahun baruan di sini?"
+ ],
+ "musik": "aset/musik/ceria-1.mp3"
+}
