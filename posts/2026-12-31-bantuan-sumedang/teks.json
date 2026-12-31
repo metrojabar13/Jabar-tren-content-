@@ -1,0 +1,48 @@
+{
+ "judul": [
+  "Sempat Nangis Rumahnya Roboh,",
+  "Ibu di Sumedang Ini",
+  "Terima Rp50 Juta"
+ ],
+ "judul_y": 1330,
+ "cover_dtk": 2,
+ "suara_asli": true,
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-raw.mp4",
+   "ss": 0,
+   "dur": 57.0
+  }
+ ],
+ "teks_mulai": [
+  4.3,
+  8.6,
+  14.4,
+  20.2,
+  26.4,
+  33.6,
+  40.6,
+  50.2
+ ],
+ "teks_lama": [
+  4.1,
+  5.6,
+  5.6,
+  6.0,
+  6.6,
+  6.8,
+  9.4,
+  6.5
+ ],
+ "teks": [
+  "Hari ini KDM datang ke Nagarawangi, Sumedang, desa yang diterjang puting beliung 9 Desember.",
+  "Untuk rumah roboh: Rp40 juta dari Pemprov, ditambah Rp10 juta dari Sekda.",
+  "Kata KDM, ada 3 rumah yang menerima total Rp50 juta.",
+  "Bantuan Pemprov: rusak berat Rp40 juta, sedang Rp15 juta, ringan Rp5 juta.",
+  "Data desa per 14 Desember, 84 rumah terdampak. Tidak ada korban jiwa.",
+  "KDM juga menyoroti jalan menuju desa yang longsor.",
+  "Sarannya, jalan digeser dengan membeli tanah di sebelahnya. Biayanya dinilai lebih murah.",
+  "KDM berjanji membantu pembelian tanahnya."
+ ]
+}
