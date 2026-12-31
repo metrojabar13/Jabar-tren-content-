@@ -1,4 +1,4 @@
-"""Reel POV dua bagian: Braga dan Asia Afrika (musik semangat) lalu Dago Cikapayang (suara jangkrik)."""
+"""Reel POV dua bagian: Braga dan Asia Afrika (suara asli) lalu Dago Cikapayang (suara jangkrik)."""
 import subprocess, sys, tempfile, wave
 from pathlib import Path
 import numpy as np
@@ -10,8 +10,7 @@ import reel_teks as R
 SR, A, B, OUT = 48000, 10.0, 13.0, 2.5   # detik Asia Afrika, Dago, penutup
 T = A + B + OUT
 # (berkas, mulai, lama, posisi mendatar potongan 9:16 awal -> akhir)
-KLIP = [("k-n1.mp4", 0, 3.636, "crop=688:1223:16:0,"), ("k-n2.mp4", 0, 2.273, ""),
-        ("k-n1.mp4", 11.6, 1.818, "crop=688:1223:16:0,"), ("k-n2.mp4", 3, 2.273, ""),
+KLIP = [("k-n1.mp4", 0, 5.5, "crop=688:1223:16:0,"), ("k-n2.mp4", 0, 4.5, ""),
         ("k-7.mp4", 0, 5.5, (0, 1)), ("k-5.mp4", 6.2, 3.5, (.55, .45)), ("k-6.mp4", 5.5, 4.0, (.35, .45))]
 
 
@@ -54,16 +53,18 @@ def main():
         assert not any([p.wait() for p in pr])
         (tmp / "l").write_text("".join(f"file c{i}.mp4\n" for i in range(len(KLIP))))
         R.ff("-f", "concat", "-i", tmp / "l", "-c", "copy", tmp / "bg.mp4")
-        # suara: musik berhenti mendadak tepat saat pindah ke Dago
-        R.ff("-i", ROOT / "aset/musik/semangat-2.mp3", "-ac", 1, "-ar", SR, "-f", "f32le", tmp / "m.raw")
-        m = np.fromfile(tmp / "m.raw", "f4"); bar = 4 * 60 / 132; n = int(A * SR)
-        k = max(range(int((len(m) / SR - A) / bar)), key=lambda k: np.mean(m[int(k * bar * SR):int(k * bar * SR) + n] ** 2))
-        m = m[int(k * bar * SR):int(k * bar * SR) + n]
-        m = m * (.21 / np.sqrt(np.mean(m ** 2)))
-        m[-960:] *= np.linspace(1, 0, 960)
+        # suara asli tiap video, berhenti mendadak tepat saat pindah ke Dago
+        m = []
+        for i, (src, ss, d, _) in enumerate(KLIP[:2]):
+            R.ff("-ss", ss, "-t", d, "-i", D / src, "-vn", "-af", f"loudnorm=I=-15:TP=-2,aresample={SR},apad=whole_dur={d}",
+                 "-t", d, "-ac", 1, "-ar", SR, "-f", "f32le", tmp / f"m{i}.raw")
+            y = np.fromfile(tmp / f"m{i}.raw", "f4")[:int(d * SR)].copy()
+            y[:1440] *= np.linspace(0, 1, 1440); y[-1440:] *= np.linspace(1, 0, 1440)
+            m.append(np.pad(y, (0, int(d * SR) - len(y))))
+        m = np.concatenate(m)
         c = jangkrik(B + OUT); c *= .62 / np.abs(c).max(); c[-SR:] *= np.linspace(1, 0, SR)
-        x = np.tanh(np.concatenate([m, c]) * 1.0)
-        print("musik mulai bar", k, "puncak", np.abs(x).max())
+        x = np.concatenate([m, c])
+        print("puncak", np.abs(x).max())
         with wave.open(str(tmp / "a.wav"), "wb") as w:
             w.setparams((1, 2, SR, 0, "NONE", "")); w.writeframes((np.clip(x, -.89, .89) * 32767).astype("<i2").tobytes())
         lap = [("a/tetap", 0, A), ("d/tetap", A, A + B), ("a/judul", 0, A), ("d/judul", A, A + B), ("a/t0", 4.6, A - .2),
