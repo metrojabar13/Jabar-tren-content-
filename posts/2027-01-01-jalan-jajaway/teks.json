@@ -42,5 +42,5 @@
   "Lewat Threads, warga meminta Bupati Jeje Ritchie Ismail memperbaikinya.",
   "Barudak, sering lewat sini? Bagian mana yang paling parah?"
  ],
- "musik": "aset/musik/info-2.mp3"
+ "catatan": "Audio diganti manual: suara asli k-v1 dan k-v2, tanpa musik. Jangan render ulang tanpa langkah ini."
 }
