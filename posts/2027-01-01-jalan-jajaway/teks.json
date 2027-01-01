@@ -1,0 +1,46 @@
+{
+ "judul": [
+  "Akses Wisata Dago-Lembang",
+  "Rusak, Warga Minta Tolong",
+  "ke Bupati Bandung Barat"
+ ],
+ "judul_y": 1250,
+ "cover_dtk": 2,
+ "suasana": "info",
+ "kredit": "Foto/Video: Threads @deryhawees",
+ "klip": [
+  {
+   "src": "k-f2.mp4",
+   "ss": 0,
+   "dur": 6
+  },
+  {
+   "src": "k-f1.mp4",
+   "ss": 0,
+   "dur": 5
+  },
+  {
+   "src": "k-v2.mp4",
+   "ss": 0,
+   "dur": 7
+  },
+  {
+   "src": "k-f3.mp4",
+   "ss": 0,
+   "dur": 5
+  },
+  {
+   "src": "k-v1.mp4",
+   "ss": 8,
+   "dur": 8.5
+  }
+ ],
+ "teks": [
+  "Ini Jalan Jajaway atau Dago Bengkok, di perbatasan Kota Bandung dan Bandung Barat.",
+  "Jalan ini jadi akses dari Dago ke Lembang, menuju banyak tempat wisata.",
+  "Tapi menurut warga, kondisinya kurang layak, bahkan cenderung rusak.",
+  "Lewat Threads, warga meminta Bupati Jeje Ritchie Ismail memperbaikinya.",
+  "Barudak, sering lewat sini? Bagian mana yang paling parah?"
+ ],
+ "musik": "aset/musik/info-2.mp3"
+}
