@@ -1,1 +1,11 @@
-{"type":"reel","status":"draft","files":["reel.mp4","cover.jpg"],"caption":"Day 2 2027 🍃\n\nPelan-pelan saja, tahunnya masih panjang.\n\nBarudak, hari kedua ini lagi di mana? 👇\n\nVideo: Istimewa\n\n#jabartren #lebihtahujabar #Day2 #KebunTeh"}
+{
+ "type": "reel",
+ "status": "scheduled",
+ "files": [
+  "reel.mp4",
+  "cover.jpg"
+ ],
+ "caption": "Day 2 2027 🍃\n\nPelan-pelan saja, tahunnya masih panjang.\n\nBarudak, hari kedua ini lagi di mana? 👇\n\nVideo: Istimewa\n\n#jabartren #lebihtahujabar #Day2 #KebunTeh",
+ "scheduled_at": "2027-01-02T06:00:00+07:00",
+ "trigger_id": "trig_012AQoocDcJW6nmvyixpRJpx"
+}
