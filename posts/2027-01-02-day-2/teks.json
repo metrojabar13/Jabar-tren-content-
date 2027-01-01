@@ -1,0 +1,22 @@
+{
+ "judul": [
+  "Day 2",
+  "2027"
+ ],
+ "judul_y": 1250,
+ "cover_dtk": 2,
+ "suasana": "alam",
+ "musik": "aset/musik/alam-1.mp3",
+ "kredit": "Video: Istimewa",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 0,
+   "dur": 14
+  }
+ ],
+ "teks": [
+  "Pelan-pelan saja, tahunnya masih panjang.",
+  "Barudak, hari kedua ini lagi di mana?"
+ ]
+}
