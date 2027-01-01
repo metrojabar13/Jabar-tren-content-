@@ -1,22 +1,3 @@
-{
- "judul": [
-  "Day 2",
-  "2027"
- ],
- "judul_y": 1250,
- "cover_dtk": 2,
- "suasana": "alam",
- "musik": "aset/musik/alam-1.mp3",
- "kredit": "Video: Istimewa",
- "klip": [
-  {
-   "src": "k-1.mp4",
-   "ss": 0,
-   "dur": 14
-  }
- ],
- "teks": [
-  "Pelan-pelan saja, tahunnya masih panjang.",
-  "Barudak, hari kedua ini lagi di mana?"
- ]
-}
+{"judul":["Day 2","2027"],"judul_y":1250,"judul_sampai":6,"cover_dtk":3,"kredit":"Video: Istimewa","suara_asli":true,
+"klip":[{"src":"k-slow.mp4","ss":0,"dur":27.7}],"teks":["Pelan-pelan saja, tahunnya masih panjang.","Barudak, hari kedua ini kamu lagi di mana?"],"teks_mulai":[9,19],"teks_lama":[7,7],
+"catatan":"k-slow.mp4 = video asli diperlambat 2x (interpolasi optical flow) + musik aset/musik/syahdu-1.mp3; audio akhir disambung sampai penutup."}
