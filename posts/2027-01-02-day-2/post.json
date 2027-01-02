@@ -1,11 +1,13 @@
 {
  "type": "reel",
- "status": "scheduled",
+ "status": "posted",
  "files": [
   "reel.mp4",
   "cover.jpg"
  ],
  "caption": "Day 2 2027 🍃\n\nPelan-pelan saja, tahunnya masih panjang.\n\nBarudak, hari kedua ini lagi di mana? 👇\n\nVideo: Istimewa\n\n#jabartren #lebihtahujabar #Day2 #KebunTeh",
  "scheduled_at": "2027-01-02T06:00:00+07:00",
- "trigger_id": "trig_012AQoocDcJW6nmvyixpRJpx"
+ "trigger_id": "trig_012AQoocDcJW6nmvyixpRJpx",
+ "posted_at": "2027-01-02T00:18:08Z",
+ "note": "Windsor timeout; sukses menurut get_action_history, media_id tidak diketahui. Terlambat dari jadwal 06.00 karena sesi sempat terhenti."
 }
