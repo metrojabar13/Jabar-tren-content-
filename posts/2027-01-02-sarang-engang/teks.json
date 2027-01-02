@@ -1,0 +1,34 @@
+{
+ "judul": [
+  "Lampu Merah Sindanglaya",
+  "Jadi Sarang Engang"
+ ],
+ "judul_y": 1330,
+ "cover_dtk": 2,
+ "suasana": "satir",
+ "kredit": "Video: @al_kalineee",
+ "klip": [
+  {
+   "src": "k-1.mp4",
+   "ss": 1.6,
+   "dur": 13.4
+  },
+  {
+   "src": "k-f.mp4",
+   "ss": 0,
+   "dur": 5.2
+  },
+  {
+   "src": "k-1.mp4",
+   "ss": 1.6,
+   "dur": 8
+  }
+ ],
+ "teks": [
+  "Lokasinya di Jalan A.H. Nasution, Sindanglaya, Kota Bandung.",
+  "Sarang tawon engang ini menempel tepat di antara lampunya.",
+  "Jangan dilempar atau diganggu, sengatannya bisa berbahaya.",
+  "Barudak, siapa yang sering lewat sini dan baru sadar?"
+ ],
+ "musik": "aset/musik/satir-2.mp3"
+}
