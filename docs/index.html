@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jabar Tren</title>
-<meta name="description" content="Rate card kerjasama dan iklan @jabar_tren, media info Jawa Barat.">
+<title>Rate card Jabar Tren x Bandung Viral Official</title>
+<meta name="description" content="Rate card kerjasama dan iklan gabungan @jabar_tren dan @bandungviralofficial.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,9 @@
     line-height: 1.5;
   }
   main { max-width: 520px; margin: 0 auto; padding: 40px 16px 56px; }
-  .logo { display: block; width: 96px; height: auto; margin-bottom: 20px; }
+  .logos { display: flex; align-items: center; gap: 16px; margin-bottom: 20px; }
+  .logos img { display: block; width: 88px; height: 88px; object-fit: contain; }
+  .logos span { color: var(--muted); font-weight: 800; font-size: 20px; }
   .handle { color: var(--muted); font-weight: 600; font-size: 15px; margin: 0 0 6px; }
   h1 { font-weight: 900; font-size: 34px; line-height: 1.1; margin: 0 0 12px; }
   .lead { color: var(--muted); margin: 0 0 28px; }
@@ -65,27 +67,59 @@
 </head>
 <body>
 <main>
-  <img class="logo" src="logo.png" alt="Logo Jabar Tren" width="96" height="93">
-  <p class="handle">@jabar_tren</p>
+  <div class="logos">
+    <img src="logo.png" alt="Logo Jabar Tren">
+    <span>×</span>
+    <img src="logo-bvo.png" alt="Logo Bandung Viral Official">
+  </div>
+  <p class="handle">@jabar_tren × @bandungviralofficial</p>
   <h1>Rate card kerjasama &amp; iklan</h1>
-  <p class="lead">Promosikan bisnismu ke warga Jawa Barat lewat @jabar_tren.</p>
+  <p class="lead">Satu kali pesan, promosi bisnismu tayang di dua akun info Bandung Raya dan Jawa Barat.</p>
 
-  <section id="kerjasama" style="margin-top:0">
-    <div class="stats">
-      <div class="stat"><b>9,7rb</b><span>followers</span></div>
-      <div class="stat"><b>Jabar</b><span>fokus Bandung Raya</span></div>
+  <div class="stats">
+    <div class="stat"><b>9,7rb</b><span>followers Jabar Tren</span></div>
+    <div class="stat"><b>12,7rb</b><span>followers Bandung Viral Official</span></div>
+  </div>
+
+  <section>
+    <h2>Paket gabungan</h2>
+    <h3>Tayang di dua akun</h3>
+    <p class="note">Lebih hemat daripada memesan di tiap akun secara terpisah.</p>
+    <div class="cards">
+      <div class="card">
+        <div><div class="name">Story</div><div class="desc">1 frame + link di tiap akun, tayang 24 jam</div></div>
+        <div class="price">Rp 150rb<small>s.d. Rp 200rb</small></div>
+      </div>
+      <div class="card">
+        <div><div class="name">Feed / Carousel</div><div class="desc">1 desain, tayang di grid kedua akun</div></div>
+        <div class="price">Rp 300rb<small>s.d. Rp 475rb</small></div>
+      </div>
+      <div class="card">
+        <div><div class="name">Reels</div><div class="desc">1 video vertikal, tayang di kedua akun</div></div>
+        <div class="price">Rp 475rb<small>s.d. Rp 750rb</small></div>
+      </div>
+      <div class="card best">
+        <div><div class="name">Bundling <span class="tag">Hemat</span></div><div class="desc">1 Reels + 2 Story di tiap akun</div></div>
+        <div class="price">Rp 675rb<small>s.d. Rp 950rb</small></div>
+      </div>
     </div>
+  </section>
+
+  <section>
+    <h2>Satu akun</h2>
+    <h3>@jabar_tren</h3>
+    <p class="note">Info Jawa Barat, fokus Bandung Raya.</p>
     <div class="cards">
       <div class="card">
         <div><div class="name">Story</div><div class="desc">1 frame + link, tayang 24 jam</div></div>
         <div class="price">Rp 75rb<small>s.d. Rp 100rb</small></div>
       </div>
       <div class="card">
-        <div><div class="name">Feed / Carousel</div><div class="desc">Desain template Jabar Tren, permanen di grid</div></div>
+        <div><div class="name">Feed / Carousel</div><div class="desc">Tayang permanen di grid</div></div>
         <div class="price">Rp 150rb<small>s.d. Rp 250rb</small></div>
       </div>
       <div class="card">
-        <div><div class="name">Reels</div><div class="desc">Video vertikal, jangkauan terluas</div></div>
+        <div><div class="name">Reels</div><div class="desc">Video vertikal</div></div>
         <div class="price">Rp 250rb<small>s.d. Rp 400rb</small></div>
       </div>
       <div class="card best">
@@ -93,14 +127,42 @@
         <div class="price">Rp 350rb<small>s.d. Rp 500rb</small></div>
       </div>
     </div>
+  </section>
+
+  <section>
+    <h2>Satu akun</h2>
+    <h3>@bandungviralofficial</h3>
+    <p class="note">Info viral, edukasi, kuliner, dan wisata.</p>
+    <div class="cards">
+      <div class="card">
+        <div><div class="name">Story</div><div class="desc">1 frame + link, tayang 24 jam</div></div>
+        <div class="price">Rp 100rb<small>s.d. Rp 130rb</small></div>
+      </div>
+      <div class="card">
+        <div><div class="name">Feed / Carousel</div><div class="desc">Tayang permanen di grid</div></div>
+        <div class="price">Rp 200rb<small>s.d. Rp 325rb</small></div>
+      </div>
+      <div class="card">
+        <div><div class="name">Reels</div><div class="desc">Video vertikal</div></div>
+        <div class="price">Rp 325rb<small>s.d. Rp 525rb</small></div>
+      </div>
+      <div class="card best">
+        <div><div class="name">Bundling <span class="tag">Hemat</span></div><div class="desc">1 Reels + 2 Story</div></div>
+        <div class="price">Rp 450rb<small>s.d. Rp 650rb</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kerjasama">
     <p class="note" style="margin-top:14px">Harga final tergantung durasi, jumlah revisi, dan materi. Hubungi kami untuk penawaran.</p>
-    <a class="btn btn-primary" id="btn-email" href="mailto:jabartren13@gmail.com?subject=Kerjasama%20%40jabar_tren">✉️ Email untuk kerjasama</a>
+    <a class="btn btn-primary" id="btn-email" href="mailto:jabartren13@gmail.com?subject=Kerjasama%20Jabar%20Tren%20x%20Bandung%20Viral%20Official">✉️ Email untuk kerjasama</a>
     <p class="note" style="text-align:center"><span id="email-text">jabartren13@gmail.com</span></p>
   </section>
 
   <a class="btn btn-ghost" href="https://www.instagram.com/jabar_tren/" target="_blank" rel="noopener">Lihat konten @jabar_tren</a>
+  <a class="btn btn-ghost" href="https://www.instagram.com/bandungviralofficial/" target="_blank" rel="noopener">Lihat konten @bandungviralofficial</a>
 
-  <footer>© Jabar Tren · #lebihtahujabar</footer>
+  <footer>© 2027 Jabar Tren × Bandung Viral Official</footer>
 </main>
 </body>
 </html>
